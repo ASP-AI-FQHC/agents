@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-11-28",
+  "last_run": "2026-11-29",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -259,6 +259,15 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR portal advanced: newest 2026-10-30 (6 new rows). Tier 1 Valley Health Team (CA) 178,202 with full profile; Tier 2 BASS Medical Group; Tier 3 HCA (BA), Brightmoor Hospice, Smart Vision, Gibson Area Hospital (own notice 10-30). No new state filings since 11-25. KEV 11-27 (GeoServer, Drupal) not FQHC-relevant. No new sales signals. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps not fetched."
+    },
+    {
+      "date": "2026-11-29",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 5,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "Weekend: OCR portal newest still 2026-10-30; no state filings since 11-25; no KEV additions. New: Tier 2 Comprehensive Orthopedics (21,897, REPORTED), Nephrology Associates AR and Marietta Dermatology claims; Tier 3 Leggett & Platt plan/Medimpact (61,702), Metro Tulsa Foot claim. No new FQHC items or sales signals. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps not fetched."
     }
   ],
   "items": [
@@ -4290,7 +4299,7 @@
       "type": "breach",
       "tier": 2,
       "group": "Physician group",
-      "state": "not stated",
+      "state": "CA (Murrieta, per listing; REPORTED)",
       "title": "United Medical Doctors — ransomware claim (SoulGroup); described as an independent multi-specialty medical-surgical group",
       "status": "REPORTED (leak-site listing 2026-11-19 relayed by ransomware.live)",
       "affected_count": "not disclosed",
@@ -4301,7 +4310,7 @@
         "https://www.ransomware.live/activity/Healthcare"
       ],
       "first_seen": "2026-11-27",
-      "last_updated": "2026-11-27",
+      "last_updated": "2026-11-29",
       "reported": true
     },
     {
@@ -4563,6 +4572,99 @@
       ],
       "first_seen": "2026-11-28",
       "last_updated": "2026-11-28"
+    },
+    {
+      "id": "breach:comprehensive-orthopedics-musculoskeletal-care-2026-02",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "not stated",
+      "title": "Comprehensive Orthopedics & Musculoskeletal Care — network intrusion, files accessed",
+      "status": "REPORTED (HIPAA Journal 2026-11-27, citing notification letters; primary notice not opened)",
+      "affected_count": "21,897 (REPORTED)",
+      "cause": "unauthorized network access; files accessed",
+      "incident_date": "identified 2026-02-12",
+      "posted": "letters mailed late October 2026 (REPORTED)",
+      "urls": [
+        "https://www.hipaajournal.com/data-breaches-leggett-comprehensive-orthopedics-kern-county-behavioral-health/"
+      ],
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "reported": true
+    },
+    {
+      "id": "breach:nephrology-associates-ar-soulgroup-claim-2026-11",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "AR",
+      "title": "Nephrology Associates, PA (Little Rock, AR) — ransomware claim (SoulGroup)",
+      "status": "REPORTED (leak-site listing 2026-11-19 relayed by Breach House)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-11-19",
+      "urls": [
+        "https://breach.house/groups/soulgroup"
+      ],
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "reported": true
+    },
+    {
+      "id": "breach:marietta-dermatology-associates-claim-2026-11",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "GA",
+      "title": "Marietta Dermatology Associates, PA — ransomware claim (Pear group, 3.5 TB claimed)",
+      "status": "REPORTED (leak-site listing 2026-11-28 relayed by Brandefense ATLAS)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware/extortion (claimed)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-11-28",
+      "urls": [
+        "https://atlas.brandefense.io/ransomware-intelligence/victims/bvchd-com"
+      ],
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "reported": true
+    },
+    {
+      "id": "breach:leggett-platt-benefit-plan-medimpact-2025-10",
+      "type": "breach",
+      "tier": 3,
+      "state": "MO",
+      "title": "Leggett & Platt Employee Benefit Plan (via pharmacy benefits manager Medimpact)",
+      "status": "REPORTED (HIPAA Journal 2026-11-27); Qilin claim REPORTED",
+      "affected_count": "61,702 (REPORTED)",
+      "cause": "unauthorized access at business associate Medimpact",
+      "incident_date": "identified 2025-10-18",
+      "posted": "letters from 2026-09-23 (REPORTED)",
+      "urls": [
+        "https://www.hipaajournal.com/data-breaches-leggett-comprehensive-orthopedics-kern-county-behavioral-health/"
+      ],
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "reported": true
+    },
+    {
+      "id": "breach:metro-tulsa-foot-soulgroup-claim-2026-11",
+      "type": "breach",
+      "tier": 3,
+      "state": "OK",
+      "title": "Metro Tulsa Foot (Broken Arrow, OK; foot and ankle practice) — ransomware claim (SoulGroup)",
+      "status": "REPORTED (leak-site listing 2026-11-19 relayed by Breach House)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-11-19",
+      "urls": [
+        "https://breach.house/groups/soulgroup"
+      ],
+      "first_seen": "2026-11-29",
+      "last_updated": "2026-11-29",
+      "reported": true
     }
   ],
   "signals_initialized": true
