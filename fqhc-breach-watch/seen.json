@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-11-29",
+  "last_run": "2026-11-30",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -268,6 +268,15 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "Weekend: OCR portal newest still 2026-10-30; no state filings since 11-25; no KEV additions. New: Tier 2 Comprehensive Orthopedics (21,897, REPORTED), Nephrology Associates AR and Marietta Dermatology claims; Tier 3 Leggett & Platt plan/Medimpact (61,702), Metro Tulsa Foot claim. No new FQHC items or sales signals. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps not fetched."
+    },
+    {
+      "date": "2026-11-30",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 2,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "OCR portal newest still 2026-10-30; state lists no filings since 11-25; CA AG unchanged since 11-25; no KEV additions. New: Tier 2 Proliance Surgeons (WA, CONFIRMED, count not published); leadership signal Aviva Health new CEO Christian Ruppel (OR, effective 11-30), scored 60.4 Tier 3. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps."
     }
   ],
   "items": [
@@ -4664,6 +4673,78 @@
       ],
       "first_seen": "2026-11-29",
       "last_updated": "2026-11-29",
+      "reported": true
+    },
+    {
+      "id": "leadership:aviva-health-ceo-2026-11",
+      "type": "leadership",
+      "state": "OR",
+      "title": "Aviva Health (Umpqua Community Health Center) — new CEO Christian Ruppel",
+      "status": "CONFIRMED (Aviva Health news release 2026-11-18: appointed CEO effective 2026-11-30; leadership page still lists Dr. Jay Richards as interim CEO)",
+      "person": "Christian Ruppel, Chief Executive Officer (succeeds interim CEO Dr. Jay Richards, who returns to CMO; prior CEO per 990 FY2025: K.C. Bolton)",
+      "effective": "2026-11-30",
+      "urls": [
+        "https://aviva.health/wp-content/uploads/2026/11/aviva-ruppel-ceo-nr-2026.pdf",
+        "https://aviva.health/about/leadership/"
+      ],
+      "contact": {
+        "ceo": "Christian Ruppel, Chief Executive Officer (from 2026-11-30)",
+        "ceo_source": "https://aviva.health/wp-content/uploads/2026/11/aviva-ruppel-ceo-nr-2026.pdf",
+        "ceo_email": "not published (general: info@aviva.health, from aviva.health/about/leadership)",
+        "website": "https://aviva.health",
+        "telephone": "541-672-9596",
+        "board": "Nick Jones (President); Steve Loosley (Vice President); Renee Coen (Secretary); Cady Lyon (Treasurer); Elizabeth Hill; Joel Goodwillie; Greg Henderson; Matt Kowal; Nichole Louder; Mindy McFerrin; Ryan Melton; Lindsey Stanton",
+        "board_source": "https://aviva.health/about/leadership/ (accessed 2026-11-30)",
+        "it_lead": "Ken Averett, Vice President of Infrastructure and Optimization",
+        "compliance": "Heidi Gallego, MHA, CHC, Compliance Officer",
+        "cfo": "Leah Woods, CFO (990 FY2025; not on current leadership page)",
+        "outreach_to": "Christian Ruppel, CEO",
+        "outreach_draft": "Subject: Congratulations on your new role at Aviva Health\n\nDear Mr. Ruppel,\n\nCongratulations on becoming Chief Executive Officer of Aviva Health. Leading an organization that cares for nearly 18,000 patients across Douglas County, from Roseburg to Drain, is a meaningful responsibility.\n\nA new chief executive often wants an early, independent picture of where the organization stands on security and HIPAA readiness. At Allstar Partners we give community health center leaders a plain-language view of what is exposed, which risks matter most to patients and operations, and what to address first. Our Strategic Business Review ends in decisions, not a stack of technical findings.\n\nWould you be open to a 30-minute introductory conversation in your first few months?\n\nWarm regards,\nGuy Fuller\nPartner, Allstar Partners"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS00567",
+        "ein": "93-1070304",
+        "revenue_990": 43457996,
+        "expenses_990": 39873952,
+        "fye_990": "2025-06",
+        "patients_uds2025": 17884,
+        "sites_hrsa": 15,
+        "fte_uds2025": 291.55,
+        "ehr": "Athenahealth / AthenaClinicals",
+        "allstar_score": 60.4,
+        "tier": "Tier 3 — Developing",
+        "score_breakdown": "Scale 0.50x15; Sites 0.80x12; Revenue 0.70x12; Federal funding 0x10 (not available); Tech 0.75x12 (IT complexity High); Leadership 0.80x8 (new CEO Christian Ruppel from 2026-11-30, aviva.health); Rural/underserved 0.80x8 (rural per UDS); Cyber 0.30x13 (15 sites; named compliance officer but no named security leader); Data quality 0.917x10",
+        "business_problems": [
+          "New CEO effective 2026-11-30 after months under an interim CEO (CONFIRMED, Aviva news release 2026-11-18) → new leader setting priorities (SPECULATION) → Strategic Business Review",
+          "15 HRSA sites, ~292 FTE, Athenahealth EHR, rural Douglas County (CONFIRMED, HRSA/UDS 2025) → many endpoints and remote sites to secure (SPECULATION) → Managed security / risk assessment",
+          "Named compliance officer (Heidi Gallego, CHC) and VP of Infrastructure, but no named security leader (CONFIRMED, aviva.health/about/leadership) → security ownership may sit with IT operations (SPECULATION) → vCISO / HIPAA Security Rule risk analysis"
+        ],
+        "why": "Mid-size: 17,884 patients, 15 sites, $43M revenue. Plus: new CEO (2026-11-30); rural; named compliance officer but no security leader."
+      },
+      "note": "Announced 2026-11-18 (before this window); captured now because the start date falls today and it was not found on earlier runs.",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "reported": true
+    },
+    {
+      "id": "breach:proliance-surgeons-2026-09",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "WA",
+      "title": "Proliance Surgeons — network intrusion, files accessed and acquired",
+      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published",
+      "affected_count": "not published",
+      "cause": "unauthorized network access; systems and files accessed and acquired",
+      "incident_date": "discovered 2026-09-02",
+      "posted": "2026-11-06 (notice); letters from week of 2026-11-09",
+      "urls": [
+        "https://www.einpresswire.com/article/955168896/proliance-surgeons-inc-provides-notification-of-a-data-security-incident",
+        "https://openclassactions.com/news/data-breaches/proliance-surgeons-2026-data-incident.php"
+      ],
+      "note": "Separate from the 2023 ransomware incident (437,392 people). Patients, employees and contractors; SSNs for some. Missed on earlier runs; first seen via 2026-11-27 coverage.",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
       "reported": true
     }
   ],
