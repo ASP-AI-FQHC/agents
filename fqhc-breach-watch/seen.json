@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-11-30",
+  "last_run": "2026-12-01",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -277,6 +277,19 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR portal newest still 2026-10-30; state lists no filings since 11-25; CA AG unchanged since 11-25; no KEV additions. New: Tier 2 Proliance Surgeons (WA, CONFIRMED, count not published); leadership signal Aviva Health new CEO Christian Ruppel (OR, effective 11-30), scored 60.4 Tier 3. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps."
+    },
+    {
+      "date": "2026-12-01",
+      "sources_checked": 24,
+      "sources_failed": [
+        "HHS press room (403)",
+        "fenwayhealth.org, ProPublica, ransomware.live, breachsense, vcsr.io, straussborrelli (not reachable from session; used search snippets)",
+        "Exa search/fetch (connector down; used WebSearch)"
+      ],
+      "items_new": 16,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR portal newest still 2026-10-30, but 16 back-dated rows appeared 11-29/11-30 with submission dates before ocr_portal_last_date; the date-only rule missed them, so they were found by diffing snapshots. New: FQHC Fenway Community Health Center (MA, 501, OCR) and FQHC Hamilton Health Center (PA, BrainCipher claim, REPORTED); Tier 2 Blueberry Medical (340,448 across 3 rows), Mankato Clinic, UIC College of Medicine, New Century Ophthalmology, IM&Peds of Cullman, TLC Perinatal; Tier 3 seven rows. Update: Proliance CA AG filing 11-30. KEV 11-30 (TYPO3, Rejetto HFS) rejected. Fenway/Hamilton profiles pending (revenue, CEO). Suggest PROMPT.md change: treat any OCR row not in seen.json as a candidate, not only rows newer than ocr_portal_last_date."
     }
   ],
   "items": [
@@ -4733,19 +4746,369 @@
       "group": "Physician group",
       "state": "WA",
       "title": "Proliance Surgeons — network intrusion, files accessed and acquired",
-      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published",
+      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published; CA AG filing 2026-11-30 (CONFIRMED, CA AG list) gives breach date 2026-07-30",
       "affected_count": "not published",
       "cause": "unauthorized network access; systems and files accessed and acquired",
-      "incident_date": "discovered 2026-09-02",
+      "incident_date": "2026-07-30 per CA AG listing; discovered 2026-09-02 per notice",
       "posted": "2026-11-06 (notice); letters from week of 2026-11-09",
       "urls": [
         "https://www.einpresswire.com/article/955168896/proliance-surgeons-inc-provides-notification-of-a-data-security-incident",
-        "https://openclassactions.com/news/data-breaches/proliance-surgeons-2026-data-incident.php"
+        "https://openclassactions.com/news/data-breaches/proliance-surgeons-2026-data-incident.php",
+        "https://oag.ca.gov/privacy/databreach/list"
       ],
       "note": "Separate from the 2023 ransomware incident (437,392 people). Patients, employees and contractors; SSNs for some. Missed on earlier runs; first seen via 2026-11-27 coverage.",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "reported": true
+    },
+    {
+      "id": "breach:fenway-community-health-center-2026-10",
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "MA",
+      "title": "Fenway Community Health Center (Fenway Health, Boston) — hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal); REPORTED (Sept 2026 IT disruption per trade press; law-firm investigation page 2026-11-30)",
+      "affected_count": "501 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed (REPORTED: IT disruption around 2026-09-17; law firm cites activity 2026-09-03 to 09-09)",
+      "posted": "OCR submission 2026-10-28",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://www.paubox.com/blog/fenway-health-it-incident-disrupts-patient-services",
+        "https://straussborrelli.com/2026/11/30/fenway-community-health-center-data-breach-investigation/"
+      ],
+      "contact": {
+        "ceo": "not confirmed (UDS 2025 project director: Jordina Shanks; search results conflict on current CEO / interim CEO)",
+        "ceo_email": "not published (unverified CEO)",
+        "website": "https://fenwayhealth.org",
+        "telephone": "617-267-0900",
+        "outreach_draft": "held — CEO not confirmed; fenwayhealth.org and ProPublica unreachable from this session today"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS00303",
+        "ein": "04-2510564",
+        "patients_uds2025": 30839,
+        "sites_hrsa": 1,
+        "fte_uds2025": "suppressed by HRSA",
+        "ehr": "Epic Systems Corporation (not including OCHIN) / EpicCare Ambulatory Base",
+        "allstar_score": "pending",
+        "tier": "pending",
+        "note": "profile pending: revenue (990) and leadership not retrievable today"
+      },
+      "note": "FQHC verified on HRSA list (H80CS00303). Back-dated OCR row first visible 2026-11-29; missed by the date rule on 11-29 and 11-30.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:hamilton-health-center-braincipher-claim-2026-11",
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "PA",
+      "title": "Hamilton Health Center (Harrisburg) — ransomware claim (BrainCipher)",
+      "status": "REPORTED (leak-site listing via ransomware.live / Breachsense / SOCRadar; no statement from the center)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed); group claims 36k files covering 2010–2026 (REPORTED)",
+      "incident_date": "not disclosed",
+      "posted": "claim listed 2026-11-04 (ransomware.live) / 2026-11-05 (Breachsense)",
+      "urls": [
+        "https://www.ransomware.live/id/aGFtaWx0b25oZWFsdGhjZW50ZXIuY29tQEJyYWluQ2lwaGVy",
+        "https://www.breachsense.com/breaches/2026/november/"
+      ],
+      "contact": {
+        "ceo": "not confirmed (UDS 2025 project director: Terese DeLaPlaine)",
+        "ceo_email": "not published (unverified CEO)",
+        "website": "https://www.hamiltonhealthcenter.com",
+        "telephone": "717-232-9971",
+        "outreach_draft": "held — claim only, not confirmed by the center"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS00659",
+        "patients_uds2025": 30122,
+        "sites_hrsa": 6,
+        "fte_uds2025": 313.81,
+        "ehr": "Epic Systems Corporation (not including OCHIN) / EpicCare Ambulatory Base",
+        "allstar_score": "pending",
+        "tier": "pending"
+      },
+      "note": "Claimed domain hamiltonhealthcenter.com matches the HRSA site web address for grant H80CS00659. SOCRadar lists the victim as Canada; Breachsense as US. Claim predates window; first seen today.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:blueberry-medical-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "CA",
+      "title": "Blueberry Medical PA; Blueberry Medical of California, P.C.; Blueberry Medical of New Jersey P.C. — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "305,389 + 26,736 + 8,323 (three OCR rows) (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-09",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Pediatric medical practice entities; three separate OCR filings. Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:mankato-clinic-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "MN",
+      "title": "Mankato Clinic — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "21,986 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-16",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:uic-college-of-medicine-chicago-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "IL",
+      "title": "University of Illinois Chicago, College of Medicine-Chicago Administration — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "10,000 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-23",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Academic medical practice; priority state. Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:new-century-ophthalmology-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NC",
+      "title": "New Century Ophthalmology, PC — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "6,771 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-16",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:internal-medicine-pediatrics-cullman-2026-07",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "AL",
+      "title": "Internal Medicine and Pediatrics of Cullman, P.C. — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "4,742 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-07-22",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:tlc-perinatal-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "MD",
+      "title": "TLC Perinatal PA — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "500 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-20",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:sutherland-healthcare-solutions-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NJ",
+      "title": "Sutherland Healthcare Solutions, Inc. (business associate) — Unauthorized access/disclosure, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "9,500 (OCR portal total)",
+      "cause": "Unauthorized access/disclosure; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-13",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:accumedic-computer-systems-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "Accumedic Computer Systems, Inc. (EMR vendor, business associate) — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "2,664 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-23",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Same vendor named in Hispanic Counseling Center notice (REPORTED). Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:ny-family-pharmacy-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "NY Family Pharmacy, LLC — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "1,783 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-23",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:licking-county-health-department-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "IL (as listed on portal)",
+      "title": "Licking County Health Department — Hacking/IT incident, email, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "1,432 (OCR portal total)",
+      "cause": "Hacking/IT incident; email, network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-13",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:ford-audio-video-health-plan-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OK",
+      "title": "Ford Audio-Video Systems, LLC (health plan) — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "783 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-23",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:beth-israel-lahey-health-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "MA",
+      "title": "Beth Israel Lahey Health, Inc. — Hacking/IT incident, email",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "500 (OCR portal total)",
+      "cause": "Hacking/IT incident; email",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-16",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "breach:valley-endodontics-oral-surgery-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "AZ",
+      "title": "Valley Endodontics and Oral Surgery — Hacking/IT incident, network server",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "500 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-23",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-11-30-typo3-rejetto-hfs",
+      "type": "kev",
+      "title": "CISA KEV 2026-11-30: TYPO3 CMS CVE-2026-125160; Rejetto HFS CVE-2026-61500",
+      "reported": false,
+      "reason": "Not EHR, remote-access, email or identity products common in FQHCs.",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
     }
   ],
   "signals_initialized": true
