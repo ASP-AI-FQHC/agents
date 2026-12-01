@@ -286,10 +286,10 @@
         "fenwayhealth.org, ProPublica, ransomware.live, breachsense, vcsr.io, straussborrelli (not reachable from session; used search snippets)",
         "Exa search/fetch (connector down; used WebSearch)"
       ],
-      "items_new": 16,
+      "items_new": 15,
       "items_updated": 1,
       "alert_sent": "yes",
-      "note": "OCR portal newest still 2026-10-30, but 16 back-dated rows appeared 11-29/11-30 with submission dates before ocr_portal_last_date; the date-only rule missed them, so they were found by diffing snapshots. New: FQHC Fenway Community Health Center (MA, 501, OCR) and FQHC Hamilton Health Center (PA, BrainCipher claim, REPORTED); Tier 2 Blueberry Medical (340,448 across 3 rows), Mankato Clinic, UIC College of Medicine, New Century Ophthalmology, IM&Peds of Cullman, TLC Perinatal; Tier 3 seven rows. Update: Proliance CA AG filing 11-30. KEV 11-30 (TYPO3, Rejetto HFS) rejected. Fenway/Hamilton profiles pending (revenue, CEO). Suggest PROMPT.md change: treat any OCR row not in seen.json as a candidate, not only rows newer than ocr_portal_last_date."
+      "note": "OCR portal newest still 2026-10-30, but 16 back-dated rows (15 items; Blueberry's 3 rows combined; El Camino already seen) appeared 11-29/11-30 with submission dates before ocr_portal_last_date; the date-only rule missed them, so they were found by diffing snapshots. New: FQHC Fenway Community Health Center (MA, 501, OCR) and FQHC Hamilton Health Center (PA, BrainCipher claim, REPORTED); Tier 2 Blueberry Medical (340,448 across 3 rows), Mankato Clinic, UIC College of Medicine, New Century Ophthalmology, IM&Peds of Cullman, TLC Perinatal; Tier 3 seven rows. Update: Proliance CA AG filing 11-30. KEV 11-30 (TYPO3, Rejetto HFS) rejected. Fenway/Hamilton profiles pending (revenue, CEO). Suggest PROMPT.md change: treat any OCR row not in seen.json as a candidate, not only rows newer than ocr_portal_last_date."
     }
   ],
   "items": [
