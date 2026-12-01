@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-11-30",
+  "last_run": "2026-12-01",
   "runs": [
-    {
-      "date": "2026-10-19",
-      "sources_checked": 185,
-      "sources_failed": 22,
-      "sources_failed_note": "5 parallel research passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). Persistent/unchanged failures: arkansas.gov/ark.gov procurement (DNS), icahn.org (DNS, ICAHN Oct 9 award list still unconfirmed), omb.illinois.gov CSFA pages (DNS), il.amplifund.com and bidbuy.illinois.gov (login/SSO walls); WI vendornet.wi.gov (JS SPA, RTTF Round 1 awards still unconfirmed and now overdue); TN Caspio Partner Portal (JS SPA); MO mohospitals.org and TN tha.com (host unreachable/egress-blocked); medicaid.ms.gov (404, site rebuild) and cms.gov/newsroom/press-releases (404, moved -- worked around via cms.gov/newsroom); LaPAC, gov.louisiana.gov/news, and ms.gov DFA bid grid (JS/non-searchable); txsmartbuy.gov/esbd and ok.gov/dcs/solicit (JS/non-searchable); insider.govtech.com, govtech.com, kosu.org, grantedai.com, thetexan.news (egress-blocked -- relied on WebSearch snippets). No primary state program-home page was unreachable.",
-      "items_new": 1,
-      "items_updated": 4,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in TX only (HHSC's Budget Period 2 revised-narratives submission to CMS, 2026-08-28, procedural, low relevance -- a pipeline catch, not a new-in-the-gap event). Updated: TN's RAMP page discloses a previously-untracked Goal 4 (~$20.6M TennCare Shared Savings for Rural Health Clinic sustainability, RHTP funding not confirmed); TX Initiatives 3 (AI/telehealth) and 5 (cybersecurity) both got a secondhand, stale (2026-07-31) HHSC procurement-forecast signal of October/November 2026 postings respectively -- Allstar's two highest-relevance TX watch items, not independently confirmed; OK's microgrant award list was fully reconciled ($3,572,120.71 / 68 awards / 55 orgs, 3 counties with no awardee), closing a prior-run discrepancy flag though the gap vs. the NOFO's stated pool size remains open. AR, IL, IN, WI, MO, MS, LA, and Federal had no new or material changes this run. Not added (duplicate, 6th consecutive run surfaced): a CMS press release on Louisiana's $37.7M rural workforce investment, already tracked as LA:news:rhtp-y1-workforce-investments-37m since 2026-10-09. Watch items carried forward, all racing the 2026-10-30 Year-1 obligation deadline: MS WEI/PES-EmPATH awards (window through ~10-29); LA's six remaining Year-1 NOFO winner lists (denial notifications were due 10-16, now 3 days overdue with no list posted) and LA Rural Tech Catalyst Fund Cohort 1 results (still 'mid-October'); WI's overdue RTTF Round 1 awards; MO's IFB DSS26015 (~$40M) and TN's ~8 remaining competitive grant lines, both racing the deadline; TX/OK CMS Budget Period 2 allocation announcements expected ~2026-10-31; whether TX's Initiative 3/4 forecast postings (per the stale GovTech-reported forecast) actually materialize in October/November."
-    },
     {
       "date": "2026-10-20",
       "sources_checked": 70,
@@ -329,6 +318,17 @@
       "items_new": 2,
       "items_updated": 0,
       "email_sent": true
+    },
+    {
+      "date": "2026-12-01",
+      "sources_checked": 94,
+      "sources_failed": 24,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any of them. AR: www.arkansas.gov/tss procurement redirects to www.ark.org, proxy-blocked (403, persistent). IL: omb.illinois.gov CSFA pages and icahn.org proxy/DNS-blocked (persistent); il.amplifund.com opportunity list behind Illinois SSO; two hfs.illinois.gov PDFs and a medicaid.gov PDF fetched (200) but could not be text-extracted. IN: in.gov/gov/newsroom and /news-releases remain JS-rendered with no article text reachable. WI: dhs.wisconsin.gov/news/releases.htm 404s (node/147751 used instead); vendornet.wi.gov loads as a content-free JS shell with guessed subpaths 404ing. MO: health.mo.gov, bidnetdirect.com, bidbanana.thebidlab.com, fundinglandscape.com all proxy/DNS-blocked (could not independently confirm a possible third MO GME solicitation). TN: tndeptofhealth.caspio.app remains an unreadable JS shell (fell back to tn.gov static pages + search). MS: medicaid.ms.gov and mississippitoday.org proxy/DNS-blocked (persistent); www.ms.gov DFA bid search 403. LA: gov.louisiana.gov/news and LaPAC (wwwcfprd.doa.louisiana.gov) are JS-rendered/interactive-search with no static listings; ldh.la.gov itself reachable via curl with a browser User-Agent. TX: txsmartbuy.gov/esbd remains JS-driven, not keyword-searchable via fetch; resources.hhs.texas.gov/rfa/hhs0017519 404s (Initiative 3 RFA not yet listed under guessed slug). OK: rhtp-funding-recipients.html remains a non-scrapable Power BI widget; ok.gov/dcs/solicit search form not drivable by fetch. Federal: cms.gov/newsroom/press-releases 404s (cms.gov/newsroom homepage used instead, limited to a short recent list); www.gao.gov (incl. GAO-27-108853 PDF) DNS-unreachable, 12th consecutive run.",
+      "items_new": 5,
+      "items_updated": 11,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in IL, IN, WI, TN, MS, LA (emailed); no email-worthy news for AR, MO, TX, OK or Federal this run. IL: Hospital Transformation Planning Grant now shows 75 active sub-awards (0 -> 75) with 5 named hospital recipients surfaced via secondary source (unconfirmed, omb.illinois.gov blocked); Healthcare Transformation Collaboratives got refined per-recipient dollar figures within the already-tracked range. IN: GROW regional sub-recipient rosters amended -- Region 1 gained Parkview Goshen Hospital; Regions 2, 3, 5, 6 each lost multiple named sub-recipients vs the 2026-09-29 snapshot with no IDOH announcement found explaining the contraction (Region 5's loss of a Mobile Integrated Health/EMS program is RPM-adjacent and worth re-checking). WI: 4 new items -- three UWPHI workforce contracts (Workforce Conditions Study $250K, Cost/Implementation/Impact Study $500K, Technical Assistance $1.5M) and a Medicaid CHW reimbursement State Plan Amendment in progress; also found but NOT emailed/logged as a separate item: a DHS-vs-DPI award-status conflict on the Rural LEA Healthcare Career Pathways Grant (data-quality note only, not a funding event -- DPI's own page, the authoritative source, is unchanged from the already-tracked award). MO: no new or materially-changed items; a possible third GME solicitation (BidNet #443718459195) could not be confirmed as distinct from the already-tracked unconfirmed GME RFP -- health.mo.gov and bidnetdirect.com both blocked this session. TN: RAMP (the $104.4M TennCare-funded companion program) issued Notice of Award to applicants 2026-11-23 -- itemized recipient list not yet public, watch next run; a TDH press release corroborating the already-tracked FY2027 $210.34M federal figure was found but NOT treated as material (no dollar change, just added ranking/quote context) and not emailed. MS: the statewide HIE/HDU vendor-selection procurement update is secondary-sourced only (Mississippi Today snippet, article itself proxy-blocked) and newly raises doubt about whether this specific procurement is actually RHTP-funded (MSDH told the reporter it 'cannot speak for RHTP requirements') -- emailed with that caveat; the three other pending MS award outcomes (Innovative Pilot Program, EHR Replacement, and this HIE/HDU RFP) remain unresolved. LA: Year 2 NOFO timing narrowed from 'Jan-Mar 2027, staggered' to specifically 'January 2027,' and Year 1 award notifications are now confirmed complete (2026-10-30) with contract execution finishing November 2026; a new low-relevance Year 1 Feedback Survey was found and logged but not emailed. TX: Initiative 1/4/6 award totals grew incrementally (392 contracts/~$630.77M, up from 379/$619.08M) -- routine weekly drift, consistent with prior runs' treatment of this item, updated in the record but not emailed; Allstar's priority Initiatives 2/3/5 remain unchanged (Initiative 2 open to 2027-01-08; 3 and 5 still tentative). OK: one new $0 TAGGS administrative-supplement action, non-material, not logged as an update. FEDERAL: no new program-wide or qualifying state-specific CMS actions found beyond what's already tracked."
     }
   ],
   "items": [
@@ -520,12 +520,13 @@
       "title": "RHTP \u2014 Transforming Rural Healthcare Delivery: Hospital Transformation (Planning Grants)",
       "url": "https://il.amplifund.com/Public/Opportunities/Details/718067c2-ffd1-4f38-ad4f-082e500132f3",
       "amount": "up to $28,191,393 total (~$290,000/hospital, up to 97 hospitals)",
-      "recipients": "97 eligible rural/critical-access hospitals in Illinois",
+      "recipients": "97 eligible rural/critical-access hospitals in Illinois; partial named recipients surfaced (unconfirmed, secondary-sourced): Southern Illinois Hospital Services ($1,427,412, award start 10/16/2026); Decatur Memorial Hospital, Deaconess Illinois Red Bud Regional Hospital, Ferrell Hospital Community Foundation, Hammond Henry Hospital District (~$356,853-$356,854 each, award start 10/02/2026). Full 75-recipient roster not independently confirmed.",
       "deadline": "Opened 2026-05-19, closed 2026-06-17",
-      "status": "Closed; awardee list not yet published",
-      "description": "Year 1 planning grants leading into competitive Years 2-5 Implementation Grants.",
+      "status": "Closed; Illinois's CSFA program listing (CSFA 478-00-3979) now shows 75 active sub-awards (up from 0), indicating Year 1 planning-grant money is flowing to specific hospitals. HFS has not published a formal itemized recipient list on a primary page reachable this run (omb.illinois.gov is blocked for this session); the 75-award count and names below come from a secondhand WebSearch snippet of that page, not a direct fetch -- unconfirmed pending direct access.",
+      "description": "Year 1 planning grants leading into competitive Years 2-5 Implementation Grants. HFS's opportunity page still anticipates hospitals applying for the Years 2-5 competitive Implementation Grants by December 2026.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-10"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "High relevance -- these planning grants feed directly into competitive multi-year Implementation Grants for hospital IT/interoperability/telehealth infrastructure, Allstar's core lane; the shift from 0 to 75 active awards signals money is moving and a Years 2-5 Implementation Grant RFA (expected ~December 2026) is imminent."
     },
     {
       "id": "IL:nofo:community-care-infrastructure",
@@ -545,13 +546,14 @@
       "type": "nofo",
       "title": "RHTP \u2014 Transforming Rural Healthcare Delivery: Healthcare Transformation Collaboratives",
       "url": "https://il.amplifund.com/Public/Opportunities/Details/d66b3b5e-df2a-4b6d-a1ce-ace5d7a1a3d7",
-      "amount": "Up to $8,000,000/year for 5 years; individual awards $1,000,000\u2013$3,000,000 per collaborative (was: amount not stated)",
+      "amount": "Up to $8,000,000/year for 5 years; individual awards $1,000,000-$3,000,000 per collaborative. Refined (secondary-sourced, unconfirmed on a primary page) per-recipient figures within that range: OSF Healthcare System ~$2.3M, SIHF Healthcare ~$2.3M, Carle Foundation $2,187,135 (grant period 8/1/2026-6/30/2027); Egyptian Health Department/Integrated Hub amount not found. The official NOFO page itself still shows only the range, no awardee list.",
       "recipients": "Four pre-designated, non-competitive Healthcare Transformation Collaboratives: Carle Health/Vermilion County Community Health Collaborative; SIHF Healthcare/East St. Louis Health Transformation Partnership; Egyptian Health Department/Integrated Hub; OSF Healthcare/Medicaid Innovation Collaborative",
       "deadline": "not stated",
       "status": "Open on Euna/AmpliFund portal; non-competitive, ~4 grants expected",
       "description": "Collaborative model NOFO track under RHTP.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-22"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Moderate relevance -- these four non-competitive collaboratives often build shared data/interoperability infrastructure across member sites; clearer per-recipient dollar figures now available for 3 of 4 (unconfirmed on a primary source)."
     },
     {
       "id": "IL:award:icahn-rhtp-grant-agreements",
@@ -715,12 +717,13 @@
       "title": "GROW Regional Grant \u2014 Region 1 (Northwest Indiana)",
       "url": "https://www.giant.fm/marshall-county/news/local-news/marshall-county-among-10-counties-to-share-in-12-6-million-rural-healthcare-grant/",
       "amount": "$12,600,000",
-      "recipients": "26 named sub-recipients (full roster published 2026-09-29, replacing county-level list): Affiliated Service Providers of Indiana; enFocus Inc.; Maple City Health Care Center; NWI Food Council Inc.; University of Notre Dame; Community Hospital of Bremen; Franciscan Health Rensselaer; Marshall County Community Foundation; Pulaski Memorial Hospital; Woodlawn Hospital; CoAction; Goshen Health System; Marshall County HOPE Inc.; REAL Services Inc.; Community Foundation of Elkhart County; HealthLinc; Michiana Behavioral Health; Saint Joseph Regional Medical Center Plymouth Campus Inc.; Cultivate Food Rescue; Indiana Immunization Coalition; NorthShore Health Centers; Saint Joseph's College; Elkhart General Hospital; Jasper Newton Foundation Inc.; Northwest Health Starke Hospital; Starke County EMS.",
+      "recipients": "27 named sub-recipients (26 -> 27; added Parkview Goshen Hospital, verified directly against live page HTML): Affiliated Service Providers of Indiana; enFocus Inc.; Maple City Health Care Center; NWI Food Council Inc.; University of Notre Dame; Community Hospital of Bremen; Franciscan Health Rensselaer; Marshall County Community Foundation; Pulaski Memorial Hospital; Woodlawn Hospital; CoAction; Goshen Health System; Marshall County HOPE Inc.; REAL Services Inc.; Community Foundation of Elkhart County; HealthLinc; Michiana Behavioral Health; Saint Joseph Regional Medical Center Plymouth Campus Inc.; Cultivate Food Rescue; Indiana Immunization Coalition; NorthShore Health Centers; Saint Joseph's College; Elkhart General Hospital; Jasper Newton Foundation Inc.; Northwest Health Starke Hospital; Starke County EMS; Parkview Goshen Hospital.",
       "deadline": "n/a (awarded)",
       "status": "Announced early Sept 2026",
       "description": "Region 1 GROW Regional Grant award announced by Gov. Braun.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-29"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Medium relevance -- a new anchor hospital (Parkview Goshen) added to Region 1's roster is a fresh potential IT/health-system target for Allstar."
     },
     {
       "id": "IN:award:grow-region-5-west-central-indiana",
@@ -728,12 +731,13 @@
       "title": "GROW Regional Grant \u2014 Region 5 (West-Central Indiana)",
       "url": "https://www.bhnet.org/80481/clay-part-of-region-to-16-7-million-in-grow-grants-brazil-times/",
       "amount": "$16,700,000",
-      "recipients": "16 named sub-recipients (full roster published 2026-09-29): Area 10 Council on Aging of Monroe and Owen Counties; Harsha Behavioral Center; Putnam County Hospital; Union Health Inc.; Cummins Behavioral Health Systems; Indiana Health Centers Inc.; St. Vincent Clay Hospital Inc.; Union Hospital Clinton; Greene County General Hospital; Owen County EMS; Sullivan County Ambulance Service; Valley Professionals Community Health Center; Hamilton Center Inc.; Putnam County EMS (Mobile Integrated Health Program); Sullivan County Community Hospital; West Central Indiana Economic Development District.",
+      "recipients": "13 named sub-recipients (16 -> 13); no longer listed: Area 10 Council on Aging of Monroe and Owen Counties; Putnam County EMS (Mobile Integrated Health Program); West Central Indiana Economic Development District. Remaining roster: Harsha Behavioral Center; Putnam County Hospital; Union Health Inc.; Cummins Behavioral Health Systems; Indiana Health Centers Inc.; St. Vincent Clay Hospital Inc.; Union Hospital Clinton; Greene County General Hospital; Owen County EMS; Sullivan County Ambulance Service; Valley Professionals Community Health Center; Hamilton Center Inc.; Sullivan County Community Hospital.",
       "deadline": "n/a (awarded)",
       "status": "Announced early Sept 2026",
       "description": "Region 5 GROW Regional Grant award.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-29"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Low relevance overall, but the removal of Putnam County EMS's Mobile Integrated Health Program (RPM/mobile-health-adjacent) is worth a second look next run given Allstar's RPM focus."
     },
     {
       "id": "IN:award:grow-region-6-southeastern-indiana",
@@ -741,12 +745,13 @@
       "title": "GROW Regional Grant \u2014 Southeastern Indiana (Region 6)",
       "url": "https://wrbiradio.com/se-indiana-receives-federal-health-grant/",
       "amount": "$13,000,000",
-      "recipients": "32 named sub-recipients (full roster published 2026-09-29), including: Rush Memorial Hospital; Margaret Mary Community Hospital; Decatur County Memorial Hospital; Ascension St. Vincent Jennings; St. Elizabeth Dearborn; Aspire Indiana Health; INcompass Healthcare; Centerstone; LifeStream; plus county health departments, YMCAs and other community organizations (Aging and Community Services of South Central Indiana; Decatur Shelby County YMCA; Jennings County Coordinating Council; Ripley County Health Department; Switzerland County YMCA; East Indiana Area Health Education Center; Jennings County Health Department; Tech Literacy Services; Franklin County Health Department; LifeSpan Resources; Scott County Health Department; Valcore Recover LLC; The Scott County Partnership; Well Care Community Health; Dearborn County Health Department; Infants in BLOOM LLC; LifeTime Resources; Southeast Indiana YMCA; Decatur County Health Department; Inspire Success Inc.; Jefferson County Health Department; Ohio County Health Department; Switzerland County Health Department).",
+      "recipients": "30 named sub-recipients (32 -> 30; at least 2 removed): no longer listed: Aging and Community Services of South Central Indiana; Jennings County Coordinating Council. Remaining roster unchanged otherwise: Rush Memorial Hospital; Margaret Mary Community Hospital; Decatur County Memorial Hospital; Ascension St. Vincent Jennings; St. Elizabeth Dearborn; Aspire Indiana Health; INcompass Healthcare; Centerstone; LifeStream; Decatur Shelby County YMCA; Ripley County Health Department; Switzerland County YMCA; East Indiana Area Health Education Center; Jennings County Health Department; Tech Literacy Services; Franklin County Health Department; LifeSpan Resources; Scott County Health Department; Valcore Recover LLC; The Scott County Partnership; Well Care Community Health; Dearborn County Health Department; Infants in BLOOM LLC; LifeTime Resources; Southeast Indiana YMCA; Decatur County Health Department; Inspire Success Inc.; Jefferson County Health Department; Ohio County Health Department; Switzerland County Health Department.",
       "deadline": "n/a (awarded)",
       "status": "Announced early Sept 2026",
       "description": "Southeastern Indiana regional coalition GROW award.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-29"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Low relevance -- non-IT community orgs removed; part of the same roster-attrition pattern seen across Regions 2, 3 and 5 this run."
     },
     {
       "id": "IN:award:grow-region-7-south-central-indiana",
@@ -767,12 +772,13 @@
       "title": "GROW Regional Grant \u2014 Region 3 (West-Central Indiana)",
       "url": "https://www.newsbug.info/monticello_herald_journal/news/white-county-among-recipients-of-grow-initiative-grant/article_c6909ed8-9440-48e2-be6d-3206eaa90cb0.html",
       "amount": "$9,700,000",
-      "recipients": "23 named sub-recipients (full roster published 2026-09-29): Area IV Agency on Aging and Community Action Programs; Clinton County EMS; Healthy Communities of Clinton County; Open Door Health Clinic Inc.; St. Vincent Williamsport Hospital Inc.; Benton County Emergency Ambulance Service; Clinton County Health Department; Indiana Diaper Bank; Paul Phillippe Resource Center; Valley Oaks Health Inc.; Boone County Senior Services; Community Action Program Inc of Western Indiana; Indiana Immunization Coalition; Phoenix Paramedic Solutions LLC; White County Council on Aging; Carroll County Council on Aging; Crawfordsville Area Transit; Indiana University Health Inc.; Purdue University; City of Crawfordsville (Mobile Integrated Health); Franciscan Health Foundation; Monticello Fire Department; Riggs Community Health Center Inc.",
+      "recipients": "18 named sub-recipients (23 -> 18, at least 5 removed vs the 2026-09-29 snapshot): no longer listed: Open Door Health Clinic Inc.; Paul Phillippe Resource Center; Boone County Senior Services; White County Council on Aging; Crawfordsville Area Transit. Remaining roster includes: Area IV Agency on Aging and Community Action Programs; Clinton County EMS; Healthy Communities of Clinton County; St. Vincent Williamsport Hospital Inc.; Benton County Emergency Ambulance Service; Clinton County Health Department; Indiana Diaper Bank; Valley Oaks Health Inc.; Carroll County Council on Aging; Indiana University Health Inc.; Purdue University; City of Crawfordsville (Mobile Integrated Health); Franciscan Health Foundation; Monticello Fire Department; Riggs Community Health Center Inc.; Community Action Program Inc of Western Indiana; Indiana Immunization Coalition; Phoenix Paramedic Solutions LLC.",
       "deadline": "n/a (awarded)",
       "status": "Announced 2026-09-11",
       "description": "Region 3 GROW Regional Grant award, the 5th of 8 regional coalitions confirmed.",
       "first_seen": "2026-09-14",
-      "last_updated": "2026-09-29"
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Low relevance -- non-IT community/aging orgs removed; part of the same unexplained roster-attrition pattern seen across Regions 2, 3, 5 and 6 this run."
     },
     {
       "id": "IN:award:grow-regions-2-3-4-8-unconfirmed",
@@ -1536,10 +1542,10 @@
       "amount": "$104.4 million in TennCare Shared Savings allocated to TDH for RAMP (Goals 1-3), PLUS a newly-disclosed Goal 4: approximately $20.6 million in TennCare Shared Savings for Rural Health Clinic (RHC) Sustainability, administered separately by TennCare (not TDH). Combined FY27 TennCare Shared Savings commitment to rural healthcare transformation is ~$125 million. RHTP funding itself still not confirmed for RAMP.",
       "recipients": "not yet announced",
       "deadline": "2026-09-30, 2:00 PM CT",
-      "status": "Open solicitation with published tiers: Rural Capital Projects (one $40M, one $20M, two $10M, two $5M, four up to $2.5M awards -- $5M tier newly confirmed 2026-09-24, previously missing); Competitive Grant Extensions for RHTP-aligned projects; Primary Care Seed Funding (eight $500K + one $427.5K awards, targeting pediatric/obstetric provider-shortage areas). Official page: https://www.tn.gov/health/ramp.html (contact Competitive.Health@tn.gov, subject 'ATTN: RAMP'). Page still states 'Applications are now open' even though the tracked Goals 1-3 deadline (2026-09-30) has passed; no new deadline published for Goal 4 -- ambiguous, watching next run.",
-      "description": "State-funded (not federal RHTP) rural healthcare modernization program intended to complement federal RHTP investments.",
+      "status": "RAMP Notice of Award issued to applicant organizations on 2026-11-23 (per tn.gov/health/ramp.html, last updated 2026-11-30). The page's dedicated 'Notice of Awards' tab does not yet contain a published recipient list or dollar amounts, only the announcement banner. Funding tiers unchanged: Rural Capital Projects (one $40M, one $20M, two $10M, two $5M, four up to $2.5M awards); Competitive Grant Extensions for RHTP-aligned projects; Primary Care Seed Funding (eight $500K + one $427.5K awards).",
+      "description": "State-funded (not federal RHTP) rural healthcare modernization program intended to complement federal RHTP investments. Awards now issued to applicants; itemized recipient list not yet public.",
       "first_seen": "2026-09-15",
-      "last_updated": "2026-10-19"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "TN:document:tn-rhtf-full-application",
@@ -3266,13 +3272,13 @@
       "title": "GROW Regional Grant \u2014 Region 2 (Northeast Indiana)",
       "url": "https://www.in.gov/grow-rural-health/files/IDOH%20Region%202%20Press%20Release.pdf",
       "amount": "$20,700,000",
-      "recipients": "29 named sub-recipients (full roster published 2026-09-29, replacing county-level list): Adams County Memorial Hospital; Cole Center YMCA; Kosciusko Community YMCA; Parkview Hospital; Wells County Council on Aging; Ball State University; Kosciusko County Clubhouse; LaGrange County Health Department; Parkview Huntington Family YMCA; YMCA of Dekalb County; Bluffton Health System LLC; Dukes Health System LLC; Living Well in Wabash County CoA; Steuben County Council on Aging; YMCA of Greater Fort Wayne; Cameron Memorial Community Hospital; Healthy Community Coalition of Kosciusko County; Miami County YMCA; The Community Health Clinic; YMCA of Steuben County; Cass Area Transit; Huntington County Council on Aging; Noble County Council on Aging; Turnstone Center for Children and Adults with Disabilities; YWCA of Northeast Indiana; City of Warsaw; Indiana Health Centers Inc.; Northeastern Center; Wabash County YMCA.",
+      "recipients": "22 named sub-recipients (29 -> 22, verified via direct HTML diff against the live page); no longer listed: Wells County Council on Aging; Bluffton Health System LLC; Living Well in Wabash County CoA; Steuben County Council on Aging; Cass Area Transit; Huntington County Council on Aging; Noble County Council on Aging. Remaining roster: Adams County Memorial Hospital; Cole Center YMCA; Kosciusko Community YMCA; Parkview Hospital; Ball State University; Kosciusko County Clubhouse; LaGrange County Health Department; Parkview Huntington Family YMCA; YMCA of Dekalb County; Dukes Health System LLC; YMCA of Greater Fort Wayne; Cameron Memorial Community Hospital; Healthy Community Coalition of Kosciusko County; Miami County YMCA; The Community Health Clinic; YMCA of Steuben County; Turnstone Center for Children and Adults with Disabilities; YWCA of Northeast Indiana; City of Warsaw; Indiana Health Centers Inc.; Northeastern Center; Wabash County YMCA.",
       "deadline": "n/a (awarded)",
       "status": "Announced 2026-09-03 by Gov. Braun/IDOH; largest of the 8 regional awards",
-      "description": "Region 2 GROW Regional Grant. Includes Project ECHO, remote patient monitoring, cardiometabolic clinics, specialty referral pathways, mobile health/diagnostics, telehealth-supported workforce models, rural transportation modernization. 7th of 8 regions confirmed.",
-      "why_it_matters": "Medium-high relevance \u2014 explicit RPM and telehealth-supported care model components; anchor hospitals are candidate targets for health-IT/cybersecurity engagement.",
+      "description": "Region 2 GROW Regional Grant. Includes Project ECHO, remote patient monitoring, cardiometabolic clinics, specialty referral pathways, mobile health/diagnostics, telehealth-supported workforce models, rural transportation modernization. Sub-recipient roster contracted from 29 to 22 orgs vs the 2026-09-29 snapshot with no IDOH announcement or changelog found explaining the change.",
+      "why_it_matters": "Low relevance (removed orgs are mostly aging-services/YMCA/transit, not IT targets) -- notable mainly as part of a broader, unexplained roster-attrition pattern across multiple GROW regions this run.",
       "first_seen": "2026-09-22",
-      "last_updated": "2026-09-29"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "IN:award:grow-region-8-southwest-indiana",
@@ -5244,11 +5250,11 @@
       "amount": "amount not stated",
       "recipients": "not stated \u2014 vendor/coordinating party not yet selected",
       "deadline": "Posted 2026-10-02; responses were due 2026-11-03, 3:00pm (now closed)",
-      "status": "Responses received 2026-11-03; outcome/vendor selection not yet announced",
+      "status": "Responses received 2026-11-03; vendor selection not yet formally announced on a primary MS source. Secondary coverage (Mississippi Today, 2026-11-12 -- article itself unreachable this run, blocked at the session proxy; sourced via WebSearch snippet) reports the vendor-selection process is continuing, with HIE/HDU services expected to begin 'in January' (2027); MSDH told the reporter it 'cannot speak for RHTP requirements' when asked to confirm the RHTP funding tie for this specific procurement -- the clearest ambiguity yet on whether this draws on RHTP dollars. RHTP funding not confirmed for this specific procurement; re-verify from a primary MS source when mississippitoday.org or medicaid.ms.gov become reachable.",
       "description": "MSDH OpenGov procurement opportunity seeking a party to lead planning, coordination, implementation, and ongoing support of Mississippi's statewide Health Information Exchange and future Health Data Utility, including cross-EHR provider onboarding, interoperability standards, data governance/privacy, and clinical/public-health data-exchange coordination. Appears to be the concrete follow-on to the already-tracked HIE design-consultant staffing posting (MS:solicitation:hie-consultant-knowledge-services).",
       "first_seen": "2026-10-08",
-      "last_updated": "2026-11-05",
-      "why_it_matters": "HIGH relevance \u2014 this is the lead vendor procurement for Mississippi's statewide HIE/Health Data Utility, core to Allstar's interoperability/health-IT practice. Window has closed with no decision yet; watch for a vendor selection announcement next."
+      "last_updated": "2026-12-01",
+      "why_it_matters": "Still HIGH relevance if RHTP-funded -- this remains the lead vendor procurement for Mississippi's statewide HIE/Health Data Utility, core to Allstar's interoperability/health-IT practice -- but the RHTP funding tie for this specific item is now explicitly in question per MSDH's own statement; verify before advising clients on timing or funding source."
     },
     {
       "id": "LA:document:epic-interest-survey",
@@ -5333,13 +5339,13 @@
       "type": "award",
       "title": "HHSC Publishes First Consolidated \"Rural Texas Strong\" Award Recipients List (Initiatives 1, 4, 6)",
       "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/rural-hlth-prgm/rhtp-award-recipients.xlsx",
-      "amount": "Per HHSC's program-page summary (spreadsheet itself still Akamai-blocked): Initiative 1 \u2014 105 contracts executed, $409,961,527.29 (was 104/$403,064,187.29); Initiative 4 \u2014 150 awarded, $86,147,118.56 (was 139/$78,930,567.54); Initiative 6 \u2014 124 awarded, $122,967,905.24 (was 111/$111,131,745.42). Combined $619,076,551.09 across 379 contracts (was $593,126,500.63/354). Initiatives 2/3/5 still $0/TBD.",
+      "amount": "Per HHSC's program-page summary (spreadsheet itself still Akamai-blocked): Initiative 1 -- 107 contracts executed, $414,489,527.29 (was 105/$409,961,527.29); Initiative 4 -- 153 awarded, $87,960,717.43 (was 150/$86,147,118.56); Initiative 6 -- 132 awarded, $128,319,596.29 (was 124/$122,967,905.24). Combined ~$630,769,841 across 392 contracts (was $619,076,551.09/379). Initiatives 2/3/5 still $0/TBD.",
       "recipients": "379 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
       "deadline": "n/a \u2014 results list, updated weekly by HHSC",
       "status": "Continued incremental contract execution under already-announced tranches; no new standalone press release.",
-      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Fully-executed contracts jumped from 241/$452.6M to 294/$515.7M (2026-11-05 to 2026-11-12); total intent-to-award pool unchanged at $673,992,493.67.",
+      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08), Initiatives 3 and 5 remain 'tentative' (target opens 2026-12-03 and 2026-12-16 respectively).",
       "first_seen": "2026-10-12",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "TN:nofo:perinatal-telehealth-rfgp-34347-98027",
@@ -6461,12 +6467,12 @@
       "url": "https://ldh.la.gov/assets/docs/Secretary/RHTP/AC_Meeting_11.05.2026.pdf",
       "amount": "n/a",
       "recipients": "n/a",
-      "deadline": "All Year 2 NOFOs (including an EHR voucher NOFO) now targeted January\u2013March 2027, staggered",
-      "status": "Supersedes earlier note that RCCB Year 2 applications would reopen ~Nov 2026 \u2014 no evidence that reopening occurred",
+      "deadline": "LDH's live RHTP program page (ldh.la.gov/page/rural-health-transformation-program, fetched 2026-12-01) now states under 'Important Dates': 'RHTP Budget Year 2 anticipated funding announcements - January 2027' (narrowed from the previously-tracked January-March 2027, staggered range; no March endpoint given now).",
+      "status": "Supersedes earlier note that RCCB Year 2 applications would reopen ~Nov 2026 -- no evidence that reopening occurred. Same page now also confirms: 'All RHTP Budget Year 1 award notifications have been completed as of October 30, 2026. Contract execution will be completed in November 2026.'",
       "description": "LDH's Nov 5, 2026 Advisory Council \"BP 2 Funding Status\" slide revises the Year 2 NOFO timeline.",
-      "why_it_matters": "Affects timing of Allstar's EHR-voucher-adjacent opportunity. Medium relevance.",
+      "why_it_matters": "Medium relevance -- narrows the expected window for Allstar's EHR-voucher-adjacent opportunity from a 3-month range to specifically January 2027; watch closely as that date approaches.",
       "first_seen": "2026-11-23",
-      "last_updated": "2026-11-23"
+      "last_updated": "2026-12-01"
     },
     {
       "id": "TX:news:initiative5-november-forecast-timing",
@@ -6678,6 +6684,76 @@
       "why_it_matters": "Medium relevance \u2014 likely previews Year 2 NOFO guidance (including any EHR/HIE follow-on opportunities), directly relevant to Allstar's health-IT/interoperability practice; worth watching for what it reveals about Year 2 timing and scope.",
       "first_seen": "2026-11-30",
       "last_updated": "2026-11-30"
+    },
+    {
+      "id": "WI:award:uwphi-workforce-conditions-study",
+      "type": "award",
+      "title": "Workforce Conditions Study (UW Population Health Institute)",
+      "url": "https://www.dhs.wisconsin.gov/rhtp/workforce.htm",
+      "amount": "$250,000",
+      "recipients": "UW Population Health Institute (UWPHI)",
+      "deadline": "n/a",
+      "status": "Listed as a Budget Year 1 RHTP workforce-initiative line item on DHS's workforce.htm (rev. 2026-11-18); no further progress status given.",
+      "description": "RHTP-funded study of rural healthcare workforce conditions, distinct from UWPHI's already-tracked County Health Rankings & Roadmaps and Envision awards.",
+      "why_it_matters": "Low-medium relevance -- a workforce-research contract, tangential to Allstar's core IT/data practice.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "WI:award:uwphi-cost-implementation-impact-study",
+      "type": "award",
+      "title": "Cost, Implementation, and Impact Study (UW Population Health Institute)",
+      "url": "https://www.dhs.wisconsin.gov/rhtp/workforce.htm",
+      "amount": "$500,000",
+      "recipients": "UW Population Health Institute",
+      "deadline": "n/a",
+      "status": "Budget Year 1 line item, no further status given.",
+      "description": "Evaluation study of cost/implementation/impact of RHTP workforce initiatives.",
+      "why_it_matters": "Low-medium relevance -- evaluation/data-analysis contract, loosely adjacent to Allstar's data-platform practice.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "WI:award:uwphi-technical-assistance",
+      "type": "award",
+      "title": "Technical Assistance (UW Population Health Institute)",
+      "url": "https://www.dhs.wisconsin.gov/rhtp/workforce.htm",
+      "amount": "$1,500,000",
+      "recipients": "UW Population Health Institute",
+      "deadline": "n/a",
+      "status": "Budget Year 1 line item, no further status given.",
+      "description": "TA funding supporting RHTP workforce-initiative grantees, administered by UWPHI.",
+      "why_it_matters": "Low-medium relevance -- consulting/TA support adjacent to Allstar's advisory practice.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "WI:nofo:medicaid-chw-spa",
+      "type": "nofo",
+      "title": "Medicaid State Plan Amendment for Community Health Worker Reimbursement",
+      "url": "https://www.dhs.wisconsin.gov/rhtp/workforce.htm",
+      "amount": "amount not stated",
+      "recipients": "n/a (WI Medicaid/DMS policy process)",
+      "deadline": "Anticipated effective date stated inconsistently on the page: intro text says 'starting in 2028,' the SPA-specific line says 'by 2029.'",
+      "status": "In progress toward CMS approval.",
+      "description": "RHTP-funded effort to amend Wisconsin's Medicaid State Plan to allow CHW service reimbursement; underpins the already-tracked CHW training-provider grant track.",
+      "why_it_matters": "Low relevance -- a Medicaid policy/regulatory change, not a direct technology or vendor opportunity, though worth monitoring as it will shape future CHW-related procurement.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "id": "LA:document:year1-feedback-survey",
+      "type": "document",
+      "title": "Year 1 Feedback Survey (ORHTS)",
+      "url": "https://ldh.la.gov/page/rural-health-transformation-program",
+      "amount": "n/a",
+      "recipients": "n/a -- public/provider input only, not a funding action",
+      "deadline": "not stated",
+      "status": "Newly listed on LDH's RHTP page alongside the three already-tracked surveys (EPIC Interest, EHR & Interoperability Planning, VBC/APM Readiness). No page-level timestamp.",
+      "description": "New survey link soliciting stakeholder feedback on Louisiana's RHTP Year 1 performance, presumably to inform Year 2 design.",
+      "why_it_matters": "Low relevance -- an informational feedback survey, not a funding/procurement action. Logged for completeness only.",
+      "first_seen": "2026-12-01",
+      "last_updated": "2026-12-01"
     }
   ]
 }
