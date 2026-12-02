@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "runs": [
-    {
-      "date": "2026-10-20",
-      "sources_checked": 70,
-      "sources_failed": 13,
-      "sources_failed_note": "AR: arkansas.gov/ark.gov procurement portal (DNS/connect_rejected). IL: il.amplifund.com Opportunities listing and bidbuy.illinois.gov (SSO/login walls, worked around via direct opportunity-detail URLs where possible); omb.illinois.gov CSFA pages (DNS/connect_rejected); icahn.org (DNS/connect_rejected). WI: vendornet.wi.gov (JS SPA, no content); dhs.wisconsin.gov/news/releases.htm (404). MO: missouribuys.mo.gov interactive bid search (JS, not queryable); memsa.org/rht-funding (empty content). TN: tn.gov/content/tn/health/procurement.html (HTTP 403); tndeptofhealth.caspio.app Partner Portal (JS SPA, empty). MS: medicaid.ms.gov (404, site rebuild); ms.gov DFA bid grid (JS, not queryable). LA: ldh.la.gov/news (JS-rendered nav only via curl); gov.louisiana.gov/news and LaPAC (JS/non-searchable). TX: txsmartbuy.gov/esbd (JS, not queryable). OK: ok.gov/dcs/solicit (JS, not queryable). cms.gov/newsroom/press-releases returned 404 (moved); worked around via cms.gov/newsroom and medicaid.gov/resources-for-states/rural-health. No primary state program-home page was unreachable.",
-      "items_new": 0,
-      "items_updated": 1,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "All ten states and federal sources checked directly (program-home pages, NOFO/resource pages, press rooms, TAGGS federal award records, web-search fallback) against seen.json by id/URL/title, cross-verified with an independent second pass for every state. New in LA only: LDH's Important Dates block now marks denial notifications for all six remaining Year 1 NOFOs as Completed (deadline was 2026-10-16) and confirms Notice of Intent to Contract Announcements went out 2026-10-02 for all six -- updates LA:deadline:denial-notifications-remaining-strategies-oct16; no public award list with names/amounts posted yet. AR, IL, IN, WI, MO, TN, MS, TX, OK, and Federal: confirmed no new or material changes. (An earlier same-day draft of this run record, produced by a sub-agent that overran its assigned scope, incorrectly logged this as a fully quiet run with no email; this entry corrects that.) Watch items carried forward, all racing or past the 2026-10-30 Year-1 obligation deadline: MS WEI/PES-EmPATH awards (window closing); LA's six remaining Year-1 NOFO public award lists (NOI confirmed sent 10-02, denial notices completed 10-16, but no recipient list yet) and LA Rural Tech Catalyst Fund Cohort 1 results (still 'anticipated mid-October', not yet announced); WI RTTF Round 1 awards (Advisory Council met/meets 2026-10-22, no result posted); MO IFB DSS26015 (~$40M) results; TN's ~8 remaining competitive grant lines; TX Initiatives 2/3/5 (patient portals/AI-telehealth/cybersecurity -- HIGH relevance) now showing an official HHSC timeline with estimated Nov 2026-Jan 2027 windows; TX/OK CMS Budget Period 2 allocation announcements expected ~2026-10-31."
-    },
     {
       "date": "2026-10-21",
       "sources_checked": 77,
@@ -329,6 +318,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in IL, IN, WI, TN, MS, LA (emailed); no email-worthy news for AR, MO, TX, OK or Federal this run. IL: Hospital Transformation Planning Grant now shows 75 active sub-awards (0 -> 75) with 5 named hospital recipients surfaced via secondary source (unconfirmed, omb.illinois.gov blocked); Healthcare Transformation Collaboratives got refined per-recipient dollar figures within the already-tracked range. IN: GROW regional sub-recipient rosters amended -- Region 1 gained Parkview Goshen Hospital; Regions 2, 3, 5, 6 each lost multiple named sub-recipients vs the 2026-09-29 snapshot with no IDOH announcement found explaining the contraction (Region 5's loss of a Mobile Integrated Health/EMS program is RPM-adjacent and worth re-checking). WI: 4 new items -- three UWPHI workforce contracts (Workforce Conditions Study $250K, Cost/Implementation/Impact Study $500K, Technical Assistance $1.5M) and a Medicaid CHW reimbursement State Plan Amendment in progress; also found but NOT emailed/logged as a separate item: a DHS-vs-DPI award-status conflict on the Rural LEA Healthcare Career Pathways Grant (data-quality note only, not a funding event -- DPI's own page, the authoritative source, is unchanged from the already-tracked award). MO: no new or materially-changed items; a possible third GME solicitation (BidNet #443718459195) could not be confirmed as distinct from the already-tracked unconfirmed GME RFP -- health.mo.gov and bidnetdirect.com both blocked this session. TN: RAMP (the $104.4M TennCare-funded companion program) issued Notice of Award to applicants 2026-11-23 -- itemized recipient list not yet public, watch next run; a TDH press release corroborating the already-tracked FY2027 $210.34M federal figure was found but NOT treated as material (no dollar change, just added ranking/quote context) and not emailed. MS: the statewide HIE/HDU vendor-selection procurement update is secondary-sourced only (Mississippi Today snippet, article itself proxy-blocked) and newly raises doubt about whether this specific procurement is actually RHTP-funded (MSDH told the reporter it 'cannot speak for RHTP requirements') -- emailed with that caveat; the three other pending MS award outcomes (Innovative Pilot Program, EHR Replacement, and this HIE/HDU RFP) remain unresolved. LA: Year 2 NOFO timing narrowed from 'Jan-Mar 2027, staggered' to specifically 'January 2027,' and Year 1 award notifications are now confirmed complete (2026-10-30) with contract execution finishing November 2026; a new low-relevance Year 1 Feedback Survey was found and logged but not emailed. TX: Initiative 1/4/6 award totals grew incrementally (392 contracts/~$630.77M, up from 379/$619.08M) -- routine weekly drift, consistent with prior runs' treatment of this item, updated in the record but not emailed; Allstar's priority Initiatives 2/3/5 remain unchanged (Initiative 2 open to 2027-01-08; 3 and 5 still tentative). OK: one new $0 TAGGS administrative-supplement action, non-material, not logged as an update. FEDERAL: no new program-wide or qualifying state-specific CMS actions found beyond what's already tracked."
+    },
+    {
+      "date": "2026-12-02",
+      "sources_checked": 92,
+      "sources_failed": 20,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any of them. Persistent proxy/DNS-blocked hosts (recurring across runs): www.ark.org (AR procurement redirect target), omb.illinois.gov (IL CSFA detail pages, 403), icahn.org (IL), medicaid.ms.gov, www.ms.gov DFA bid search (403), kffhealthnews.org, bidnetdirect.com and health.mo.gov/gme (MO GME solicitations, still unconfirmed), memsa.org (timeout). JS-rendered/non-fetchable portals (expected limitation, not a true failure): il.amplifund.com (SSO wall), in.gov/gov/newsroom, vendornet.wi.gov, tndeptofhealth.caspio.app, gov.louisiana.gov/news, LaPAC, txsmartbuy.gov/esbd, ok.gov/dcs/solicit, oklahoma.gov rhtp-funding-recipients.html award dropdowns. cms.gov/newsroom/press-releases now 404s (worked around with cms.gov/Newsroom). TN RFP 34320-21227 solicitation-notice PDF 404s; a web-search-only August deadline lead for it could not be confirmed from source and was not reported.",
+      "items_new": 0,
+      "items_updated": 3,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in IN, OK (emailed); no email-worthy news for AR, WI, MO, TN, MS, LA, TX, or Federal this run. IN: two Award Recommendation Letters (MOCC Operations vendor RFP, dated 2026-09-25; Program Evaluator RFP, dated 2026-10-09) newly disclosed contract dollar values and full proposer/subcontractor rosters for awards already tracked by winner name since September -- material amount/recipient-detail updates, emailed. OK: OHCA EHR Expansion Vendor RFI closed on its 2026-12-01 deadline with no outcome posted yet -- status update, emailed, watch for a follow-on RFP. IL: a WebSearch-only, unconfirmed breakout figure ($18M) for the Mobile Healthcare Innovation NOFO surfaced via a secondary source (omb.illinois.gov itself proxy-blocked) -- not logged or emailed per the never-invent-a-figure guardrail, since it could not be confirmed on a primary page. TX: HHSC issued a formal press release for Initiative 2 (\"Rural Texas Patients in the Driver's Seat\") restating already-tracked figures and dates with no material change -- not logged or emailed. All other states/items re-checked against sources explicitly flagged pending in the 2026-12-01 run (MO GME RFPs, TN RAMP recipient list and 4 unresolved grant lines, MS Innovative Pilot Program/EHR Replacement/HIE-HDU/CLRS outcomes, LA Rural Tech Catalyst Fund Cohort 1 awards) remain genuinely unresolved rather than simply unchecked."
     }
   ],
   "items": [
@@ -798,26 +798,26 @@
       "type": "solicitation",
       "title": "RHTP01: Medical Operations Coordinator Center (MOCC) Operations RFP",
       "url": "https://app.govly.com/public/opportunities/16550975",
-      "amount": "amount not stated (contract funding contingent on federal award milestones)",
+      "amount": "5-yr max contract values: Patient Flow Innovations $26,362,844.00; Collaborative Fusion, Inc $3,698,932.00; Communicare Technology $11,629,000.00 (total approx $41.69M across the 3 co-selected vendors)",
       "recipients": "Patient Flow Innovations; Collaborative Fusion, Inc; Communicare Technology",
       "deadline": "2026-06-15 (closed)",
-      "status": "Awarded (Preliminary Notice of Award dated 2026-07-27) \u2014 three vendors selected as a team: Patient Flow Innovations, Collaborative Fusion, Inc, and Communicare Technology. Contract negotiations underway as of notice date.",
+      "status": "Award Recommendation Letter dated 2026-09-25 (supersedes the 2026-07-27 preliminary notice); contract finalization pending. 9 proposals evaluated (incl. Ambulance Management Services LTD, Collaborative Fusion Inc, Communicare Technology, Parkview Hospital Inc, Patient Flow Innovations, Professional Management Enterprises, Regenstrief, Syra Health, Teletracking Technologies). Patient Flow Innovations committed 52% of its contract value to Bravia Services (IVOSB subcontractor).",
       "description": "IDOH/Indiana DOA solicitation for a vendor to build/operate a statewide 24/7 hospital/EMS coordination hub, 5-year contract.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-22"
+      "last_updated": "2026-12-02"
     },
     {
       "id": "IN:solicitation:rhtp-program-evaluator-rfp",
       "type": "solicitation",
       "title": "RHTP Admin: Program Evaluator RFP",
       "url": "https://civiciq.com/public-rfp/indiana-dept-of-health-rhtp-program-evaluator-rfp-2026",
-      "amount": "amount not stated",
-      "recipients": "Public Policy Associates LLC",
+      "amount": "4-yr contract value $1,000,000.00 (5-yr option $1,250,000.00; 6-yr option $1,500,000.00)",
+      "recipients": "Public Policy Associates LLC (prime), with Hutchins Consulting LLC (MBE 10%), Transform Consulting Group, Inc (WBE 15%), Bravia Services LLC (IVOSB 3%)",
       "deadline": "2026-05-18 (closed)",
-      "status": "CONFIRMED via primary source (Preliminary Notice of Award PDF dated 2026-06-26). Selected vendor: Public Policy Associates LLC.",
+      "status": "Updated Award Recommendation Letter dated 2026-10-09 (follows the 2026-06-26 preliminary notice; same winner, Public Policy Associates LLC). 17 proposals evaluated (incl. Deloitte Consulting LLP, Ernst & Young US LLP).",
       "description": "IDOH solicitation for an independent third-party evaluator of RHTP outcomes/impact.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-09-22"
+      "last_updated": "2026-12-02"
     },
     {
       "id": "IN:deadline:rhtp-physician-recruitment-incentive",
@@ -5499,11 +5499,11 @@
       "amount": "amount not stated",
       "recipients": "not stated \u2014 open to EHR vendors responding to the RFI",
       "deadline": "2026-12-01, 11:59 p.m. CST",
-      "status": "Open as of 2026-10-15 (per RHTP Legislative Quarterly Report Q3)",
+      "status": "Closed as of 2026-12-01, 11:59pm CST deadline (previously open). No vendor selection or next-step RFP posted yet.",
       "description": "OHCA is soliciting information from EHR vendors to support the rural EHR Expansion sub-initiative under RHTP's OKSHINE program. This is a vendor-facing RFI, distinct from the already-tracked provider-facing OHCA HIE & EHR Assistance (Year 1) application. As of 2026-10-28, the RFI page names MyHealth Access Network (an Oklahoma HIE/health-data-exchange nonprofit) as OHCA's delivery partner for this RFI; amount, deadline (2026-12-01), and status unchanged.",
       "why_it_matters": "High relevance \u2014 a live, RHTP-funded EHR vendor solicitation, core to Allstar's health-IT/EHR interoperability practice.",
       "first_seen": "2026-10-21",
-      "last_updated": "2026-10-28"
+      "last_updated": "2026-12-02"
     },
     {
       "id": "OK:news:legislative-quarterly-report-q3",
