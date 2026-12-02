@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -290,6 +290,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR portal newest still 2026-10-30, but 16 back-dated rows (15 items; Blueberry's 3 rows combined; El Camino already seen) appeared 11-29/11-30 with submission dates before ocr_portal_last_date; the date-only rule missed them, so they were found by diffing snapshots. New: FQHC Fenway Community Health Center (MA, 501, OCR) and FQHC Hamilton Health Center (PA, BrainCipher claim, REPORTED); Tier 2 Blueberry Medical (340,448 across 3 rows), Mankato Clinic, UIC College of Medicine, New Century Ophthalmology, IM&Peds of Cullman, TLC Perinatal; Tier 3 seven rows. Update: Proliance CA AG filing 11-30. KEV 11-30 (TYPO3, Rejetto HFS) rejected. Fenway/Hamilton profiles pending (revenue, CEO). Suggest PROMPT.md change: treat any OCR row not in seen.json as a candidate, not only rows newer than ocr_portal_last_date."
+    },
+    {
+      "date": "2026-12-02",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 4,
+      "items_updated": 4,
+      "alert_sent": "yes",
+      "note": "OCR portal unchanged (no new or back-dated rows vs 12-01 snapshot). State lists: TX/OR new filings 12-01. New: Tier 2 Allay Primary Care (TX, 501 Texans), NYC Health + Hospitals via Imprivata (safety-net); advisory CISA ICSMA-26-335-01 Mirth Connect; funding signal NHCAC $450K (RWJBarnabas). Updates: Proliance 1,689,801 (OR DOJ), Dorsata 132,821 Texans, New Century Ophthalmology and IM&Peds Cullman ransomware claims. Rejected: chci.com notice (unidentifiable). No KEV additions. Profiles pending: Fenway, Hamilton, NHCAC, CCWV, CHCRR, NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg."
     }
   ],
   "items": [
@@ -2222,13 +2231,14 @@
       "title": "Dorsata, Inc. (BA)",
       "state": "VA",
       "tier": 3,
-      "status": "CONFIRMED (OCR portal 2026-10-14)",
-      "affected_count": "58,249",
+      "status": "CONFIRMED (OCR portal 2026-10-14); TX AG filing 2026-12-01: 132,821 Texans (CONFIRMED, state filing); counts not reconciled",
+      "affected_count": "58,249 (OCR portal); 132,821 Texans (TX AG 2026-12-01)",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
       ],
       "first_seen": "2026-11-14",
-      "last_updated": "2026-11-14",
+      "last_updated": "2026-12-02",
       "reported": true
     },
     {
@@ -4746,19 +4756,20 @@
       "group": "Physician group",
       "state": "WA",
       "title": "Proliance Surgeons — network intrusion, files accessed and acquired",
-      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published; CA AG filing 2026-11-30 (CONFIRMED, CA AG list) gives breach date 2026-07-30",
-      "affected_count": "not published",
+      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published; CA AG filing 2026-11-30 (CONFIRMED, CA AG list) gives breach date 2026-07-30; OR DOJ filing 2026-11-30: 1,689,801; breach dates 2026-07-30 to 2026-09-02; notice sent 2026-11-10 (CONFIRMED, state filing)",
+      "affected_count": "1,689,801 (Oregon DOJ filing, 2026-11-30)",
       "cause": "unauthorized network access; systems and files accessed and acquired",
       "incident_date": "2026-07-30 per CA AG listing; discovered 2026-09-02 per notice",
       "posted": "2026-11-06 (notice); letters from week of 2026-11-09",
       "urls": [
         "https://www.einpresswire.com/article/955168896/proliance-surgeons-inc-provides-notification-of-a-data-security-incident",
         "https://openclassactions.com/news/data-breaches/proliance-surgeons-2026-data-incident.php",
-        "https://oag.ca.gov/privacy/databreach/list"
+        "https://oag.ca.gov/privacy/databreach/list",
+        "https://justice.oregon.gov/consumer/DataBreach/"
       ],
       "note": "Separate from the 2023 ransomware incident (437,392 people). Patients, employees and contractors; SSNs for some. Missed on earlier runs; first seen via 2026-11-27 coverage.",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "reported": true
     },
     {
@@ -4905,17 +4916,18 @@
       "group": "Physician group",
       "state": "NC",
       "title": "New Century Ophthalmology, PC — Hacking/IT incident, network server",
-      "status": "CONFIRMED (OCR portal)",
+      "status": "CONFIRMED (OCR portal); Practice notice: suspicious activity 2026-08-18; files exfiltrated incl. SSNs, driver's licenses, diagnoses (REPORTED via HIPAA Journal 2026-12-01). INC Ransom claimed the attack (REPORTED).",
       "affected_count": "6,771 (OCR portal total)",
       "cause": "Hacking/IT incident; network server",
       "incident_date": "not disclosed",
       "posted": "OCR submission 2026-10-16",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://hipaaclicks.com/author/steve-alder/"
       ],
       "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
       "first_seen": "2026-12-01",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "reported": true
     },
     {
@@ -4925,17 +4937,18 @@
       "group": "Physician group",
       "state": "AL",
       "title": "Internal Medicine and Pediatrics of Cullman, P.C. — Hacking/IT incident, network server",
-      "status": "CONFIRMED (OCR portal)",
+      "status": "CONFIRMED (OCR portal); Practice notice: suspicious activity 2026-05-22; 4,742 notified (REPORTED via HIPAA Journal 2026-12-01). Payload ransomware group claimed 5 GB (REPORTED).",
       "affected_count": "4,742 (OCR portal total)",
       "cause": "Hacking/IT incident; network server",
       "incident_date": "not disclosed",
       "posted": "OCR submission 2026-07-22",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://hipaaclicks.com/author/steve-alder/"
       ],
       "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
       "first_seen": "2026-12-01",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "reported": true
     },
     {
@@ -5109,6 +5122,92 @@
       ],
       "first_seen": "2026-12-01",
       "last_updated": "2026-12-01"
+    },
+    {
+      "id": "breach:allay-primary-care-2026-05",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "TX",
+      "title": "Allay Primary Care (Kingwood; Privia Medical Group Gulf Coast) — email account compromise",
+      "status": "CONFIRMED (Allay's own notice on myprivia.com; TX AG filing posted 2026-12-01)",
+      "affected_count": "501 Texans (TX AG; total not given)",
+      "cause": "unauthorized access to an email account",
+      "incident_date": "2026-05-20 to 2026-07-31; determined 2026-09-29",
+      "posted": "TX AG 2026-12-01",
+      "urls": [
+        "https://www.myprivia.com/allaypc/patient-resources/notice-of-data-event"
+      ],
+      "note": "SSNs, IDs, financial, medical and insurance data among categories.",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "reported": true
+    },
+    {
+      "id": "breach:nyc-health-hospitals-imprivata-2026-06",
+      "type": "breach",
+      "tier": 2,
+      "group": "Safety-net hospital",
+      "state": "NY",
+      "title": "NYC Health + Hospitals — incident at business associate Imprivata (single user account)",
+      "status": "CONFIRMED (NYC Health + Hospitals press release 2026-11-30)",
+      "affected_count": "not disclosed",
+      "cause": "unauthorized access to one Imprivata user account (business associate)",
+      "incident_date": "around 2026-06-26; review completed 2026-11-18",
+      "posted": "2026-11-30",
+      "urls": [
+        "https://www.nychealthandhospitals.org/pressrelease/important-security-and-protection-notification-data-security-incident/"
+      ],
+      "note": "Safety-net basis: New York City's municipal public hospital system. Imprivata (identity/access vendor) is widely used by hospitals; other covered entities may follow (SPECULATION).",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "reported": true
+    },
+    {
+      "id": "advisory:cisa-icsma-26-335-01-mirth-connect",
+      "type": "advisory",
+      "title": "CISA ICSMA-26-335-01: NextGen Mirth Connect, BridgeLink, Open Integration Engine — default credentials (CVSS 9.8)",
+      "status": "CONFIRMED (CISA advisory 2026-12-01); no known public exploitation per CISA",
+      "date": "2026-12-01",
+      "summary": "CVE-2026-128050 (default admin credentials + exposed API port allow arbitrary script execution, CVSS 9.8), CVE-2026-128061 (default keystore credentials), CVE-2026-128062 (weak password requirements). Fixed: Mirth Connect 4.7.0, BridgeLink 26.3.1, Open Integration Engine 4.6.1.",
+      "urls": [
+        "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+      ],
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "reported": true
+    },
+    {
+      "id": "funding:north-hudson-community-action-rwjbarnabas-2026-11",
+      "type": "funding",
+      "state": "NJ",
+      "title": "North Hudson Community Action Corporation — $450,000 from RWJBarnabas Health",
+      "status": "CONFIRMED (RWJBarnabas Health release 2026-11-30)",
+      "amount": "$450,000",
+      "detail": "Supports behavioral health, dental, screenings, care coordination, transportation, pharmacy modernization, and medical equipment and technology upgrades (Bergen County sites).",
+      "urls": [
+        "https://www.rwjbh.org/blog/2026/november/rwjbarnabas-health-invests-450-000-to-expand-hea/"
+      ],
+      "prospect": {
+        "hrsa_grant": "H80CS00521",
+        "allstar_score": "pending",
+        "tier": "pending"
+      },
+      "note": "Technology is one of several uses; profile pending.",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "reported": true
+    },
+    {
+      "id": "breach:community-health-care-chci-email-2026-06",
+      "type": "breach",
+      "reported": false,
+      "reason": "Notice on chci.com is undated and names no location; domain not on HRSA site list; could not identify the organization or state.",
+      "urls": [
+        "https://www.chci.com/breach.php"
+      ],
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02"
     }
   ],
   "signals_initialized": true
