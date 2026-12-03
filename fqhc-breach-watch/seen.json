@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-12-02",
+  "last_run": "2026-12-03",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -299,6 +299,15 @@
       "items_updated": 4,
       "alert_sent": "yes",
       "note": "OCR portal unchanged (no new or back-dated rows vs 12-01 snapshot). State lists: TX/OR new filings 12-01. New: Tier 2 Allay Primary Care (TX, 501 Texans), NYC Health + Hospitals via Imprivata (safety-net); advisory CISA ICSMA-26-335-01 Mirth Connect; funding signal NHCAC $450K (RWJBarnabas). Updates: Proliance 1,689,801 (OR DOJ), Dorsata 132,821 Texans, New Century Ophthalmology and IM&Peds Cullman ransomware claims. Rejected: chci.com notice (unidentifiable). No KEV additions. Profiles pending: Fenway, Hamilton, NHCAC, CCWV, CHCRR, NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg."
+    },
+    {
+      "date": "2026-12-03",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 16,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR portal unchanged (no new or back-dated rows). TX AG 12-01/12-02 healthcare filers added. New: leadership NHCAC interim CEO (REPORTED); Tier 2 Green Clinic (LA, ransomware notice), claims vs Affinity Heart Care, Regional Cardiology Associates, Vitality Dermatology (MS); Tier 3 LifeStance (Redwire, ~2.1M claimed), City Ambulance (TX 14,324), Insite Productions, Consilio, Scott County Hospital/Big South Fork (TN, claim), WVU Medicine, Praxis EMR, SDI, Wound Pros, WCG, Biological Dynamics (claims). Update: Proliance TX 6,255 + HIPAA Journal details + Payouts King claim. No KEV additions."
     }
   ],
   "items": [
@@ -4756,8 +4765,8 @@
       "group": "Physician group",
       "state": "WA",
       "title": "Proliance Surgeons — network intrusion, files accessed and acquired",
-      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published; CA AG filing 2026-11-30 (CONFIRMED, CA AG list) gives breach date 2026-07-30; OR DOJ filing 2026-11-30: 1,689,801; breach dates 2026-07-30 to 2026-09-02; notice sent 2026-11-10 (CONFIRMED, state filing)",
-      "affected_count": "1,689,801 (Oregon DOJ filing, 2026-11-30)",
+      "status": "CONFIRMED (Proliance's own notice, distributed via EIN Presswire 2026-11-07); count not published; CA AG filing 2026-11-30 (CONFIRMED, CA AG list) gives breach date 2026-07-30; OR DOJ filing 2026-11-30: 1,689,801; breach dates 2026-07-30 to 2026-09-02; notice sent 2026-11-10 (CONFIRMED, state filing); TX AG 2026-12-02: 6,255 Texans (CONFIRMED). HIPAA Journal 12-02: access began 2026-07-26; patient files lacked SSNs, driver's licenses and financial data (REPORTED); Payouts King ransomware group listed Proliance (REPORTED)",
+      "affected_count": "1,689,801 (Oregon DOJ filing, 2026-11-30); 6,255 Texans (TX AG 2026-12-02)",
       "cause": "unauthorized network access; systems and files accessed and acquired",
       "incident_date": "2026-07-30 per CA AG listing; discovered 2026-09-02 per notice",
       "posted": "2026-11-06 (notice); letters from week of 2026-11-09",
@@ -4765,11 +4774,12 @@
         "https://www.einpresswire.com/article/955168896/proliance-surgeons-inc-provides-notification-of-a-data-security-incident",
         "https://openclassactions.com/news/data-breaches/proliance-surgeons-2026-data-incident.php",
         "https://oag.ca.gov/privacy/databreach/list",
-        "https://justice.oregon.gov/consumer/DataBreach/"
+        "https://justice.oregon.gov/consumer/DataBreach/",
+        "https://www.hipaajournal.com/proliance-surgeons-data-breach/"
       ],
       "note": "Separate from the 2023 ransomware incident (437,392 people). Patients, employees and contractors; SSNs for some. Missed on earlier runs; first seen via 2026-11-27 coverage.",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "reported": true
     },
     {
@@ -5193,9 +5203,9 @@
         "allstar_score": "pending",
         "tier": "pending"
       },
-      "note": "Technology is one of several uses; profile pending.",
+      "note": "Technology is one of several uses; profile pending. Interim CEO David Selig (REPORTED, ROI-NJ).",
       "first_seen": "2026-12-02",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "reported": true
     },
     {
@@ -5208,6 +5218,323 @@
       ],
       "first_seen": "2026-12-02",
       "last_updated": "2026-12-02"
+    },
+    {
+      "id": "breach:green-clinic-ruston-2026-10",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "LA",
+      "title": "Green Clinic (Ruston) — ransomware; EMR and backup encrypted",
+      "status": "CONFIRMED (clinic's public notice 2026-12-01, quoted by KNOE and Lincoln Parish Journal); REPORTED: Wallstreet group named by anonymous sources",
+      "affected_count": "not disclosed",
+      "cause": "ransomware; EMR database and backup encrypted",
+      "incident_date": "2026-10-02",
+      "posted": "2026-12-01 (substitute notice)",
+      "urls": [
+        "https://www.knoe.com/2026/12/01/green-clinic-provides-update-october-cybersecurity-incident/",
+        "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/"
+      ],
+      "note": "Multispecialty clinic owned by Allegiance Health Management; historical records still unavailable; priority state.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:affinity-heart-care-n0n-claim-2026-12",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "not stated",
+      "title": "Affinity Heart Care (cardiology practice) — ransomware claim (n0n)",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the practice)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by n0n)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://offset7.com/en/dark-web/affinity-heart-care-listed-by-n0n-ransomware-group-6b1016ade25c2825a9aea952"
+      ],
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:regional-cardiology-associates-n0n-claim-2026-12",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "not stated",
+      "title": "Regional Cardiology Associates — ransomware claim (n0n)",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the practice)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by n0n)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:vitality-dermatology-incransom-claim-2026-12",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "MS",
+      "title": "Vitality Dermatology (Columbus and Starkville) — ransomware claim (INC Ransom)",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the practice)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by INC Ransom)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-01",
+      "urls": [
+        "https://qpulse.quasarcybertech.com/news/9484/incransom-ransomware-group-claims-attack-on-vitality-dermatology"
+      ],
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:lifestance-health-redwire-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "multi-state",
+      "title": "LifeStance Health (behavioral health provider)",
+      "status": "CONFIRMED (company notice 2026-12-02); REPORTED (TechCrunch, DataBreaches.net, HIBP)",
+      "affected_count": "2,099,704 records claimed by Redwire (REPORTED); 1.7M unique emails per HIBP (REPORTED)",
+      "cause": "unauthorized access via third-party marketing vendor (CONFIRMED by company); Redwire extortion and leak (REPORTED)",
+      "incident_date": "not disclosed",
+      "posted": "2026-12-02",
+      "urls": [
+        "https://lifestance.com/patient-update/"
+      ],
+      "note": "Company says EHRs not accessed; patients emailed by attackers.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:viking-enterprises-city-ambulance-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "Viking Enterprises, Inc. d/b/a City Ambulance Service (Spring)",
+      "status": "CONFIRMED (TX AG filing)",
+      "affected_count": "14,324 Texans (TX AG)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "TX AG 2026-12-02",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "note": "SSNs, medical and insurance data.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:insite-productions-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "Insite Productions, LLC (Dallas)",
+      "status": "CONFIRMED (TX AG filing)",
+      "affected_count": "4,056 Texans (TX AG)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "TX AG 2026-12-01",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "note": "Non-healthcare filer listing medical and insurance data.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:consilio-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "DC",
+      "title": "Consilio LLC (legal services)",
+      "status": "CONFIRMED (TX AG filing)",
+      "affected_count": "2,740 Texans (TX AG)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "TX AG 2026-12-02",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "note": "Non-healthcare filer listing medical and insurance data.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:scott-county-hospital-big-south-fork-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TN",
+      "title": "Scott County Hospital & Big South Fork Medical Center",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by Dark Project)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "Safety-net status not verified. Priority state.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:wvu-medicine-byod-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "WV",
+      "title": "WVU Medicine",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "extortion claim (BYOD)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:praxis-emr-qilin-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Praxis EMR (EHR vendor)",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by Qilin)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-01",
+      "urls": [
+        "https://offset7.com/en/dark-web/praxis-emr-listed-by-qilin-ransomware-group-6b0f277c02141861e2b6190d"
+      ],
+      "note": "EHR vendor to small practices; customer impact unknown (SPECULATION).",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:sdi-diagnostic-imaging-booba-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "SDI Diagnostic Imaging",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed; group claims 15 GB",
+      "cause": "ransomware (claimed by Booba Project)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-01",
+      "urls": [
+        "https://offset7.com/en/dark-web/sdi-diagnostic-imaging-listed-by-booba-project-ransomware-6b0efd6202141861e2ad8a2c"
+      ],
+      "note": "",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:the-wound-pros-kotik-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "The Wound Pros",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by Kotik)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-01",
+      "urls": [
+        "https://undercodenews.com/kotik-ransomware-group-claims-the-wound-pros-as-a-new-us-healthcare-victim-video/"
+      ],
+      "note": "",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:wcg-clinical-vortex-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "WCG Clinical Research Services",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "extortion claim (Vortex)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "breach:biological-dynamics-booba-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Biological Dynamics",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by Booba Project)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-01",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
+    },
+    {
+      "id": "leadership:north-hudson-community-action-ceo-2026-12",
+      "type": "leadership",
+      "state": "NJ",
+      "title": "North Hudson Community Action Corporation — interim CEO David Selig",
+      "status": "REPORTED (ROI-NJ photo caption 2026-12-01 names him Interim President and CEO; not checked on nhcac.org)",
+      "person": "David Selig, Interim President and CEO",
+      "effective": "not stated",
+      "urls": [
+        "https://www.roi-nj.com/2026/12/01/healthcare/rwjbarnabas-health-invests-450k-to-support-bergen-county-services/"
+      ],
+      "prospect": {
+        "hrsa_grant": "H80CS00521",
+        "allstar_score": "pending"
+      },
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "reported": true
     }
   ],
   "signals_initialized": true
