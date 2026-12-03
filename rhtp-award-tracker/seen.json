@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-02",
+  "last_run": "2026-12-03",
   "runs": [
-    {
-      "date": "2026-10-21",
-      "sources_checked": 77,
-      "sources_failed": 15,
-      "sources_failed_note": "AR: www.arkansas.gov/ark.org procurement (proxy connect_rejected, host not allowed). IL: il.amplifund.com Public/Opportunities listing (SSO/login wall; worked around via direct NOFO detail pages); omb.illinois.gov CSFA and icahn.org remain proxy-blocked. IN: in.gov/gov/newsroom and events.in.gov (JS-rendered, no listing content via fetch); October newsletter link proxy-blocked. WI: dhs.wisconsin.gov/news/releases.htm (404); vendornet.wi.gov (JS SPA, empty); publicmeetings.wi.gov DNS failure; several dhs.wisconsin.gov /node and /contracts pages return 403 to bots. MO: missouribuys.mo.gov bid board (JS, not queryable). TN: tndeptofhealth.caspio.app Partner Portal (JS SPA, empty). MS: medicaid.ms.gov (404, site rebuild); ms.gov DFA bid grid (JS, no rows via static fetch). LA: gov.louisiana.gov/news (JS-rendered list, inconclusive); legis.la.gov proxy-blocked. TX: txsmartbuy.gov/esbd (JS, not queryable). OK: health/news-events/newsroom.html and governor/newsroom.html (JS-filtered, no listing content); ok.gov/dcs/solicit (landing page only, search sub-page not reached). CMS: cms.gov/newsroom/press-releases (404, still moved); worked around via cms.gov/newsroom and medicaid.gov/resources-for-states/rural-health.",
-      "items_new": 5,
-      "items_updated": 1,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "All ten states and federal sources checked directly, each cross-referenced against seen.json by id/URL/title via a dedicated per-state research pass, plus the standard 3 web-search-fallback queries per state (last ~4 days) and 3 federal queries. New in LA (1): H.E.R.O. Fund Round 3 application window opened 2026-10-20 (LA:news:hero-fund-round3-applications) \u2014 RHTP funding not confirmed in the source, reported per guardrail on ambiguous RHTP-funded items, low relevance. New in OK (4) + 1 update: OHCA EHR Expansion Vendor RFI opened 2026-10-15, deadline 2026-12-01 (HIGH relevance); RHTP Legislative Quarterly Report Q3 published 2026-10-16, confirming the 2026-10-30 Year-1 obligation deadline and a CMS Budget Period 2 announcement expected by 2026-10-31, and flagging an RPM maternal-health vendor RFP 'in progress' but not yet posted (watch next run); SWODA Transportation Expansion vehicle procurement completed, 20 vehicles to 12 transit agencies (low relevance); HWTC Rural Relocation Incentives, 10 behavioral-health providers awarded with 20 more pending (low relevance); and an UPDATE to the tracked Pulsara EMS platform item with new statewide adoption metrics (174 sites signed up, 86 active in the last 30 days) (HIGH relevance). AR, IL, IN, WI, MO, TN, TX, and Federal: confirmed no new or material changes (the one CMS press release the federal pass flagged, a $78M Texas RHTP release dated 2026-10-15, was cross-checked and found already tracked under TX:award:78m-recipients-oct15, so not reported as new). One MS candidate was investigated and NOT added: a closed RFI (responses were due 2026-09-09) sourced only from a third-party bid aggregator (bidbanana.thebidlab.com) that the research pass could not independently verify against a primary source after the aggregator and a corroborating site were both proxy-blocked on retry; excluded per the guardrail to prefer missing an ambiguous item over reporting an unverifiable one, and it would not have been actionable (window already closed). Watch items carried forward, most racing the 2026-10-30 Year-1 obligation deadline: MS WEI/PES-EmPATH awards (window Oct 14-29, still unannounced as of today); LA's six remaining Year-1 NOFO public award lists (NOI confirmed sent 10-02, denial notices completed 10-16, still no recipient list) and LA Rural Tech Catalyst Fund Cohort 1 results (said 'anticipated mid-October', now overdue as of today with nothing posted); WI RTTF Round 1 awards (Advisory Council meets 2026-10-22, no result posted yet); MO IFB DSS26015 (~$40M) results and Virtual Care Expansion RFI outcome; TN's ~8 remaining competitive grant lines and the RFA 34347-39627 Perinatal Behavioral Health Workforce outcome; TX Initiatives 2/3/5 (patient portals/AI-telehealth/cybersecurity \u2014 HIGH relevance) still unopened, official HHSC timeline unchanged; TX/OK CMS Budget Period 2 allocation announcements expected ~2026-10-31; OK RPM maternal-health vendor RFP 'in progress', not yet posted."
-    },
     {
       "date": "2026-10-22",
       "sources_checked": 66,
@@ -329,6 +318,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in IN, OK (emailed); no email-worthy news for AR, WI, MO, TN, MS, LA, TX, or Federal this run. IN: two Award Recommendation Letters (MOCC Operations vendor RFP, dated 2026-09-25; Program Evaluator RFP, dated 2026-10-09) newly disclosed contract dollar values and full proposer/subcontractor rosters for awards already tracked by winner name since September -- material amount/recipient-detail updates, emailed. OK: OHCA EHR Expansion Vendor RFI closed on its 2026-12-01 deadline with no outcome posted yet -- status update, emailed, watch for a follow-on RFP. IL: a WebSearch-only, unconfirmed breakout figure ($18M) for the Mobile Healthcare Innovation NOFO surfaced via a secondary source (omb.illinois.gov itself proxy-blocked) -- not logged or emailed per the never-invent-a-figure guardrail, since it could not be confirmed on a primary page. TX: HHSC issued a formal press release for Initiative 2 (\"Rural Texas Patients in the Driver's Seat\") restating already-tracked figures and dates with no material change -- not logged or emailed. All other states/items re-checked against sources explicitly flagged pending in the 2026-12-01 run (MO GME RFPs, TN RAMP recipient list and 4 unresolved grant lines, MS Innovative Pilot Program/EHR Replacement/HIE-HDU/CLRS outcomes, LA Rural Tech Catalyst Fund Cohort 1 awards) remain genuinely unresolved rather than simply unchecked."
+    },
+    {
+      "date": "2026-12-03",
+      "sources_checked": 88,
+      "sources_failed": 18,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+FEDERAL), no email/commit/push authority given to any of them. AR: www.arkansas.gov/tss procurement redirects to www.ark.org, DNS/proxy-blocked (persistent). IL: il.amplifund.com SSO-walled; bidbuy.illinois.gov login-walled; icahn.org and 3 omb.illinois.gov CSFA detail pages DNS-unreachable (persistent, blocks re-verifying several 'unconfirmed' IL items). WI: dhs.wisconsin.gov/news/releases.htm 404s (index retired; dated /node/ permalinks still work); vendornet.wi.gov is an unscrapable Blazor SPA. MO: missouribuys.mo.gov bid-board is a JS SPA; bidnetdirect.com listing for the GME Feasibility Assessment Program solicitation unreachable (connection failure), so that item remains unconfirmed another run. TN: tndeptofhealth.caspio.app Partner Portal remains an unreadable JS shell (tn.gov static pages recovered via curl + browser UA). MS: medicaid.ms.gov DNS-unreachable; www.ms.gov DFA bid search 403 regardless of UA. LA: LaPAC (wwwcfprd.doa.louisiana.gov) is interactive-search/403'd to curl; ldh.la.gov/news returned only nav chrome, no article list (JS-rendered, inconclusive rather than confirmed-empty). FEDERAL: cms.gov/newsroom/press-releases 404s again (cms.gov/newsroom fallback used per PROMPT.md).",
+      "items_new": 4,
+      "items_updated": 0,
+      "email_sent": false,
+      "email_type": "none",
+      "note": "No state had a material new or updated item (award, NOFO, deadline, amount, or recipient change) this run, so no email was sent per the 'send NOTHING' rule. AR, IL, MO, TN, MS, LA, WI: fully re-checked via direct source fetches, deep-dive subpages, TAGGS federal award records, and web-search fallback -- every item matches seen.json exactly; nothing dated near 2026-12-02/12-03 found; several previously-flagged pending items (MO GME solicitations, MS Innovative Pilot Program/EHR Replacement pool amounts, LA Rural Tech Catalyst Fund Cohort 1 decision, OK RPM blood-pressure-cuff RFP, TN RAMP recipient list) remain genuinely unresolved rather than simply unchecked. IN: logged 3 previously-uncatalogued statewide initiative status pages (211 Community Connections referral network -- medium relevance; Interoperability & Technology/HIE build-out via MSP Statements of Work -- HIGH relevance, worth close tracking; Meds to Beds discharge-medication grants to 20 hospital sites -- lower-medium relevance) -- these describe existing, ongoing initiatives rather than a new dated event, so added to seen.json for completeness but not emailed; also confirmed the open Comprehensive Strategy Map Development solicitation (bids due 12/28) and TAGGS record unchanged. WI: coordinated-care.htm shows a Dec 2 revision timestamp but no new content vs. seen.json; the DWD HEART-vs-DHS workforce-page award-status conflict remains unresolved. TX: logged a second public forum (Dec 9, Nacogdoches) -- informational/low relevance, not emailed; HHSC's 2026-12-01 press release formally launching Initiative 2 and continued weekly contract-count drift on Initiatives 1/4/6 (399 contracts/~$645.9M) are routine, non-material, not logged as updates; Initiative 3 shows a tentative 2026-12-03 open date on HHSC's own page -- worth a direct check next run. OK: no new material developments; one $0 TAGGS administrative supplement (11/13) not logged. FEDERAL: no CMS press release this run names any of the ten tracked states."
     }
   ],
   "items": [
@@ -6754,6 +6754,62 @@
       "why_it_matters": "Low relevance -- an informational feedback survey, not a funding/procurement action. Logged for completeness only.",
       "first_seen": "2026-12-01",
       "last_updated": "2026-12-01"
+    },
+    {
+      "id": "IN:news:initiative-2-211-community-connections-status",
+      "type": "news",
+      "title": "GROW Initiative 2 -- Growing Community Connections through Indiana 211 (program status page)",
+      "url": "https://www.in.gov/grow-rural-health/initiatives/initiative-2",
+      "amount": "amount not stated",
+      "recipients": "Indiana 211 (division of FSSA) as statewide access point; sub-participants (nonprofits, faith-based groups, local governments) not yet named",
+      "deadline": "n/a",
+      "status": "Contractual agreements with systems-integration and community-resource partners completed; EMR/non-EMR integration and provider-network engagement/assessment in progress. No vendor or recipient names published.",
+      "description": "One of Indiana's 11 statewide GROW/RHTP initiatives; not previously captured by this tracker as a discrete item. Builds a closed-loop community-resource referral network through Indiana 211.",
+      "why_it_matters": "Medium relevance -- a care-coordination/referral data-platform build adjacent to Allstar's health-IT and data-platform practice.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03"
+    },
+    {
+      "id": "IN:news:initiative-3-interoperability-technology-status",
+      "type": "news",
+      "title": "GROW Initiative 3 -- Growing Improved Patient Outcomes Through Enhanced Interoperability and Technology (program status page)",
+      "url": "https://www.in.gov/grow-rural-health/initiatives/initiative-3",
+      "amount": "amount not stated",
+      "recipients": "Rural hospitals, outpatient, long-term-care, and behavioral-health facilities (not individually named); Mobile Integrated Health component implemented via Indiana Dept. of Homeland Security EMS Division",
+      "deadline": "n/a",
+      "status": "HIE Provider Readiness Assessment survey in progress; outreach to Skilled Nursing Facilities in progress; HIE Statements of Work being issued through the state's Managed Service Provider (MSP) process rather than a single named RFP; Mobile Integrated Health component already implemented.",
+      "description": "Indiana's rural health-information-exchange/interoperability build-out initiative; not previously captured by this tracker. Procurement runs through the state's MSP vehicle rather than a standalone RFP.",
+      "why_it_matters": "HIGH relevance -- core HIE/interoperability initiative squarely in Allstar's EHR-interoperability and health-IT practice. The MSP Statements of Work are a vendor-opportunity channel worth tracking closely next run.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03"
+    },
+    {
+      "id": "IN:award:initiative-6-meds-to-beds-grants",
+      "type": "award",
+      "title": "GROW Initiative 6 -- \"Meds to Beds\" Post-Discharge Medication Grants",
+      "url": "https://www.in.gov/grow-rural-health/initiatives/initiative-6",
+      "amount": "amount not stated",
+      "recipients": "20 selected rural hospital sites (13 in implementation stage, 7 in planning/developing stage); names shown only on a map graphic, not published as text",
+      "deadline": "n/a (Year 1 agreements executed July 2026; Year 2 agreements in development)",
+      "status": "Year 1 grant agreements executed July 2026; Year 2 grant agreements in development; Meds to Beds Advisory Committee ongoing; rural hospital survey closed 4/17/26.",
+      "description": "GROW statewide initiative funding rural hospitals to deliver discharge medications bedside to close post-discharge medication-access gaps. Not previously captured by this tracker.",
+      "why_it_matters": "Lower-medium relevance -- pharmacy-logistics/clinical-access program rather than a core IT/cyber solicitation; the data-tracking/partnership-coordination layer touches Allstar's practice only indirectly.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03"
+    },
+    {
+      "id": "TX:news:public-forum-dec2026-nacogdoches",
+      "type": "news",
+      "title": "HHSC Rural Texas Strong Public Forum (Nacogdoches, TX, Dec 9 2026)",
+      "url": "https://www.hhs.texas.gov/news/2026/12/hhsc-host-rural-texas-strong-public-forum",
+      "amount": "amount not stated",
+      "recipients": "n/a (public forum)",
+      "deadline": "n/a -- event: Dec 9, 2026, 3:00-6:30 p.m. CST, formal presentations at 3 p.m. and 5 p.m., C.L. Simon Recreation Center, Nacogdoches, TX",
+      "status": "Scheduled; media advisory published 2026-12-02",
+      "description": "HHSC media advisory for a Rural Texas Strong public forum to share plan details and gather public feedback. Distinct from the already-tracked 2026-08-19 Big Spring forum (TX:news:public-forum-aug2026) -- different location/date.",
+      "why_it_matters": "Low direct relevance (public listening session, no funding action), but a venue to watch for any new timing detail on Initiatives 2/3/5, Allstar's top-priority Texas tech/cyber lines.",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03"
     }
   ]
 }
