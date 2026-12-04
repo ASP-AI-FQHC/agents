@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-04",
   "runs": [
-    {
-      "date": "2026-10-22",
-      "sources_checked": 66,
-      "sources_failed": 19,
-      "sources_failed_note": "AR: www.ark.org procurement (proxy-blocked) and icahn.org (proxy-blocked), both persistent; senate.arkansas.gov bot-check placeholder; illinois.gov news search no results; il.amplifund.com SSO wall (worked around via direct NOFO pages); bidbuy.illinois.gov login wall. IN: resources page only partially read (JS-heavy, 100k/218k chars). WI: news/releases.htm 404; vendornet.wi.gov JS SPA empty. MO: missouribuys.mo.gov JS SPA (home and bid-board); govdelivery bulletin page shows only the single linked bulletin, no index. TN: Caspio Partner Portal not fetched (known-dead JS SPA). MS: medicaid.ms.gov 404 (site rebuild); governorreeves.ms.gov/newsroom/ only page 1 of 89 reachable. LA: la.io/rural bot-verification wall; ldh.la.gov/page/rhtp-funding-opportunities showed stale cached deadlines not reflecting the Oct 2 NOI update (likely cache artifact, not reported as a change). TX: dshs.texas.gov PDF proxy-blocked; insider.govtech.com proxy-blocked; resources.hhs.texas.gov/rfa has no RHTP-relevant RFAs listed. OK: governor/newsroom.html and health newsroom both JS-filtered, no Oct entries visible. CMS: cms.gov/newsroom/press-releases 404 (worked around via cms.gov/newsroom).",
-      "items_new": 2,
-      "items_updated": 1,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in MS only (2): Governor Reeves announced 60 RHTP awards totaling $32,606,496.32 on 2026-10-21 \u2014 57 Workforce Expansion Initiative awards ($19.29M, 4 sub-programs: recruitment/ecosystem, secondary-ed outreach, preceptor expansion, earn-while-you-learn) and 3 Psychiatric Emergency Services/EmPATH Unit awards ($13.32M to Merit Health Central/Jackson MHA, Memorial Hospital at Gulfport, and UMMC Greenwood Hospital). This closes out the previously-tracked MS:deadline:wei-pes-empath-pending watch item, updated accordingly. AR, IL, IN, WI, MO, TN, LA, TX, OK, and Federal: confirmed no new or material changes via direct source fetches plus web-search fallback (5 parallel per-state-group research passes: AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). WI's RHTP Advisory Council met today (2026-10-22) per a posted agenda on publicmeetings.wi.gov, but the agenda content was not fetchable (JS-rendered) \u2014 this is the most likely venue for WI's long-overdue RTTF Round 1 award results; worth checking directly next run. Watch items carried forward, most still racing or past the 2026-10-30 Year-1 obligation deadline: LA's six remaining Year-1 NOFO public award lists (NOI confirmed 10-02, denial notices completed 10-16, still no recipient list, now ~6 days past that stage) and LA Rural Tech Catalyst Fund Cohort 1 results (said 'mid-October', still unconfirmed); WI RTTF Round 1 awards (Advisory Council met today, result not yet confirmed); MO IFB DSS26015 (~$40M) and Virtual Care Expansion RFI outcomes; TN's ~8 remaining competitive grant lines and RFA 34347-39627 (Perinatal Behavioral Health Workforce) outcome; TX Initiatives 2/3/5 (patient portals/AI-telehealth/cybersecurity \u2014 HIGH relevance) still unopened per HHSC's official timeline (est. Jan 2027 deadlines); TX/OK CMS Budget Period 2 allocation announcements expected ~2026-10-31; OK's RPM maternal-health vendor RFP still 'in progress', not yet posted; MS's newly-opened NOFOs (Innovative Pilot Program Grant, EHR Replacement for Small Rural Providers, Statewide HIE/HDU RFP) still mid-application-window."
-    },
     {
       "date": "2026-10-23",
       "sources_checked": 68,
@@ -329,6 +318,17 @@
       "email_sent": false,
       "email_type": "none",
       "note": "No state had a material new or updated item (award, NOFO, deadline, amount, or recipient change) this run, so no email was sent per the 'send NOTHING' rule. AR, IL, MO, TN, MS, LA, WI: fully re-checked via direct source fetches, deep-dive subpages, TAGGS federal award records, and web-search fallback -- every item matches seen.json exactly; nothing dated near 2026-12-02/12-03 found; several previously-flagged pending items (MO GME solicitations, MS Innovative Pilot Program/EHR Replacement pool amounts, LA Rural Tech Catalyst Fund Cohort 1 decision, OK RPM blood-pressure-cuff RFP, TN RAMP recipient list) remain genuinely unresolved rather than simply unchecked. IN: logged 3 previously-uncatalogued statewide initiative status pages (211 Community Connections referral network -- medium relevance; Interoperability & Technology/HIE build-out via MSP Statements of Work -- HIGH relevance, worth close tracking; Meds to Beds discharge-medication grants to 20 hospital sites -- lower-medium relevance) -- these describe existing, ongoing initiatives rather than a new dated event, so added to seen.json for completeness but not emailed; also confirmed the open Comprehensive Strategy Map Development solicitation (bids due 12/28) and TAGGS record unchanged. WI: coordinated-care.htm shows a Dec 2 revision timestamp but no new content vs. seen.json; the DWD HEART-vs-DHS workforce-page award-status conflict remains unresolved. TX: logged a second public forum (Dec 9, Nacogdoches) -- informational/low relevance, not emailed; HHSC's 2026-12-01 press release formally launching Initiative 2 and continued weekly contract-count drift on Initiatives 1/4/6 (399 contracts/~$645.9M) are routine, non-material, not logged as updates; Initiative 3 shows a tentative 2026-12-03 open date on HHSC's own page -- worth a direct check next run. OK: no new material developments; one $0 TAGGS administrative supplement (11/13) not logged. FEDERAL: no CMS press release this run names any of the ten tracked states."
+    },
+    {
+      "date": "2026-12-04",
+      "sources_checked": 91,
+      "sources_failed": 16,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any of them. AR: www.arkansas.gov/tss procurement redirects to www.ark.org, DNS-unreachable (persistent). IL: il.amplifund.com SSO-walled; bidbuy.illinois.gov login-walled; omb.illinois.gov and icahn.org DNS-unreachable (persistent, blocks re-verifying several 'unconfirmed' IL CSFA entries). WI: dhs.wisconsin.gov/news/releases.htm now 404s outright (URL structure changed, needs a sources.json fix); vendornet.wi.gov remains an unscrapable Blazor SPA. MO: memsa.org connection failed again; MissouriBUYS's new 'MOVERS' search UI is JS-driven, still unreachable for full-text search. TN: tndeptofhealth.caspio.app Partner Portal remains an unreadable JS shell (tn.gov static pages recovered via curl + browser UA). MS: medicaid.ms.gov DNS-unreachable; www.ms.gov DFA bid search 403 regardless of UA. LA: gov.louisiana.gov/news returns an empty JS-loaded list to both WebFetch and curl; LaPAC bid search is interactive-only, no static listings. TX: ESBD (txsmartbuy.gov) search functionally limited to page 1 of a 2,536-page listing -- not a hard failure but a practical gap. OK: ok.gov/dcs/solicit remains a pure interactive search form, not drivable by fetch. FEDERAL: cms.gov/newsroom/press-releases now 404s on every source group this run (worked around via cms.gov/Newsroom and medicaid.gov/resources-for-states/rural-health); sources.json's medicaid.gov RHT source itself 404'd for one agent group (worked around via web search) -- both federal URLs in sources.json likely need a check/update by the maintainer.",
+      "items_new": 1,
+      "items_updated": 7,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in IN, MS, TX (emailed); no email-worthy news for AR, WI, MO, TN, LA, OK, or Federal this run. IN: two GROW regional sub-recipient roster amendments -- Region 3 regained Open Door Health Clinic Inc. (18->19, low relevance); Region 5 swapped Hamilton Center Inc. out for Putnam County EMS's Mobile Integrated Health Program (RPM-adjacent, medium relevance) -- both emailed as amended award-list changes. MS: a new Treat-in-Place Grant Program NOFO (portal opens 2026-12-18, closes 2027-01-22) and a firmed-up Dec 30, 2026 deadline for the Closed-Loop Referral System (CLRS) vendor RFP both surfaced via MS RHTP's 2026-12-03 Year 2 Technical Assistance webinar deck -- neither is yet reflected on the public funding page; also logged Year 2 program timing (obligate by 2027-10-30; Round 2 of WEI/RCGC/RTG/TCE anticipated 'Early 2027', RTG/TCE being the tech-relevant lines) as an update to the existing webinar-tracking item, emailed as context. MS's three other open threads (Innovative Pilot Program outcome, EHR Replacement outcome, HIE/HDU vendor selection) remain unresolved -- no change. TX: Initiative 3 (AI/telehealth) and Initiative 5 (cybersecurity) both had their tentative application-open dates (2026-12-03 and 2026-12-16 respectively) pulled back to TBD on HHSC's own program page -- the 3rd reversion for Initiative 3 -- both emailed as deadline changes; also updated (not emailed, routine weekly drift) the Initiative 1/4/6 consolidated recipients count (399 contracts/~$645.9M, up from 392/$630.8M) and a dedicated-but-non-material HHSC press release restating the already-tracked Initiative 2 $37.5M figure (not logged -- repeats an already-seen fact). AR, IL, WI, MO, TN, LA, OK: fully re-checked, nothing material; WI had a non-material $0 TAGGS administrative supplement (not logged, consistent with prior-run treatment of $0 actions); MO had a procedural office-hours bulletin for the Digital Backbone/Ambient AI NOFO (no field changes, not logged). FEDERAL: no CMS press release this run names any of the ten tracked states beyond already-tracked items."
     }
   ],
   "items": [
@@ -731,13 +731,13 @@
       "title": "GROW Regional Grant \u2014 Region 5 (West-Central Indiana)",
       "url": "https://www.bhnet.org/80481/clay-part-of-region-to-16-7-million-in-grow-grants-brazil-times/",
       "amount": "$16,700,000",
-      "recipients": "13 named sub-recipients (16 -> 13); no longer listed: Area 10 Council on Aging of Monroe and Owen Counties; Putnam County EMS (Mobile Integrated Health Program); West Central Indiana Economic Development District. Remaining roster: Harsha Behavioral Center; Putnam County Hospital; Union Health Inc.; Cummins Behavioral Health Systems; Indiana Health Centers Inc.; St. Vincent Clay Hospital Inc.; Union Hospital Clinton; Greene County General Hospital; Owen County EMS; Sullivan County Ambulance Service; Valley Professionals Community Health Center; Hamilton Center Inc.; Sullivan County Community Hospital.",
+      "recipients": "13 named sub-recipients (composition changed 2026-12-04, count unchanged at 13): Hamilton Center Inc. no longer listed; Putnam County EMS (Mobile Integrated Health Program) reappeared. Still not listed: Area 10 Council on Aging of Monroe and Owen Counties; West Central Indiana Economic Development District. Roster: Harsha Behavioral Center; Putnam County Hospital; Union Health Inc.; Cummins Behavioral Health Systems; Indiana Health Centers Inc.; St. Vincent Clay Hospital Inc.; Union Hospital Clinton; Greene County General Hospital; Owen County EMS; Sullivan County Ambulance Service; Valley Professionals Community Health Center; Sullivan County Community Hospital; Putnam County EMS (Mobile Integrated Health Program).",
       "deadline": "n/a (awarded)",
-      "status": "Announced early Sept 2026",
+      "status": "Roster amended 2026-12-04: Hamilton Center Inc. dropped; Putnam County EMS's Mobile Integrated Health Program (RPM-adjacent) reinstated.",
       "description": "Region 5 GROW Regional Grant award.",
       "first_seen": "2026-09-10",
-      "last_updated": "2026-12-01",
-      "why_it_matters": "Low relevance overall, but the removal of Putnam County EMS's Mobile Integrated Health Program (RPM/mobile-health-adjacent) is worth a second look next run given Allstar's RPM focus."
+      "last_updated": "2026-12-04",
+      "why_it_matters": "Medium relevance -- Putnam County EMS's Mobile Integrated Health/EMS program is remote-patient-monitoring-adjacent, in Allstar's RPM focus; this directly resolves the follow-up flagged on 2026-12-01."
     },
     {
       "id": "IN:award:grow-region-6-southeastern-indiana",
@@ -772,13 +772,13 @@
       "title": "GROW Regional Grant \u2014 Region 3 (West-Central Indiana)",
       "url": "https://www.newsbug.info/monticello_herald_journal/news/white-county-among-recipients-of-grow-initiative-grant/article_c6909ed8-9440-48e2-be6d-3206eaa90cb0.html",
       "amount": "$9,700,000",
-      "recipients": "18 named sub-recipients (23 -> 18, at least 5 removed vs the 2026-09-29 snapshot): no longer listed: Open Door Health Clinic Inc.; Paul Phillippe Resource Center; Boone County Senior Services; White County Council on Aging; Crawfordsville Area Transit. Remaining roster includes: Area IV Agency on Aging and Community Action Programs; Clinton County EMS; Healthy Communities of Clinton County; St. Vincent Williamsport Hospital Inc.; Benton County Emergency Ambulance Service; Clinton County Health Department; Indiana Diaper Bank; Valley Oaks Health Inc.; Carroll County Council on Aging; Indiana University Health Inc.; Purdue University; City of Crawfordsville (Mobile Integrated Health); Franciscan Health Foundation; Monticello Fire Department; Riggs Community Health Center Inc.; Community Action Program Inc of Western Indiana; Indiana Immunization Coalition; Phoenix Paramedic Solutions LLC.",
+      "recipients": "19 named sub-recipients (18 -> 19 as of 2026-12-04: Open Door Health Clinic Inc. reappeared on the live regional-grants page after being dropped by 2026-12-01). Still not listed: Paul Phillippe Resource Center; Boone County Senior Services; White County Council on Aging; Crawfordsville Area Transit. Roster: Area IV Agency on Aging and Community Action Programs; Clinton County EMS; Healthy Communities of Clinton County; St. Vincent Williamsport Hospital Inc.; Benton County Emergency Ambulance Service; Clinton County Health Department; Indiana Diaper Bank; Valley Oaks Health Inc.; Carroll County Council on Aging; Indiana University Health Inc.; Purdue University; City of Crawfordsville (Mobile Integrated Health); Franciscan Health Foundation; Monticello Fire Department; Riggs Community Health Center Inc.; Community Action Program Inc of Western Indiana; Indiana Immunization Coalition; Phoenix Paramedic Solutions LLC; Open Door Health Clinic Inc.",
       "deadline": "n/a (awarded)",
-      "status": "Announced 2026-09-11",
+      "status": "Roster amended again 2026-12-04: Open Door Health Clinic Inc. added back. No IDOH changelog explaining the churn.",
       "description": "Region 3 GROW Regional Grant award, the 5th of 8 regional coalitions confirmed.",
       "first_seen": "2026-09-14",
-      "last_updated": "2026-12-01",
-      "why_it_matters": "Low relevance -- non-IT community/aging orgs removed; part of the same unexplained roster-attrition pattern seen across Regions 2, 3, 5 and 6 this run."
+      "last_updated": "2026-12-04",
+      "why_it_matters": "Low relevance -- community clinic, not an IT/tech target, but continues the unexplained roster-churn pattern across GROW regions."
     },
     {
       "id": "IN:award:grow-regions-2-3-4-8-unconfirmed",
@@ -2140,11 +2140,11 @@
       "url": "https://pfd.hhs.texas.gov/rural-health-transformation-program",
       "amount": "Now independently confirmed by a primary HHSC source (BP2 Budget Narrative, read directly 2026-10-27): $37,500,000 BP2 allocation toward a $150,000,000 total Initiative 3 Grant Term (5-year) \u2014 matches the previously-unconfirmed third-party figure. Anticipated project period June 2027\u2013September 2031.",
       "recipients": "Eligibility: 2+ clinically integrated networks/ACOs/cooperatives (>=60% rural); focus areas AI tools for maternal health, behavioral health, preventive screening plus telehealth care hubs",
-      "deadline": "Applications Open (tentative): 2026-12-03; Applications Close (tentative): 2027-01-12",
-      "status": "HHSC's program page now shows tentative Initiative 3 (AI/Telehealth) application dates of 2026-12-03 to 2027-01-12, superseding the 2026-11-19 'reverted to TBD' status (an earlier reported 2026-11-20 open date had not materialized). Still marked 'tentative' by HHSC itself. Eligibility unchanged.",
+      "deadline": "Applications Open: TBD; Applications Close: TBD (tentative 2026-12-03 / 2027-01-12 dates removed from HHSC's page as of 2026-12-04; did not open as scheduled)",
+      "status": "Reverted to TBD again 2026-12-04 -- the tentative 2026-12-03 open date did not hold; this is the 3rd time a tentative date for this line has reverted. RFA HHS0017519 still not listed as open on resources.hhs.texas.gov/rfa.",
       "description": "AI-enabled telehealth expansion for specialty/behavioral-health/chronic-disease care, coordinated with Initiatives 2 and 5. RFA HHS0017519 assigned 2026-11-06; application window not yet open.",
       "first_seen": "2026-09-15",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-04",
       "why_it_matters": "HIGH relevance -- Allstar's top-priority Texas line (AI/telehealth) now has tentative forward dates after reverting to TBD; not yet open, and tentative dates on this line have slipped before."
     },
     {
@@ -2154,11 +2154,11 @@
       "url": "https://pfd.hhs.texas.gov/rural-health-transformation-program",
       "amount": "Primary-source BP2 figure now known (HHSC Budget Narrative, read directly 2026-10-27): $25,000,000 BP2 allocation ($1,000,000 GLO interagency contract + $24,000,000 competitive subaward RFO). No 5-year total given in this document, so the previously-cited third-party ~$100M-over-5-years figure remains unconfirmed/unreconciled against this new primary figure. Anticipated project period (competitive Part 2) August 2027\u2013September 2031.",
       "recipients": "Eligibility restricted to vendors already listed as a Managed Security Services Provider (MSSP) with the Texas Department of Information Resources (DIR); procurement mechanism is a formal Request for Offer (RFO), not an RFA/grant application",
-      "deadline": "Applications/Offers Open (tentative): 2026-12-16; Close (tentative): 2027-02-08",
-      "status": "HHSC's program page now shows tentative Initiative 5 (cybersecurity) application/offer dates of 2026-12-16 to 2027-02-08, superseding the 2026-11-19 'reverted to TBD' status (an earlier reported 2026-11-23 open date had not materialized). Still marked 'tentative.' Eligibility unchanged (MSSPs listed with Texas DIR; RFO mechanism).",
+      "deadline": "Applications/Offers Open: TBD; Close: TBD (tentative 2026-12-16 / 2027-02-08 dates removed from HHSC's page as of 2026-12-04)",
+      "status": "Reverted to TBD 2026-12-04 -- the tentative 2026-12-16 open date was removed from HHSC's program page before it arrived.",
       "description": "Deploys a managed security solution across rural providers \u2014 endpoint detection & response, 24/7 SOC monitoring, and user security training.",
       "first_seen": "2026-09-15",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-12-04",
       "why_it_matters": "HIGH relevance -- squarely in Allstar's cybersecurity practice; tentative dates set after reverting to TBD, but this line has slipped before -- not yet open."
     },
     {
@@ -5339,13 +5339,13 @@
       "type": "award",
       "title": "HHSC Publishes First Consolidated \"Rural Texas Strong\" Award Recipients List (Initiatives 1, 4, 6)",
       "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/rural-hlth-prgm/rhtp-award-recipients.xlsx",
-      "amount": "Per HHSC's program-page summary (spreadsheet itself still Akamai-blocked): Initiative 1 -- 107 contracts executed, $414,489,527.29 (was 105/$409,961,527.29); Initiative 4 -- 153 awarded, $87,960,717.43 (was 150/$86,147,118.56); Initiative 6 -- 132 awarded, $128,319,596.29 (was 124/$122,967,905.24). Combined ~$630,769,841 across 392 contracts (was $619,076,551.09/379). Initiatives 2/3/5 still $0/TBD.",
+      "amount": "Per HHSC's program-page summary (spreadsheet itself still Akamai-blocked): Initiative 1 -- 109 contracts executed, $426,707,527.29 (was 107/$414,489,527.29); Initiative 4 -- 157 awarded, $90,357,174.27 (was 153/$87,960,717.43); Initiative 6 -- 133 awarded, $128,813,828.89 (was 132/$128,319,596.29). Combined ~$645,878,530 across 399 contracts (was $630,769,841/392). Initiatives 2/3/5 still $0/TBD.",
       "recipients": "379 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
       "deadline": "n/a \u2014 results list, updated weekly by HHSC",
       "status": "Continued incremental contract execution under already-announced tranches; no new standalone press release.",
-      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08), Initiatives 3 and 5 remain 'tentative' (target opens 2026-12-03 and 2026-12-16 respectively).",
+      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 reverted to TBD as of 2026-12-04.",
       "first_seen": "2026-10-12",
-      "last_updated": "2026-12-01"
+      "last_updated": "2026-12-04"
     },
     {
       "id": "TN:nofo:perinatal-telehealth-rfgp-34347-98027",
@@ -6495,11 +6495,11 @@
       "url": "https://mississippirhtp.com/funding/",
       "amount": "amount not stated",
       "recipients": "vendor not yet selected",
-      "deadline": "deadline not stated",
-      "status": "Open \u2014 seeking qualified vendors; restricted to vendors with an approved Strategic Communications agreement",
+      "deadline": "Proposals due 2026-12-30 (per MS RHTP's Year 2 Technical Assistance Webinar deck, published 2026-12-03; this date is not yet posted on the public mississippirhtp.com/funding/ page itself).",
+      "status": "Open -- seeking qualified vendors; restricted to vendors with an approved Strategic Communications agreement. Deadline firmed up 2026-12-04.",
       "description": "Mississippi Division of Medicaid seeking proposals from qualified vendors to design, implement, host, and maintain a cloud-based Closed-Loop Referral System. Listed on the RHTP funding page; RHTP funding not explicitly confirmed in the text.",
       "first_seen": "2026-11-24",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-12-04"
     },
     {
       "id": "WI:award:dcts-behavioral-health-study",
@@ -6679,11 +6679,11 @@
       "amount": "amount not stated",
       "recipients": "n/a (public webinar, presumably for current/prospective awardees)",
       "deadline": "Scheduled 2026-12-03, 10:00-11:00 AM CST",
-      "status": "Newly posted/scheduled; no exact posting date shown on the page. First visible sign of Year 2 program communication/guidance activity.",
-      "description": "New webinar listing on mississippirhtp.com/news-updates/. No agenda or dollar detail posted yet.",
-      "why_it_matters": "Medium relevance \u2014 likely previews Year 2 NOFO guidance (including any EHR/HIE follow-on opportunities), directly relevant to Allstar's health-IT/interoperability practice; worth watching for what it reveals about Year 2 timing and scope.",
+      "status": "Webinar held 2026-12-03; deck posted on mississippirhtp.com/resources/ revealing Year 2 timing and a new NOFO.",
+      "description": "MS RHTP's 'Year 1 Recap and Year 2 Overview' webinar deck (published 2026-12-03) discloses: Year 2 funds must be obligated by 2027-10-30, expended by awardees by 2028-07-31, and reported as expended by the State by 2028-09-30. Year 2 funding opportunities -- anticipated launch 'Early 2027' -- are Round 2 of Workforce Recruitment & Sustainable Ecosystem Development, Secondary Education Medical Career Outreach, Preceptor Expansion, Earn While You Learn, Rural Capital Project Care Gap Closure, Rural Technology Grant (RTG), and Telehealth Hub Connectivity, Equipment & Education Grant (TCE) -- the same WEI/RCGC/RTG/TCE lines, round 2.",
+      "why_it_matters": "High relevance for the Rural Technology Grant and Telehealth Hub Connectivity/Equipment/Education lines -- both tech/telehealth categories in Allstar's practice -- confirmed to reopen for a second round 'Early 2027'.",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-11-30"
+      "last_updated": "2026-12-04"
     },
     {
       "id": "WI:award:uwphi-workforce-conditions-study",
@@ -6810,6 +6810,20 @@
       "why_it_matters": "Low direct relevance (public listening session, no funding action), but a venue to watch for any new timing detail on Initiatives 2/3/5, Allstar's top-priority Texas tech/cyber lines.",
       "first_seen": "2026-12-03",
       "last_updated": "2026-12-03"
+    },
+    {
+      "id": "MS:nofo:treat-in-place-grant-program",
+      "type": "nofo",
+      "title": "Treat-in-Place Grant Program",
+      "url": "https://mississippirhtp.com/wp-content/uploads/2026/12/MS-RHTP-Year-2-Technical-Assistance-Webinar-Final.pdf",
+      "amount": "amount not stated",
+      "recipients": "not yet announced",
+      "deadline": "Application portal opens 2026-12-18; closes 2027-01-22",
+      "status": "Disclosed in MS RHTP's Year 2 Technical Assistance Webinar deck (published 2026-12-03) under 'Year 1 Open Opportunities'; not yet listed on the public mississippirhtp.com/funding/ page.",
+      "description": "New RHTP-funded grant program named 'Treat-in-Place.' Program title strongly suggests mobile/community paramedicine or alternative-to-transport EMS care; NOFO text itself not yet published, so scope and whether it includes remote-monitoring/dispatch technology is unconfirmed.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "why_it_matters": "Medium-high relevance -- likely EMS/mobile-care program that may involve remote patient monitoring or dispatch technology once full NOFO text is published; worth watching."
     }
   ]
 }
