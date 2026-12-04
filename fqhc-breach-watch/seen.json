@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-04",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
     {
@@ -308,6 +308,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR portal unchanged (no new or back-dated rows). TX AG 12-01/12-02 healthcare filers added. New: leadership NHCAC interim CEO (REPORTED); Tier 2 Green Clinic (LA, ransomware notice), claims vs Affinity Heart Care, Regional Cardiology Associates, Vitality Dermatology (MS); Tier 3 LifeStance (Redwire, ~2.1M claimed), City Ambulance (TX 14,324), Insite Productions, Consilio, Scott County Hospital/Big South Fork (TN, claim), WVU Medicine, Praxis EMR, SDI, Wound Pros, WCG, Biological Dynamics (claims). Update: Proliance TX 6,255 + HIPAA Journal details + Payouts King claim. No KEV additions."
+    },
+    {
+      "date": "2026-12-04",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 15,
+      "items_updated": 2,
+      "alert_sent": "yes",
+      "note": "OCR portal: 5 more back-dated rows (10-22 to 10-30) caught by snapshot diff. New: FQHC The NATIVE Project (WA) Booba Project claim; initiative Universal Community Health Center (CA) AI contact center; Tier 3 OCR rows (Hispanic Counseling Center 23,481, Alliance Coal plan, American Public Life, Northeastern Health System ARC, Kansas City Life) and claims (URMC, UChicago Medicine via Redwire; Tebra via Qilin; Innovations Surgery Center; Curtis Optometry; Lincoln Pediatric Dentistry; Myriad Genetics; Natera). Updates: Dorsata (CA AG + press release), LifeStance (press release). KEV Acronis cPanel/Plesk plugin rejected."
     }
   ],
   "items": [
@@ -2240,14 +2249,15 @@
       "title": "Dorsata, Inc. (BA)",
       "state": "VA",
       "tier": 3,
-      "status": "CONFIRMED (OCR portal 2026-10-14); TX AG filing 2026-12-01: 132,821 Texans (CONFIRMED, state filing); counts not reconciled",
+      "status": "CONFIRMED (OCR portal 2026-10-14); TX AG filing 2026-12-01: 132,821 Texans (CONFIRMED, state filing); counts not reconciled; CA AG 2026-12-02 (breach 08-10 to 08-12) and Dorsata press release 2026-12-03: Metabase vulnerability; SSNs, licenses and financial data not involved; letters from 2026-10-21 (CONFIRMED)",
       "affected_count": "58,249 (OCR portal); 132,821 Texans (TX AG 2026-12-01)",
       "urls": [
         "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+        "https://www.prnewswire.com/news-releases/dorsata-inc-notifies-patients-of-metabase-data-security-incident-302957403.html"
       ],
       "first_seen": "2026-11-14",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-04",
       "reported": true
     },
     {
@@ -5304,17 +5314,18 @@
       "group": "Other healthcare",
       "state": "multi-state",
       "title": "LifeStance Health (behavioral health provider)",
-      "status": "CONFIRMED (company notice 2026-12-02); REPORTED (TechCrunch, DataBreaches.net, HIBP)",
+      "status": "CONFIRMED (company notice 2026-12-02); REPORTED (TechCrunch, DataBreaches.net, HIBP); company press release 2026-12-03: incident at an external patient-engagement vendor, not material so far, no indication EHR or own systems accessed (CONFIRMED)",
       "affected_count": "2,099,704 records claimed by Redwire (REPORTED); 1.7M unique emails per HIBP (REPORTED)",
       "cause": "unauthorized access via third-party marketing vendor (CONFIRMED by company); Redwire extortion and leak (REPORTED)",
       "incident_date": "not disclosed",
       "posted": "2026-12-02",
       "urls": [
-        "https://lifestance.com/patient-update/"
+        "https://lifestance.com/patient-update/",
+        "https://www.prnewswire.com/news-releases/lifestance-health-group-statement-on-cybersecurity-incident-302956980.html"
       ],
       "note": "Company says EHRs not accessed; patients emailed by attackers.",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "reported": true
     },
     {
@@ -5535,6 +5546,345 @@
       "first_seen": "2026-12-03",
       "last_updated": "2026-12-03",
       "reported": true
+    },
+    {
+      "id": "breach:native-project-booba-claim-2026-12",
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "WA",
+      "title": "The NATIVE Project (Spokane) — ransomware claim (Booba Project)",
+      "status": "REPORTED (leak-site listing via Breach House / Brandefense ATLAS / ransomware.live; no statement from the center)",
+      "affected_count": "not disclosed; group claims 57 GB",
+      "cause": "ransomware (claimed)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://blog.haveibeenransom.com/post/daily-roundup-booba-project-wvu-medicine-optimum-health-da8bdb10572b",
+        "https://atlas.brandefense.io/ransomware-intelligence/victims/orlandohealth-com"
+      ],
+      "contact": {
+        "ceo": "not confirmed (UDS 2025 project director: Toni Lodge)",
+        "ceo_email": "not published",
+        "website": "https://nativeproject.org",
+        "telephone": "509-325-5502",
+        "outreach_draft": "held — claim only"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS26603",
+        "patients_uds2025": 3553,
+        "sites_hrsa": 2,
+        "fte_uds2025": 61.66,
+        "ehr": "Epic Systems Corporation (not including OCHIN) / EpicCare Ambulatory Base",
+        "allstar_score": "pending",
+        "tier": "pending",
+        "note": "Urban Indian health center; homeless-program funding (UDS)."
+      },
+      "note": "FQHC verified on HRSA list (H80CS26603); claimed domain nativeproject.org matches HRSA site web address.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "initiative:universal-community-health-center-ai-contact-center-2026-12",
+      "type": "initiative",
+      "state": "CA",
+      "title": "Universal Community Health Center (Los Angeles) — AI contact center (eClinicalWorks healow Genie)",
+      "status": "REPORTED (eClinicalWorks vendor press release 2026-12-03 quoting the CEO)",
+      "detail": "AI answers about two-thirds of incoming calls; call transcripts stored; English/Spanish. EHR eClinicalWorks.",
+      "urls": [
+        "https://www.businesswire.com/news/home/20261203163810/en/eClinicalWorks-and-healow-Genie-Strengthen-Patient-Engagement-at-an-FQHC-with-Nearly-Two-Thirds-of-Incoming-Calls-Handled-Automatically"
+      ],
+      "contact": {
+        "ceo": "Dr. Edgar Chavez, CEO (vendor release; also UDS 2025 project director)",
+        "ceo_email": "not published",
+        "website": "https://www.uchcla.org",
+        "telephone": "323-233-3100"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS30722",
+        "patients_uds2025": 12559,
+        "sites_hrsa": 11,
+        "fte_uds2025": 104.6,
+        "ehr": "eClinicalWorks",
+        "allstar_score": "pending",
+        "tier": "pending"
+      },
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:hispanic-counseling-center-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "Hispanic Counseling Center",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "23,481 (OCR portal total)",
+      "cause": "Hacking/IT incident; electronic medical record, network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-30",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Counseling provider; EMR vendor Accumedic (REPORTED, earlier notice). Back-dated OCR row first seen 2026-12-04.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:alliance-coal-health-plan-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OK",
+      "title": "Alliance Coal Health Plan",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "11,310 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-22",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Health plan; business associate involved. Back-dated OCR row first seen 2026-12-04.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:american-public-life-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OK",
+      "title": "American Public Life Insurance Company",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "3,217 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-30",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Health plan; business associate involved. Back-dated OCR row first seen 2026-12-04.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:northeastern-health-system-addiction-resource-center-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OK",
+      "title": "Northeastern Health System Addiction Resource Center",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "1,110 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-24",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Behavioral unit; safety-net status not verified; business associate involved. Back-dated OCR row first seen 2026-12-04.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:kansas-city-life-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "MO",
+      "title": "Kansas City Life Insurance Company",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "656 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-29",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "Health plan; business associate involved. Back-dated OCR row first seen 2026-12-04.",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:urmc-redwire-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "University of Rochester Medical Center",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Redwire)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://breachnews.com/breaches/redwire-urmc-uchicago-medicine-liberty-mutual-data-leak-claim/"
+      ],
+      "note": "group claims 3.42M research/survey rows (affecting \"tens of thousands\"); deadline 12-05",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:uchicago-medicine-redwire-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "IL",
+      "title": "UChicago Medicine",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Redwire)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://www.ransomware.live/id/VUNoaWNhZ28gTWVkaWNpbmVAUmVkd2lyZQ"
+      ],
+      "note": "group claims 2.52M research/survey rows; deadline 12-05; priority state",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:tebra-qilin-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Tebra (EHR/billing vendor to independent practices)",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Qilin)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://breachnews.com/ransomware/tebra-qilin-ransomware-leak-site-claim/"
+      ],
+      "note": "bare listing; vendor serves many practices, impact unknown (SPECULATION)",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:innovations-surgery-center-pear-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Innovations Surgery Center",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Pear)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "group claims 293 GB",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:curtis-optometry-booba-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Curtis Optometry Clinic",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Booba Project)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://www.ransomware.live/id/Q3VydGlzIE9wdG9tZXRyeSBDbGluaWNAQm9vYmEgUHJvamVjdA"
+      ],
+      "note": "group claims 4 GB",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:lincoln-pediatric-dentistry-booba-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Lincoln Pediatric Dentistry",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Booba Project)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-03",
+      "urls": [
+        "https://blog.haveibeenransom.com/post/daily-roundup-booba-project-wvu-medicine-optimum-health-da8bdb10572b"
+      ],
+      "note": "group claims 18 GB",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:myriad-genetics-vortex-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Myriad Genetics",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Vortex)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "lab; claim only",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "breach:natera-vortex-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Natera",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion/ransomware claim (Vortex)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02",
+      "urls": [
+        "https://ransom.privtools.eu/country/us/"
+      ],
+      "note": "lab; claim only",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-03-acronis-backup-plugin",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-03: Acronis Backup plugin for cPanel/WHM and Plesk CVE-2026-87887",
+      "reported": false,
+      "reason": "Web-hosting control-panel plugin; not EHR, remote-access, email, identity or backup products common in FQHCs.",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04"
     }
   ],
   "signals_initialized": true
