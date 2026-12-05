@@ -1,27 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-05",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
-    {
-      "date": "2026-11-10",
-      "sources_checked": 20,
-      "sources_failed": [
-        "ocrportal.hhs.gov (live portal not rendered; cached listing ends 2026-10-15)",
-        "hhs.gov HC3 page (empty)",
-        "health-isac.org alerts (not found)",
-        "ago.vermont.gov (not found)",
-        "texasattorneygeneral.gov (not found)",
-        "maine.gov AG (public database offline per notice)",
-        "ic3.gov/PSA (no listing returned)",
-        "in.gov AG (list is linked PDF, not read)",
-        "hhs.gov/hipaa/newsroom and hhs.gov/about/news (index without dated entries)"
-      ],
-      "items_new": 7,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "Baseline run, 30-day lookback 2026-10-11..2026-11-10. Direct fetch blocked in session; pages read via Exa fetch/search. HC3 status not determined."
-    },
     {
       "date": "2026-11-11",
       "sources_checked": 20,
@@ -317,6 +298,17 @@
       "items_updated": 2,
       "alert_sent": "yes",
       "note": "OCR portal: 5 more back-dated rows (10-22 to 10-30) caught by snapshot diff. New: FQHC The NATIVE Project (WA) Booba Project claim; initiative Universal Community Health Center (CA) AI contact center; Tier 3 OCR rows (Hispanic Counseling Center 23,481, Alliance Coal plan, American Public Life, Northeastern Health System ARC, Kansas City Life) and claims (URMC, UChicago Medicine via Redwire; Tebra via Qilin; Innovations Surgery Center; Curtis Optometry; Lincoln Pediatric Dentistry; Myriad Genetics; Natera). Updates: Dorsata (CA AG + press release), LifeStance (press release). KEV Acronis cPanel/Plesk plugin rejected."
+    },
+    {
+      "date": "2026-12-05",
+      "sources_checked": 24,
+      "sources_failed": [
+        "HHS OCR breach portal reader (portal offline for scheduled maintenance Dec 4 10 PM to Dec 5 5 PM EST per portal banner; used fallback searches)"
+      ],
+      "items_new": 7,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR reader failed (portal maintenance); fallback via crawled portal page and aggregators found one more back-dated row (Insurance ACE/Humana KY 15,624). New: FQHC Utah Partners for Health (UT) The Gentlemen claim, 220 GB incl. eClinicalWorks backup (REPORTED); OCR enforcement Electrostim $100K (risk analysis); Tier 3 Humana/ACE, Vertisis Custom Pharmacy (OR 13,650), Accendo Insurance, Ultra Clean (non-healthcare filer), AbbVie claim. Update: WVU Medicine BYOD final warning. KEVs Azure APIM, PingIDM rejected."
     }
   ],
   "items": [
@@ -5415,17 +5407,18 @@
       "group": "Other healthcare",
       "state": "WV",
       "title": "WVU Medicine",
-      "status": "REPORTED (leak-site listing via tracker)",
+      "status": "REPORTED (leak-site listing via tracker); BYOD posted a \"final warning\" 2026-12-03, claims 13 TB and says WVU denies the claim (REPORTED)",
       "affected_count": "not disclosed",
       "cause": "extortion claim (BYOD)",
       "incident_date": "not disclosed",
       "posted": "claim 2026-12-02",
       "urls": [
-        "https://ransom.privtools.eu/country/us/"
+        "https://ransom.privtools.eu/country/us/",
+        "https://blog.haveibeenransom.com/post/daily-roundup-booba-project-wvu-medicine-optimum-health-da8bdb10572b"
       ],
       "note": "",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-05",
       "reported": true
     },
     {
@@ -5885,6 +5878,170 @@
       ],
       "first_seen": "2026-12-04",
       "last_updated": "2026-12-04"
+    },
+    {
+      "id": "breach:utah-partners-for-health-thegentlemen-claim-2026-12",
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "UT",
+      "title": "Utah Partners for Health (Midvale) — ransomware claim (The Gentlemen)",
+      "status": "REPORTED (leak-site listing via ExposureDrift tracker and Portend; no statement from the center)",
+      "affected_count": "not disclosed; group claims 220 GB / ~519,158 files",
+      "cause": "ransomware (claimed); group says it holds a full eClinicalWorks EMR backup, payroll, HR, accounting, board and 340B files (REPORTED)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-02 (tracker shows disclosure 2026-12-04)",
+      "urls": [
+        "https://tracker.exposuredrift.com/victims/6d4dyma",
+        "https://breaches.portend.ai/healthcare"
+      ],
+      "contact": {
+        "ceo": "not confirmed (UDS 2025 project director: Veronica Hobby)",
+        "ceo_email": "not published",
+        "website": "https://www.upfh.org",
+        "telephone": "801-417-0131",
+        "outreach_draft": "held — claim only"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS26644",
+        "patients_uds2025": 6049,
+        "sites_hrsa": 5,
+        "fte_uds2025": 57.76,
+        "ehr": "eClinicalWorks",
+        "allstar_score": "pending",
+        "tier": "pending"
+      },
+      "note": "FQHC verified on HRSA list (H80CS26644); claimed domain upfh.org matches HRSA site web address. The group's own post calls UPFH an FQHC.",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "ocr-enforcement:electrostim-medical-services-2026-12",
+      "type": "ocr-enforcement",
+      "title": "OCR settles ransomware investigation of Electrostim Medical Services — $100,000 + 2-year CAP",
+      "status": "CONFIRMED (HHS press release 2026-12-03)",
+      "date": "2026-12-03",
+      "state": "FL",
+      "summary": "23rd OCR ransomware enforcement action. 2023 ransomware breach of 542,990 people at a Tampa medical device company; sole finding: no accurate and thorough risk analysis (45 CFR 164.308(a)(1)(ii)(A)). CAP: risk analysis within 60 days of 2026-11-05, then risk management plan, training.",
+      "urls": [
+        "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-electrostim-medical-services.html"
+      ],
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "breach:insurance-ace-humana-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "KY",
+      "title": "Insurance ACE/Humana Inc. (health plan)",
+      "status": "CONFIRMED (OCR portal page as crawled 2026-12-04; reader offline today)",
+      "affected_count": "15,624 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server; business associate involved",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-22",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report_hip.jsf"
+      ],
+      "note": "Back-dated OCR row.",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "breach:vertisis-custom-pharmacy-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Vertisis Custom Pharmacy",
+      "status": "CONFIRMED (Oregon DOJ filing)",
+      "affected_count": "13,650 (Oregon DOJ filing)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "OR DOJ 2026-12-04 (notice sent 2026-12-03)",
+      "urls": [
+        "https://justice.oregon.gov/consumer/DataBreach/"
+      ],
+      "note": "",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "breach:accendo-insurance-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "UT",
+      "title": "Accendo Insurance Company",
+      "status": "CONFIRMED (TX AG filing)",
+      "affected_count": "2,300 Texans (TX AG)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "TX AG 2026-12-04",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "note": "Medical and health insurance data listed.",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "breach:ultra-clean-holdings-2026-07",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "Ultra Clean Holdings, Inc. (non-healthcare filer)",
+      "status": "CONFIRMED (TX AG, OR DOJ and CA AG filings)",
+      "affected_count": "807 Texans (TX AG); 2,615 (Oregon DOJ)",
+      "cause": "not stated",
+      "incident_date": "not disclosed",
+      "posted": "TX AG 2026-12-04; CA AG 2026-11-30",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "note": "Filing lists medical information; breach date 2026-07-16 per CA AG.",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "breach:abbvie-inception-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "AbbVie Inc.",
+      "status": "REPORTED (leak-site listing via tracker)",
+      "affected_count": "not disclosed; group claims 193,992 patient records",
+      "cause": "extortion claim (Inception)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-04",
+      "urls": [
+        "https://breaches.portend.ai/healthcare"
+      ],
+      "note": "Pharma; claim includes patient and physician data.",
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-04-azure-apim-pingidm",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-04: Azure API Management CVE-2026-139934; Ping Identity PingIDM CVE-2026-80325, -80326",
+      "reported": false,
+      "reason": "Cloud API gateway and enterprise identity-management products not common in FQHCs.",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-05",
+      "last_updated": "2026-12-05"
     }
   ],
   "signals_initialized": true
