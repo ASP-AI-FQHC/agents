@@ -1,28 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-05",
+  "last_run": "2026-12-06",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
-    {
-      "date": "2026-11-11",
-      "sources_checked": 20,
-      "sources_failed": [
-        "ocrportal.hhs.gov (live portal not rendered)",
-        "hhs.gov HC3 page (empty)",
-        "health-isac.org alerts (not found)",
-        "ago.vermont.gov (not found)",
-        "texasattorneygeneral.gov (not found)",
-        "maine.gov AG (database offline)",
-        "ic3.gov/PSA (no listing returned)",
-        "in.gov AG (list is linked PDF, not read)",
-        "hhs.gov HIPAA newsroom and press room (no dated entries)",
-        "one CISA 2026-11-09 alert URL (not found)"
-      ],
-      "items_new": 2,
-      "items_updated": 1,
-      "alert_sent": "yes",
-      "note": "Manual run. Lookback 2026-11-08..11 found no new in-window FQHC breach. Alert covers one update (NorthShore attribution) and two qualifying items the baseline missed. Pages read via Exa fetch/search."
-    },
     {
       "date": "2026-11-11",
       "sources_checked": 20,
@@ -309,6 +289,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR reader failed (portal maintenance); fallback via crawled portal page and aggregators found one more back-dated row (Insurance ACE/Humana KY 15,624). New: FQHC Utah Partners for Health (UT) The Gentlemen claim, 220 GB incl. eClinicalWorks backup (REPORTED); OCR enforcement Electrostim $100K (risk analysis); Tier 3 Humana/ACE, Vertisis Custom Pharmacy (OR 13,650), Accendo Insurance, Ultra Clean (non-healthcare filer), AbbVie claim. Update: WVU Medicine BYOD final warning. KEVs Azure APIM, PingIDM rejected."
+    },
+    {
+      "date": "2026-12-06",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 6,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR portal back online; one back-dated row (Kentucky CHFS 3,809). No new state filings (weekend), no KEV. New: leadership Family Health Services of Erie County (OH) CEO Rick Diaz from 12-08, scored 53.2 Tier 3 with outreach draft; initiative Saint James Health (NJ) new church site; Tier 3 KY CHFS, Redwire claims vs Ochsner and Mount Sinai, DentalRay claim. Update: Empath Health/Trustbridge Daixin leak ~191k records (REPORTED)."
     }
   ],
   "items": [
@@ -2597,14 +2586,15 @@
       "title": "Trustbridge / Empath Health (hospice network)",
       "state": "FL",
       "tier": 3,
-      "status": "REPORTED (Daixin leak-site claim 2026-11-16; not confirmed by organization)",
+      "status": "REPORTED (Daixin leak-site claim 2026-11-16; not confirmed by organization); DataBreaches.net 2026-12-05: Daixin leaked data; independent review counted ~191,000 patient records and ~173,000 unique SSNs; Empath silent (REPORTED)",
       "affected_count": "not disclosed",
       "urls": [
         "https://pulse.kalir.io/en/brief/ransomware-daixin-publica-a-la-red-63f8c5f9",
-        "https://qpulse.quasarcybertech.com/news/8593/daixin-ransomware-group-claims-attack-on-trustbridge-and-empathhealth"
+        "https://qpulse.quasarcybertech.com/news/8593/daixin-ransomware-group-claims-attack-on-trustbridge-and-empathhealth",
+        "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
       ],
       "first_seen": "2026-11-17",
-      "last_updated": "2026-11-17",
+      "last_updated": "2026-12-06",
       "reported": true
     },
     {
@@ -6042,6 +6032,163 @@
       ],
       "first_seen": "2026-12-05",
       "last_updated": "2026-12-05"
+    },
+    {
+      "id": "leadership:family-health-services-erie-county-ceo-2026-12",
+      "type": "leadership",
+      "state": "OH",
+      "title": "Family Health Services (Family Health Services of Erie County, Sandusky) — new CEO Rick Diaz",
+      "status": "CONFIRMED (FHS news release 2026-12-04 on familyhs.org)",
+      "person": "Rick Diaz, President & CEO (former HealthNet Indianapolis CEO); prior CEO/CFO per 990 FY2025: David Tatro",
+      "effective": "2026-12-08",
+      "urls": [
+        "https://www.familyhs.org/news/ceo-announcement/"
+      ],
+      "contact": {
+        "ceo": "Rick Diaz, President & CEO (from 2026-12-08)",
+        "ceo_source": "https://www.familyhs.org/news/ceo-announcement/",
+        "ceo_email": "not published",
+        "website": "https://www.familyhs.org",
+        "telephone": "419-502-2800",
+        "board": "Nancy McKeen (Chair); Brent Burkey MD (Vice Chair); Matthew Stahl (Treasurer); Mary Giles (Secretary); Mattie Sparks; William Zucker; Jack Runner; Jude Guerra; Philip Feltman; Larry Robinson; Reagan Bristol; Christine Claar",
+        "board_source": "https://projects.propublica.org/nonprofits/organizations/263607741 (990 FY ending 2025-05)",
+        "it_lead": "not researched",
+        "compliance": "not researched",
+        "cfo": "Marlana Binkley, Director of Finance (990 FY2025)",
+        "outreach_to": "Rick Diaz, CEO",
+        "outreach_draft": "Subject: Congratulations on your new role at Family Health Services\n\nDear Mr. Diaz,\n\nCongratulations on being named President and CEO of Family Health Services. Your years leading HealthNet will serve the families of Erie and Huron Counties well, and a network that includes eleven school-based sites is a meaningful trust.\n\nA new chief executive often wants an early, independent picture of where the organization stands on security and HIPAA readiness. At Allstar Partners we give community health center leaders a plain-language view of what is exposed, which risks matter most to patients and operations, and what to address first. Our Strategic Business Review ends in decisions, not a stack of technical findings.\n\nWould you be open to a 30-minute introductory conversation in your first few months?\n\nWarm regards,\nGuy Fuller\nPartner, Allstar Partners"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS28351",
+        "ein": "26-3607741",
+        "revenue_990": 15275084,
+        "expenses_990": 14326817,
+        "fye_990": "2025-05",
+        "patients_uds2025": 14728,
+        "sites_hrsa": 18,
+        "school_sites": 11,
+        "fte_uds2025": 101.35,
+        "ehr": "eClinicalWorks",
+        "allstar_score": 53.2,
+        "tier": "Tier 3 — Developing",
+        "score_breakdown": "Scale 0.50x15; Sites 0.80x12; Revenue 0.50x12; Federal funding 0x10 (not available); Tech 0.25x12 (IT complexity Low; IT lead not researched); Leadership 0.80x8 (new CEO Rick Diaz from 2026-12-08, familyhs.org); Rural/underserved 0.95x8 (rural per UDS, 11 school-based sites); Cyber 0.30x13 (18 sites; 11 school-based sites); Data quality 0.917x10",
+        "business_problems": [
+          "New CEO from 2026-12-08 (CONFIRMED, familyhs.org) → leader setting priorities (SPECULATION) → Strategic Business Review",
+          "18 HRSA sites incl. 11 school-based, eClinicalWorks, in-house pharmacy (CONFIRMED, HRSA/UDS; FHS site) → many endpoints in schools and a pharmacy to secure (SPECULATION) → Vulnerability Management",
+          "Security and compliance leadership not yet researched → HIPAA risk analysis / vCISO (SPECULATION)"
+        ],
+        "why": "Small-mid: 14,728 patients, 18 sites, $15M revenue. Plus: new CEO (Dec 2026); rural; 11 school sites."
+      },
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "initiative:saint-james-health-church-site-2026-12",
+      "type": "initiative",
+      "state": "NJ",
+      "title": "Saint James Health (Newark) — new site at Willing Heart Empowerment Center (church-embedded FQHC)",
+      "status": "REPORTED (Central Jersey Business Daily citing the 2026-12-04 announcement)",
+      "detail": "New ~4,000 sq ft site with six exam rooms, opened with RWJBarnabas Health and Metropolitan Baptist Church.",
+      "urls": [
+        "https://cjbusinessdaily.com/saint-james-health-opens-first-federally-qualified-health-center-in-new-jersey-church"
+      ],
+      "contact": {
+        "ceo": "Nicole Fields, President and CEO (article; also UDS 2025 project director)",
+        "ceo_email": "not published",
+        "telephone": "973-789-8111"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS29015",
+        "patients_uds2025": 9158,
+        "sites_hrsa": 6,
+        "fte_uds2025": 60.95,
+        "ehr": "Epic Systems Corporation (not including OCHIN)",
+        "allstar_score": "pending"
+      },
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "breach:kentucky-chfs-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "KY",
+      "title": "Kentucky Cabinet for Health and Family Services (CHFS)",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "3,809 (OCR portal total)",
+      "cause": "Hacking/IT incident; network server; business associate involved",
+      "incident_date": "not disclosed",
+      "posted": "OCR submission 2026-10-14",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "note": "State Medicaid agency (health plan); back-dated OCR row first seen 2026-12-06.",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "breach:ochsner-health-redwire-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "LA",
+      "title": "Ochsner Health",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion claim (Redwire)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-05",
+      "urls": [
+        "https://cybersecuritytracker.ai/breaches/"
+      ],
+      "note": "research/survey-records claim; priority state",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "breach:mount-sinai-redwire-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "Mount Sinai Health System",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion claim (Redwire)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-06",
+      "urls": [
+        "https://zeptric.io/breach/7664"
+      ],
+      "note": "group claims ~2.4M research/survey rows; leak scheduled 2026-12-08",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "breach:dentalray-everest-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "DentalRay",
+      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "affected_count": "not disclosed",
+      "cause": "extortion claim (Everest)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-04",
+      "urls": [
+        "https://atlas.brandefense.io/ransomware-intelligence/victims/onionmail-org"
+      ],
+      "note": "dental; claim only",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "reported": true
     }
   ],
   "signals_initialized": true
