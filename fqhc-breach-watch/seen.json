@@ -1,26 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-07",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
-    {
-      "date": "2026-11-11",
-      "sources_checked": 20,
-      "sources_failed": [
-        "ocrportal.hhs.gov (live portal not rendered)",
-        "hhs.gov HC3 page (403 / empty)",
-        "health-isac.org alerts (404)",
-        "ago.vermont.gov (404)",
-        "texasattorneygeneral.gov (404)",
-        "maine.gov AG (database offline)",
-        "in.gov AG (list is linked PDF, not read)",
-        "hhs.gov HIPAA newsroom and press room (no dated entries)"
-      ],
-      "items_new": 0,
-      "items_updated": 0,
-      "alert_sent": "no",
-      "note": "Scheduled run, second on this UTC date. Lookback 2026-11-09..11. No qualifying item. KEV JSON feed and ic3.gov read directly; no KEV additions since 2026-11-10; latest IC3 PSA 2026-10-23. One leak-site-only FQHC claim recorded as not reported. Later same day (manual maintenance): OCR portal read directly via ocr_portal.js, 719 rows, newest submission 2026-10-15; no FQHC entry dated within the lookback."
-    },
     {
       "date": "2026-11-11",
       "sources_checked": 2,
@@ -298,6 +280,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR portal back online; one back-dated row (Kentucky CHFS 3,809). No new state filings (weekend), no KEV. New: leadership Family Health Services of Erie County (OH) CEO Rick Diaz from 12-08, scored 53.2 Tier 3 with outreach draft; initiative Saint James Health (NJ) new church site; Tier 3 KY CHFS, Redwire claims vs Ochsner and Mount Sinai, DentalRay claim. Update: Empath Health/Trustbridge Daixin leak ~191k records (REPORTED)."
+    },
+    {
+      "date": "2026-12-07",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 5,
+      "items_updated": 2,
+      "alert_sent": "yes",
+      "note": "Quiet readers: no new or back-dated OCR rows, no state filings since 12-04, no KEV. New: leadership signal Manet CHC (MA) CIO search (REPORTED); advisory Missouri RHTP Digital Backbone funding due 12-16 (priority state); Tier 2 Spine Institute of Central Florida (Qilin claim), Facial Surgery Group (IN AG via aggregator); Tier 3 Acu-Chiropractic. Updates: Kern Medical total 286,645 and Margaret Mary 7,532 per Indiana AG (REPORTED via aggregator). Note: IN AG filings from mid-November were not captured by the IN reader."
     }
   ],
   "items": [
@@ -2537,15 +2528,16 @@
       "state": "CA",
       "tier": 2,
       "status": "CONFIRMED (hospital notice letter, 2026-11)",
-      "affected_count": "428 Texans (TX AG 11/17); total not disclosed",
+      "affected_count": "286,645 total per Indiana AG filing 2026-11-16 (REPORTED via MedSecLedger); 428 Texans (TX AG 11/17)",
       "urls": [
         "https://www.turnto23.com/news/local-news/kern-medical-notifying-those-impacted-by-data-breach",
         "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
         "https://bakersfieldnow.com/news/local/kern-medical-reports-unauthorized-access-to-patient-information-offering-assistance-kern-county-california-hospital-breach-notification-healthcare",
-        "https://openclassactions.com/news/data-breaches/kern-medical-data-breach.php"
+        "https://openclassactions.com/news/data-breaches/kern-medical-data-breach.php",
+        "https://medsecledger.com/"
       ],
       "first_seen": "2026-11-17",
-      "last_updated": "2026-11-19",
+      "last_updated": "2026-12-07",
       "reported": true,
       "cause": "caller posing as Kern IT persuaded employee to change Microsoft 365 login security settings; files copied 2026-09-16 to 09-17 (REPORTED, OpenClassActions summary of CA AG letters)"
     },
@@ -2997,12 +2989,13 @@
       "state": "IN",
       "tier": 3,
       "status": "CONFIRMED (MMH notice 2026-11-19); safety-net status not verified",
-      "affected_count": "not disclosed",
+      "affected_count": "7,532 total, 7,368 Indiana residents per Indiana AG filing 2026-11-16 (REPORTED via MedSecLedger)",
       "urls": [
-        "https://www.mmhealth.org/margaret-mary-health-provides-notification-of-a-data-security-incident/"
+        "https://www.mmhealth.org/margaret-mary-health-provides-notification-of-a-data-security-incident/",
+        "https://medsecledger.com/"
       ],
       "first_seen": "2026-11-20",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-07",
       "reported": true
     },
     {
@@ -6188,6 +6181,102 @@
       "note": "dental; claim only",
       "first_seen": "2026-12-06",
       "last_updated": "2026-12-06",
+      "reported": true
+    },
+    {
+      "id": "leadership:manet-community-health-center-cio-2026-12",
+      "type": "leadership",
+      "state": "MA",
+      "title": "Manet Community Health Center (Quincy/Braintree area) — recruiting a Chief Information Officer",
+      "status": "REPORTED (job posting on jobsparx.com 2026-12-05; not checked on manetchc.org)",
+      "person": "CIO role open (reports to CEO; scope includes cybersecurity, disaster recovery, EHR, AI)",
+      "effective": "not stated",
+      "urls": [
+        "https://www.jobsparx.com/Job/B19920947/Manet-Community-Health-Center-Chief-Information-Officer-Braintree-MA"
+      ],
+      "contact": {
+        "website": "https://www.manetchc.org",
+        "telephone": "617-471-4715"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS00453",
+        "allstar_score": "pending"
+      },
+      "note": "A CIO search suggests a vacancy or transition in IT leadership (SPECULATION).",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "reported": true
+    },
+    {
+      "id": "advisory:missouri-rhtp-digital-backbone-2026-12",
+      "type": "advisory",
+      "state": "MO",
+      "title": "Missouri RHTP Digital Backbone and Ambient AI funding — applications due 2026-12-16",
+      "status": "REPORTED (KQ2 news 2026-12-05 citing Missouri DSS)",
+      "date": "2026-12-05",
+      "summary": "Rural providers can apply for EHR foundation/modernization, interoperability, cybersecurity and ambient AI funding; due 2026-12-16. Second window (remote monitoring, digital innovation with 20% match) opens 12-16, due 2027-01-13. Awards around 2027-01-15. Priority state; rural FQHCs eligible as rural providers (SPECULATION on eligibility detail).",
+      "urls": [
+        "https://www.kq2.com/news/2026/12/05/rural-health-technology-funding-deadline-approaching-for-missouri-providers/"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "reported": true
+    },
+    {
+      "id": "breach:spine-institute-central-florida-qilin-claim-2026-12",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "FL",
+      "title": "Spine Institute of Central Florida — ransomware claim (Qilin)",
+      "status": "REPORTED (leak-site listing via HookPhish; no statement from the practice)",
+      "affected_count": "not disclosed",
+      "cause": "ransomware (claimed by Qilin)",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-06",
+      "urls": [
+        "https://www.hookphish.com/blog/ransomware-group-qilin-hits-spine-institute-of-central-florida/"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "reported": true
+    },
+    {
+      "id": "breach:facial-surgery-group-2025-11",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "not stated",
+      "title": "Facial Surgery Group",
+      "status": "REPORTED (MedSecLedger summary of Indiana AG filing 2026-11-17)",
+      "affected_count": "5,662 total (4 Indiana residents) (REPORTED)",
+      "cause": "not stated",
+      "incident_date": "2025-11-03",
+      "posted": "IN AG 2026-11-17",
+      "urls": [
+        "https://medsecledger.com/"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "reported": true
+    },
+    {
+      "id": "breach:acu-chiropractic-wellness-center-2026-09",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "not stated",
+      "title": "Acu-Chiropractic, Wellness Center, P.A.",
+      "status": "REPORTED (MedSecLedger summary of Indiana AG filing 2026-11-11)",
+      "affected_count": "14,597 total (18 Indiana residents) (REPORTED)",
+      "cause": "not stated",
+      "incident_date": "2026-09-12",
+      "posted": "IN AG 2026-11-11",
+      "urls": [
+        "https://medsecledger.com/"
+      ],
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
       "reported": true
     }
   ],
