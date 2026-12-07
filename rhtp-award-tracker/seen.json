@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-07",
   "runs": [
-    {
-      "date": "2026-10-23",
-      "sources_checked": 68,
-      "sources_failed": 18,
-      "sources_failed_note": "AR: www.ark.org procurement proxy-blocked (persistent). IL: icahn.org and omb.illinois.gov newly proxy-blocked this run (worked in prior runs); il.amplifund.com SSO wall; bidbuy.illinois.gov not exhaustively paged. IN: no failures of note. WI: publicmeetings.wi.gov DNS-blocked again (2nd consecutive run) \u2014 could not read the 10-22 RHTP Advisory Council agenda, the most likely venue for overdue RTTF Round 1 results; 5 DHS grant-detail contract pages 403'd. MO: mohospitals.org DNS/proxy-blocked; MissouriBUYS JS SPA still unreadable; GovDelivery bulletin archive/index returns 404. TN: 4 tn.gov pages 403'd to WebFetch, recovered via curl fallback; Caspio Partner Portal still JS-unreadable. MS: medicaid.ms.gov still 404 (site rebuild); DFA bid portal search interface only, no server-side keyword search executed. LA: ldh.la.gov pages 403 to WebFetch, recovered via curl with browser UA; gov.louisiana.gov/news is JS-rendered, press list not retrievable; LaPAC search not executed against live listings. TX: no significant failures this run. OK: governor newsroom still JS-filtered showing only 2025 items; OMES solicitation search landing page only, no query executed.",
-      "items_new": 4,
-      "items_updated": 3,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in MS, TX, OK (7 items total). MS (2 updates): Innovative Pilot Program Grant and EHR Replacement for Small Rural Providers NOFOs both opened their application windows exactly on their previously-scheduled dates (10-14 and 10-21) \u2014 no amount/deadline change, status only. TX (1 new, 1 update): $8.1M/28-provider Rural Texas Strong tranche announced 10-22 (Initiatives 1/4/6, no tech component); Initiative 2 (patient portals/RPM, HIGH relevance) deadline slipped again to 2027-01-12 and is still not open for applications. OK (3 new): Community Paramedicine Consulting RFP (due 11-18); OSU Tech Co-Op provider-enrollment NOFO for a shared rural PCP/BH technology-procurement cooperative (HIGH relevance, deadlines 12-01/12-15); and OK's Year 2 CMS budget narrative, which gives concrete BP2 EHR/HIE/analytics/EMS-tech dollar figures and confirms the long-watched RPM maternal-health vendor RFP is still in internal vendor-evaluation, not yet posted. AR, IL, IN, WI, LA, MO, TN, and Federal: confirmed no new or material changes via direct source fetches plus web-search fallback (5 parallel per-state-group research passes: AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). Two candidate items were deliberately excluded as not meeting the bar: (1) a secondhand-only (primary sources blocked) news story about a CMS program-wide fund-commitment/clawback deadline (Oct 30, 2026) surfaced for WI \u2014 the deadline itself is already known/tracked across MO/TN/OK status notes, and the story could not be verified against a primary source, so it was not added; (2) a TN 'Stillbirth Funeral Assistance' RFA (due today) that appears to be Title V MCH Block Grant-funded rather than RHTP-funded, and has no tech/vendor angle even if RHTP-linked. Watch items carried forward: LA's six remaining Year-1 NOFO award lists and Rural Tech Catalyst Fund Cohort 1 results, both now overdue past their own stated timelines; WI RTTF Round 1 awards (still unannounced, publicmeetings.wi.gov unreachable 2 runs running); MO IFB DSS26015 and Virtual Care Expansion RFI outcomes; TN's ~8 remaining competitive grant-line awards; CMS Budget Period 2 (Year 2) allocation announcements expected ~2026-10-31 for all states, most urgently TX and OK; OK's RPM maternal-health vendor RFP (clarified this run as still pre-RFP); and the imminent 2026-10-30 Year-1 obligation deadline for MO, TN, and OK."
-    },
     {
       "date": "2026-10-26",
       "sources_checked": 113,
@@ -329,6 +318,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in IN, MS, TX (emailed); no email-worthy news for AR, WI, MO, TN, LA, OK, or Federal this run. IN: two GROW regional sub-recipient roster amendments -- Region 3 regained Open Door Health Clinic Inc. (18->19, low relevance); Region 5 swapped Hamilton Center Inc. out for Putnam County EMS's Mobile Integrated Health Program (RPM-adjacent, medium relevance) -- both emailed as amended award-list changes. MS: a new Treat-in-Place Grant Program NOFO (portal opens 2026-12-18, closes 2027-01-22) and a firmed-up Dec 30, 2026 deadline for the Closed-Loop Referral System (CLRS) vendor RFP both surfaced via MS RHTP's 2026-12-03 Year 2 Technical Assistance webinar deck -- neither is yet reflected on the public funding page; also logged Year 2 program timing (obligate by 2027-10-30; Round 2 of WEI/RCGC/RTG/TCE anticipated 'Early 2027', RTG/TCE being the tech-relevant lines) as an update to the existing webinar-tracking item, emailed as context. MS's three other open threads (Innovative Pilot Program outcome, EHR Replacement outcome, HIE/HDU vendor selection) remain unresolved -- no change. TX: Initiative 3 (AI/telehealth) and Initiative 5 (cybersecurity) both had their tentative application-open dates (2026-12-03 and 2026-12-16 respectively) pulled back to TBD on HHSC's own program page -- the 3rd reversion for Initiative 3 -- both emailed as deadline changes; also updated (not emailed, routine weekly drift) the Initiative 1/4/6 consolidated recipients count (399 contracts/~$645.9M, up from 392/$630.8M) and a dedicated-but-non-material HHSC press release restating the already-tracked Initiative 2 $37.5M figure (not logged -- repeats an already-seen fact). AR, IL, WI, MO, TN, LA, OK: fully re-checked, nothing material; WI had a non-material $0 TAGGS administrative supplement (not logged, consistent with prior-run treatment of $0 actions); MO had a procedural office-hours bulletin for the Digital Backbone/Ambient AI NOFO (no field changes, not logged). FEDERAL: no CMS press release this run names any of the ten tracked states beyond already-tracked items."
+    },
+    {
+      "date": "2026-12-07",
+      "sources_checked": 97,
+      "sources_failed": 24,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any of them. Persistent/recurring failures: TAGGS federal award-record pages return HTTP 405 for every state this run (AR, IL, IN, WI, MO, TN, MS, LA, TX, OK) via both WebFetch and curl -- could not confirm any new federal tranche directly from TAGGS; relying on CMS press releases / state press instead. www.arkansas.gov/tss procurement redirects to DNS-unreachable www.ark.org (persistent). il.amplifund.com Opportunities listing SSO-walled; bidbuy.illinois.gov login-walled; icahn.org and omb.illinois.gov DNS-unreachable (persistent, blocks re-verifying several IL CSFA entries and the ICAHN Technology Innovation Grant awardee list, still unpublished since its Oct 9 deadline). dhs.wisconsin.gov/news/releases.htm now 404s outright (dated /node/ and /news/releases/MMDDYY.htm permalinks still work); vendornet.wi.gov remains an unscrapable JS portal. missouribuys.mo.gov and bidnetdirect.com (MO GME solicitations) blocked/unreachable -- MO GME award status still unconfirmed. tndeptofhealth.caspio.app Partner Portal remains an unreadable JS shell; memsa.org returned empty content. medicaid.ms.gov DNS-unreachable; www.ms.gov DFA bid search 403s regardless of User-Agent; MS HIE/HDU OpenGov listing DNS-unreachable. LaPAC and gov.louisiana.gov/news are interactive/JS-only with no static content. txsmartbuy.gov ESBD limited to page 1 of 2,536 pages; ok.gov/dcs/solicit interactive-search-only; oklahoma.gov rhtp-funding-recipients.html award-category dropdowns remain unscrapable JS/API data. kffhealthnews.org, fiercehealthcare.com, sourcenm.com rate-limited on direct fetch (congressional-letter story) -- relied on WebSearch snippets; axios.com, dailyyonder.com, insider.govtech.com DNS-unreachable.",
+      "items_new": 4,
+      "items_updated": 2,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in TN, Federal (emailed); no email-worthy news for AR, IL, IN, WI, MO, MS, LA, TX, or OK this run. TN: (1) RAMP Notice of Award PDF (dated 2026-11-25) named 20 applicant organizations 'considered for grant award' under RFA 34320-36927 -- first recipient-level detail for this state-funded (RHTP funding not confirmed) $104.4M program; several named applicants (Cherokee Health Systems, Rural Medical Services, multiple rural hospital districts) are core Allstar client profile -- emailed as an update to TN:document:ramp-state-program. (2) Sen. Page Walley's 2026-12-03 West Tennessee press release surfaced two newly-named recipients within the already-tracked $422.2M/138-project award list -- Jackson-Madison County General Hospital District ($11.86M) and Methodist Le Bonheur Community Outreach ($8.92M, a telehealth-based pediatric psychiatry/psychology access network) -- emailed as an update to TN:award:rhtp-422m-138-projects-full-award-list. Federal: a congressional letter (18 members of Congress, late Nov 2026) pressing CMS on RHTP Year-2 delay and transparency, specifically naming Illinois with an unexplained ~$3M Year-2 allocation cut -- emailed as new, with funding/action framing flagged as not independently confirmed. WI: a previously-uncatalogued $1M 'High School - DPI' workforce line item (distinct from the already-tracked AHEC and Rural LEA lines) was logged for completeness -- low relevance, not emailed. MS: three in-person Year 2 outreach sessions (Dec 9 Purvis, Dec 10 Pearl, Dec 11 Oxford) were logged for completeness -- informational only, not emailed. MO: a Digital Backbone/Ambient AI office-hours bulletin (two new Webex Q&A sessions, Dec 8 and Dec 14; application deadline still Dec 16, unchanged) was found but not logged, consistent with prior-run treatment of pure procedural bulletins with no field change. TX: HHSC's 2026-12-01 press release naming Initiative 2 'Rural Texas Patients in the Driver's Seat' corroborates and brands the already-tracked $37.5M portals/RPM line with no material change to amount or dates -- not logged, consistent with prior-run treatment of restated/branding press releases. AR, IL, IN, MO (beyond the above), OK: fully re-checked by the parallel research agents; everything matched existing_items with no material change. Open threads still unresolved and worth close tracking next run: MO GME solicitation outcomes, TN RAMP final signed dollar amounts, MS Innovative Pilot Program/EHR Replacement/HIE-HDU outcomes and the Dec 30 CLRS vendor RFP deadline, LA Rural Tech Catalyst Fund Cohort 1 awards, TX Initiative 3/5 open-date status (both still TBD), OK EHR Expansion Vendor RFI outcome (closed Dec 1, no outcome posted), and the TAGGS 405 failures across all ten states."
     }
   ],
   "items": [
@@ -1540,12 +1540,12 @@
       "title": "RAMP (Rural Healthcare Access Modernization Program) \u2014 Open Competitive Solicitation, Applications Due 2026-09-30",
       "url": "https://www.tn.gov/health/ramp.html",
       "amount": "$104.4 million in TennCare Shared Savings allocated to TDH for RAMP (Goals 1-3), PLUS a newly-disclosed Goal 4: approximately $20.6 million in TennCare Shared Savings for Rural Health Clinic (RHC) Sustainability, administered separately by TennCare (not TDH). Combined FY27 TennCare Shared Savings commitment to rural healthcare transformation is ~$125 million. RHTP funding itself still not confirmed for RAMP.",
-      "recipients": "not yet announced",
+      "recipients": "20 organizations named as 'considered for grant award' in the 2026-11-25 Notice of Award (RFA 34320-36927), per the primary-source PDF at tn.gov/content/dam/tn/health/pdf/NOA-RFA-RAMP.pdf: Athens Regional Medical Center LLC; Baptist Memorial Health Care Corporation; Baptist Memorial Hospital-Tipton, Inc.; Baptist Memorial Medical Group; Brown Behavioral Health Services; Cherokee Health Systems; City of Kingsport; Hardin County General Hospital; HH Health System - Lincoln, Inc.; Maury Regional Hospital; Morgan County Health Council, Inc.; Pelham Medical; Perry County Medical Center, Inc. (dba Three Rivers Community Health Group); Prisma Health-Blount Memorial Hospital, Inc.; Pruitt's Discount Pharmacy, LLC; Rural Medical Services; Saint Thomas Medical Partners; Scott County Community Hospital, Inc.; Southern Tennessee Regional Health System - Lawrenceburg; United Neighborhood Health Services, Inc. (dba Neighborhood Health). No per-org dollar amounts disclosed yet; this is a 'considered for award' list, not a final signed-contract list.",
       "deadline": "2026-09-30, 2:00 PM CT",
-      "status": "RAMP Notice of Award issued to applicant organizations on 2026-11-23 (per tn.gov/health/ramp.html, last updated 2026-11-30). The page's dedicated 'Notice of Awards' tab does not yet contain a published recipient list or dollar amounts, only the announcement banner. Funding tiers unchanged: Rural Capital Projects (one $40M, one $20M, two $10M, two $5M, four up to $2.5M awards); Competitive Grant Extensions for RHTP-aligned projects; Primary Care Seed Funding (eight $500K + one $427.5K awards).",
+      "status": "NOA PDF (letterhead-dated 2026-11-25, signed by Interim Commissioner Dr. John R. Dunn) names the 20 applicant organizations considered for award; final contracts not yet signed. Funding tiers otherwise unchanged: Rural Capital Projects (one $40M, one $20M, two $10M, two $5M, four up to $2.5M awards); Competitive Grant Extensions for RHTP-aligned projects; Primary Care Seed Funding (eight $500K + one $427.5K awards).",
       "description": "State-funded (not federal RHTP) rural healthcare modernization program intended to complement federal RHTP investments. Awards now issued to applicants; itemized recipient list not yet public.",
       "first_seen": "2026-09-15",
-      "last_updated": "2026-12-01"
+      "last_updated": "2026-12-07"
     },
     {
       "id": "TN:document:tn-rhtf-full-application",
@@ -6030,9 +6030,9 @@
       "recipients": "All 138 named grantees with project titles and individual dollar amounts are now live and retrievable at tn.gov/health/rural/grants (previously only aggregate category totals were available; individual names were not in the press release). The Health Tech & Innovation categories (Long- and Short-Range, $63.3M + $34.1M across 28 projects \u2014 Allstar's core relevance area) include named recipients such as Meharry Medical College (\"ASPIRE\" AI-secured interoperable network), Tennessee Pharmacists Research and Education Foundation (hypertension RPM initiative), Forum AI/Tessellate, Peerbridge Health, Vanderbilt (autism telemedicine), and EHR/HIE-interoperability projects including \"Safe Passage \u2014 Epic to MatrixCare\" and the \"Energize the Grid\" health-data-backbone project.",
       "deadline": "n/a (awarded)",
       "status": "Announced 2026-11-09; full recipient-level detail confirmed live 2026-11-12. Supersedes 'closed, awards pending' status of 8 of TN's 9 original competitive grant lines. Three lines (County Health Council CARE Grants, Healthy Built Environment, Policy/Systems/Environmental) and the Rural Non-Emergency Transportation initiative still do not appear in this breakdown and remain unresolved.",
-      "description": "TDH's first comprehensive award announcement covering nearly all nine original RHTP competitive grant lines simultaneously, totaling $422M across 138 projects statewide. UPDATE 2026-11-12: the full per-project recipient list (previously unavailable) is now published at tn.gov/health/rural/grants, including several named health-tech/telehealth/EHR vendors and provider projects.",
+      "description": "TDH's first comprehensive award announcement covering nearly all nine original RHTP competitive grant lines simultaneously, totaling $422M across 138 projects statewide. UPDATE 2026-11-12: the full per-project recipient list (previously unavailable) is now published at tn.gov/health/rural/grants, including several named health-tech/telehealth/EHR vendors and provider projects. UPDATE 2026-12-07: West Tennessee press coverage (Sen. Page Walley, wbbjtv.com, 2026-12-03) surfaced additional named-recipient detail within this already-tracked award list: Jackson-Madison County General Hospital District ($11,860,300, maternal & child health project) and Methodist Le Bonheur Community Outreach ($8,917,300, 'West Tennessee Rural Pediatric Psychiatry and Psychology Access Network' -- a telehealth-based pediatric behavioral health program). These are projects within the existing $422.2M/138-project total, not new money.",
       "first_seen": "2026-11-10",
-      "last_updated": "2026-11-12"
+      "last_updated": "2026-12-07"
     },
     {
       "id": "LA:news:year1-complete-100pct-obligated",
@@ -6824,6 +6824,45 @@
       "first_seen": "2026-12-04",
       "last_updated": "2026-12-04",
       "why_it_matters": "Medium-high relevance -- likely EMS/mobile-care program that may involve remote patient monitoring or dispatch technology once full NOFO text is published; worth watching."
+    },
+    {
+      "id": "FEDERAL:news:congressional-letter-rhtp-delay-transparency",
+      "type": "federal",
+      "title": "Congressional Democrats Press CMS on RHTP Year-2 Delay and Program Transparency",
+      "url": "https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/",
+      "amount": "n/a (oversight letter, not a funding action)",
+      "recipients": "n/a -- program-wide. Illinois (a tracked state) specifically named with an unexplained ~$3M (~1.5%) reduction in its Year-2 RHTP allocation versus its $193.4M Year-1 award.",
+      "deadline": "Lawmakers requested a CMS response by 2026-11-25 (passed; no confirmed public CMS response found as of this run).",
+      "status": "Letter sent in late November 2026 by 18 members of Congress led by Rep. Nikki Budzinski and Sen. Michael Bennet; exact send date unconfirmed (WebSearch-derived, primary article fetch was rate-limited). A parallel Schumer/Wyden Senate Democratic letter also pressed CMS on program criteria and transparency.",
+      "description": "Letter criticizes 'alarming lack of public transparency' in the $50B RHTP, flags that CMS missed the statutory Oct 31 Year-2 announcement deadline (citing an 'additional administrative requirement' before announcing Year 2 on Nov 9), and raises concern that funds may flow disproportionately to consulting/technology firms rather than providers -- six states reportedly disclosed over $60M combined in consulting contracts. RHTP funding/CMS-action framing not independently confirmed beyond the letter itself; recommend a follow-up direct read before citing to clients.",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07"
+    },
+    {
+      "id": "WI:award:dpi-high-school-rhtp-workforce-program",
+      "type": "award",
+      "title": "Wisconsin RHTP Workforce Line Item: 'High School - DPI' (distinct from 'High School - AHEC')",
+      "url": "https://www.dhs.wisconsin.gov/rhtp/workforce.htm",
+      "amount": "$1,000,000 (Budget Year 1)",
+      "recipients": "Not yet named -- grantees to be announced Fall 2026, program administered by WI Dept. of Public Instruction (DPI).",
+      "deadline": "n/a",
+      "status": "DHS workforce.htm page (rev. 11/18/26) lists this as its own $1M line item, separate from the already-tracked $1,000,000 'High School - AHEC' program (Wisconsin AHEC) and separate from the already-tracked $5M DPI Rural LEA Healthcare Career Pathways Grant (21 districts, awarded). Grantees not yet announced.",
+      "description": "Correction/clarification to prior tracking: DHS's RHTP workforce page distinguishes three separate DPI/AHEC-adjacent workforce-pipeline lines rather than two. School-level workforce pipeline funding, not an IT/data target for Allstar.",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07"
+    },
+    {
+      "id": "MS:news:year2-outreach-events-dec2026",
+      "type": "news",
+      "title": "Mississippi RHTP Year 2 Community Outreach Events (Purvis, Pearl, Oxford)",
+      "url": "https://mississippirhtp.com/news-updates/",
+      "amount": "n/a",
+      "recipients": "n/a -- public in-person information sessions",
+      "deadline": "2026-12-09 Purvis, MS (10:00-11:00 AM CST); 2026-12-10 Pearl, MS; 2026-12-11 Oxford, MS (in-person; registration via Zoom Events links on the page).",
+      "status": "Newly posted on mississippirhtp.com/news-updates/.",
+      "description": "Three in-person sessions reviewing the MS RHTP Year 2 program, following the already-tracked 2026-12-03 Year 1 Recap / Year 2 Overview webinar. Informational/outreach only, not a funding or procurement action.",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07"
     }
   ]
 }
