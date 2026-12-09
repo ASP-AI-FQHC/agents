@@ -1,21 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-09",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
-    {
-      "date": "2026-11-11",
-      "sources_checked": 3,
-      "sources_failed": [
-        "Texas AG listing",
-        "Maine AG (offline)",
-        "HC3 page"
-      ],
-      "items_new": 12,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "Manual year-to-date report requested by Guy Fuller: 18 FQHC breaches for 2026 (OCR portal + HRSA match), CEO contacts and outreach draft; one email to gfuller only. Not a scheduled run. Later: added state_lists.js (TX, OR, IN, WI) and new state sources; five further FQHC filings recorded, not emailed."
-    },
     {
       "date": "2026-11-11",
       "sources_checked": 4,
@@ -287,6 +274,15 @@
       "items_updated": 4,
       "alert_sent": "yes",
       "note": "OCR portal unchanged; no state filings since 12-04. New: KEV Exchange OWA XSS (due 12-10); initiative Zufall Health Paterson site; Tier 2 Skyline Hospital (WA, safety-net per notice); Tier 3 EZaccessMD, CompuGroup Medical claim. Updates from HIPAA Journal 12-07: Fenway (FQHC) notice details, TLC Perinatal (Genesis claim), Valley Endodontics, BILH. Pine Hill Health Center EHR RFP (NM) skipped: not on HRSA FQHC list."
+    },
+    {
+      "date": "2026-12-09",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 7,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (July rows that reappeared are a window shift, present in earlier snapshots; ignored). New: FQHC Waianae Coast Comprehensive (HI) ongoing cyberattack, Tier 1 score 58.0, outreach drafted but held; leadership OLE Health (CA) interim CEO; Tier 2 SavantCare (Morpheus claim); Tier 3 Springfield Hospital VT 3,433, Hoag, Oroville Hospital, Benefit Coordinators (CA AG). Update: Boston Scientific OR 177,789. No KEV."
     }
   ],
   "items": [
@@ -3019,12 +3015,12 @@
       "state": "MA",
       "tier": 3,
       "status": "CONFIRMED (TX AG 11/19)",
-      "affected_count": "12,269 Texans",
+      "affected_count": "177,789 (Oregon DOJ filing 2026-12-07); 12,269 Texans",
       "urls": [
         "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
       ],
       "first_seen": "2026-11-20",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-09",
       "reported": true
     },
     {
@@ -6376,6 +6372,183 @@
       "note": "EHR/practice software vendor (incl. US ambulatory products); customer impact unknown (SPECULATION).",
       "first_seen": "2026-12-08",
       "last_updated": "2026-12-08",
+      "reported": true
+    },
+    {
+      "id": "breach:waianae-coast-comprehensive-cyberattack-2026-12",
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "HI",
+      "title": "Waianae Coast Comprehensive Health Center — ongoing cyberattack disrupting services",
+      "status": "CONFIRMED (center's own Instagram post, reported by Hawaii News Now 2026-12-08); data impact not disclosed",
+      "affected_count": "not disclosed",
+      "cause": "cyberattack affecting computer systems; cannot issue new prescriptions; electronic payments limited",
+      "incident_date": "ongoing as of 2026-12-08",
+      "posted": "2026-12-08",
+      "urls": [
+        "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/"
+      ],
+      "contact": {
+        "ceo": "Richard P. Bettini, Chief Executive Officer",
+        "ceo_source": "https://projects.propublica.org/nonprofits/organizations/990148164 (990 FY2025-06); also UDS 2025 project director",
+        "ceo_email": "WCCHC@WCCHC.COM (HRSA UDS 2025 project director contact; general mailbox)",
+        "website": "https://www.wcchc.com",
+        "telephone": "808-697-3496",
+        "board": "Daniel Gomes (Chair); Virginia Fuata (1st Vice Chair); La Juaine Suiso and Florene Pell (2nd Vice Chairs); Billie Hauge (Secretary); Wayne Suehiro (Treasurer); Dane Keola Lloyd (Immediate Past Chair); Merrie Aipoalani; Charles Hew-Len; Clifford Isara; Denice Keliikoa; Renee Rego; Judith Babson",
+        "board_source": "https://projects.propublica.org/nonprofits/organizations/990148164 (990 FY2025-06)",
+        "it_lead": "Viji Sundar, Chief Information Officer (990 FY2025)",
+        "cfo": "Cindy K. Yee, CFO (990 FY2025)",
+        "compliance": "not researched",
+        "outreach_to": "Richard P. Bettini, CEO",
+        "outreach_draft": "Subject: Supporting Waianae Coast Comprehensive through recovery\n\nDear Mr. Bettini,\n\nI was sorry to learn that Waianae Coast Comprehensive Health Center has been dealing with a cyberattack, and I admire how your team has kept doors open for patients across the Wai'anae Coast while systems are restored.\n\nWhen the immediate response is behind you, Allstar Partners can help your leadership team see clearly what remains exposed, which risks matter most to patients and operations, and what to decide next. Our Executive Vulnerability Management service pairs that executive-level view with a Strategic Business Review that ends in priorities rather than technical jargon.\n\nIf it would be useful as you plan the months ahead, I would welcome a 30-minute conversation at a time that suits you.\n\nWarm regards,\nGuy Fuller\nPartner, Allstar Partners\n\n[HELD — incident ongoing and under 14 days old]"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS00807",
+        "ein": "99-0148164",
+        "revenue_990": 106579816,
+        "expenses_990": 102621728,
+        "fye_990": "2025-06",
+        "patients_uds2025": 35474,
+        "sites_hrsa": 25,
+        "school_sites": 8,
+        "fte_uds2025": "suppressed by HRSA",
+        "ehr": "NextGen Enterprise EHR",
+        "allstar_score": 58.0,
+        "tier": "Tier 1 — Strategic",
+        "score_breakdown": "Scale 0.70x15; Sites 0.80x12; Revenue 1.00x12; Federal funding 0x10 (not available); Tech 0.50x12 (IT complexity Moderate; CIO named); Leadership 0x8; Rural/underserved 0.25x8 (urban per UDS, 8 school-based sites); Cyber 0.70x13 (25,000+ patients; 25 sites; published incident; 8 school sites); Data quality 0.875x10",
+        "why": "Large: 35,474 patients, 25 sites, $107M revenue. Plus: active cyberattack (Dec 2026); 8 school sites; hospital-licensed board (emergency medicine on staff)."
+      },
+      "note": "FQHC verified on HRSA list (H80CS00807). Outreach held: incident ongoing and <14 days old.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "leadership:ole-health-interim-ceo-2026-12",
+      "type": "leadership",
+      "state": "CA",
+      "title": "OLE Health (Napa) — interim CEO Andrew Torge; CEO Alicia Hardy departs",
+      "status": "REPORTED (Napa Tribune 2026-12-08 citing OLE Health announcement of 12-07)",
+      "person": "Andrew Torge, Interim CEO (formerly Chief Human Resources Officer); departing CEO Alicia Hardy; national search for permanent CEO",
+      "effective": "2026-12-08",
+      "urls": [
+        "https://napatribune.com/community/ole-health-names-andrew-torge-interim-ceo/"
+      ],
+      "contact": {
+        "website": "https://www.olehealth.org",
+        "telephone": "707-252-4096"
+      },
+      "prospect": {
+        "hrsa_grant": "H80CS04219",
+        "patients_uds2025": 55422,
+        "sites_hrsa": 25,
+        "school_sites": 5,
+        "ehr": "Epic Systems Corporation (not including OCHIN)",
+        "allstar_score": "pending"
+      },
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "breach:savantcare-morpheus-claim-2026-12",
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "CA",
+      "title": "SavantCare (psychiatric practice; CA, TX, FL) — ransomware claim (Morpheus)",
+      "status": "REPORTED (leak-site listing via ransomware.live, summarized by PrivacyAffairs; no statement from SavantCare)",
+      "affected_count": "not disclosed; group claims 710 GB across SavantCare, a law firm and a shared back office",
+      "cause": "ransomware/extortion claim; group says therapy notes, diagnoses, insurance cards, call recordings and stored payment cards",
+      "incident_date": "not disclosed",
+      "posted": "claim 2026-12-08",
+      "urls": [
+        "https://www.privacyaffairs.com/savantcare-data-breach-claim/"
+      ],
+      "note": "Psychiatry practice (24 sites per its own description, REPORTED).",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "breach:springfield-hospital-vt-2026-06",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "VT",
+      "title": "Springfield Hospital — employee email account compromise",
+      "status": "CONFIRMED (Vermont AG filing and hospital notice, as summarized by The Weather Report)",
+      "affected_count": "3,433 Vermont residents + 1 Rhode Island resident",
+      "cause": "unauthorized access to one employee email account",
+      "incident_date": "2026-06-26 to 2026-07-06",
+      "posted": "2026-12-07",
+      "urls": [
+        "https://theweatherreport.ai/incidents/2026-12-07-springfield-hospital/"
+      ],
+      "note": "Safety-net status not verified.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "breach:hoag-memorial-hospital-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA (filing)",
+      "title": "Hoag Memorial Hospital Presbyterian",
+      "status": "CONFIRMED (CA AG list)",
+      "affected_count": "not disclosed",
+      "cause": "not stated",
+      "incident_date": "10/08/2026",
+      "posted": "CA AG 2026-12-07",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "note": "Count and cause not on the list; notice not read.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "breach:oroville-hospital-2026-11",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA (filing)",
+      "title": "Oroville Hospital",
+      "status": "CONFIRMED (CA AG list)",
+      "affected_count": "not disclosed",
+      "cause": "not stated",
+      "incident_date": "11/04/2026, 11/05/2026",
+      "posted": "CA AG 2026-12-04",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "note": "Count and cause not on the list; notice not read.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "reported": true
+    },
+    {
+      "id": "breach:benefit-coordinators-corp-2026-10",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA (filing)",
+      "title": "Self Insured Services Company (d/b/a Benefit Coordinators Corporation)",
+      "status": "CONFIRMED (CA AG list)",
+      "affected_count": "not disclosed",
+      "cause": "not stated",
+      "incident_date": "10/21/2026",
+      "posted": "CA AG 2026-12-07",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "note": "Count and cause not on the list; notice not read.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
       "reported": true
     }
   ],
