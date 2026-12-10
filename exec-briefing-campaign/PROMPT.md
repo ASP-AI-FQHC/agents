@@ -35,8 +35,9 @@ Files (this folder is the source of truth):
    that number is `max_unsent_drafts` or more, create no new drafts today and
    say so in the summary.
 5. **New drafts.** Take the next recipients in `recipients.json` order that
-   have no log entry and are not suppressed, up to `daily_limit` (and never
-   so many that unsent drafts exceed `max_unsent_drafts`). For each, create
+   have no log entry and are not suppressed, up to `daily_limit` minus any
+   entries already drafted today (and never so many that unsent drafts
+   exceed `max_unsent_drafts`). For each, create
    one Outlook draft with `outlook_create_draft`:
    - to: the recipient's `email`, exactly as stored; no cc or bcc.
    - subject: `subject_template` with {Organization} filled in.
