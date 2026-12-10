@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "runs": [
-    {
-      "date": "2026-10-28",
-      "sources_checked": 179,
-      "sources_failed": 29,
-      "sources_failed_note": "5 parallel research passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). AR: arkansas.gov/tss procurement portal (proxy connect_rejected, persistent); talkbusiness.net DNS-blocked for 2 article URLs (worked around via WebSearch). IL: omb.illinois.gov CSFA pages and icahn.org (proxy/DNS-blocked, persistent, also blocked a direct read of a new unverified hospital-info-form deadline item \u2014 see below); il.amplifund.com SSO-walled; surveymonkey.com, highergov.com, distilinfo.com unreachable (non-critical). IN: indianaruralhealth.org DNS/proxy-blocked (consistent). WI: publicmeetings.wi.gov DNS/proxy-blocked for the 4th+ consecutive run (still the likeliest venue for WI's overdue RTTF Round 1/CHW/Rural Dental/Care Coordination award results); dva.wi.gov and app.govly.com newly blocked this run (may be transient); dhs.wisconsin.gov news-releases index 404'd (URL structure may have changed) and 3 dhs.wisconsin.gov detail pages 403'd. MO: mohospitals.org and mydss.mo.gov/bids (DNS/proxy-blocked) \u2014 could not independently verify DSS26015's true status beyond the bid-document PDF still 404ing on dss.mo.gov. TN: tha.com DNS/proxy-blocked; Caspio Partner Portal skipped per standing instruction (known-dead JS SPA). MS: procurement.opengov.com MSDH page proxy-blocked (non-fatal, info already captured elsewhere); medicaid.ms.gov and ms.gov DFA grid not attempted per standing guidance (persistent 503/JS-only). LA: gov.louisiana.gov/news is a JS shell (reached but no server-side content); 3 ldh.la.gov pages 403'd to WebFetch but recovered via curl with a browser User-Agent. TX: txsmartbuy.gov/esbd and TAGGS (RHTCMS332068) reached but JS/Blazor shell with no usable data. OK: ok.gov/dcs/solicit portal and TAGGS (RHTCMS332048) likewise JS-shell/no data. Federal: gao.gov now fails at DNS resolution for this session (escalated from proxy-blocked last run) \u2014 GAO-27-108853 still not independently read in full. No primary state program-home page was unreachable.",
-      "items_new": 2,
-      "items_updated": 2,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in IL (1 item, emailed): an unverified ICAHN RHTP Technology Innovation hospital-information-form deadline (today, 2026-10-28), found only via a WebSearch summary since icahn.org and the SurveyMonkey form itself were unreachable \u2014 included per guardrails as a flagged, unconfirmed item rather than dropped. AR, IN, WI, MO, TN, MS, LA, TX, OK: confirmed no new or material changes via direct source fetches plus web-search fallback (5 parallel per-state-group research passes: AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). Two candidates were recorded in seen.json but deliberately NOT emailed as not materially new: (1) a Louisiana CMS federal press release ($37.7M, published 2026-10-09) that is a pure paper-trail duplicate of the already-tracked LA state announcement (LA:news:rhtp-y1-workforce-investments-37m) with no new figures or recipients \u2014 recorded now only because it had been missed in prior runs' federal sweep; (2) a non-material detail addition to OK's already-tracked EHR Expansion Vendor RFI naming MyHealth Access Network as OHCA's delivery partner (amount/deadline/status unchanged). GAO-27-108853 (program-wide CMS monitoring/clawback report) remains unread in full \u2014 gao.gov now fails at DNS resolution for this session (worse than last run's proxy-block); title/date re-confirmed via secondary search hit, status note updated, not emailed. Watch items carried forward, all racing the 2026-10-30 Year-1 obligation deadline (2 days out): LA's six remaining Year-1 NOFO award lists and Rural Tech Catalyst Fund Cohort 1 results (both overdue); WI RTTF Round 1/CHW/Rural Dental/Care Coordination awards (Advisory Council met 10-22, agenda host still unreachable 4th+ run \u2014 recommend allow-listing publicmeetings.wi.gov or a human pulling the agenda manually); MO DSS26015 (~$40M IFB) outcome still murky (bid doc 404s, authoritative mydss.mo.gov/bids page proxy-blocked); TN's ~8 remaining competitive grant-line awards and RFA 34347-39627 outcome; CMS Budget Period 2 (Year 2) allocation announcements for all ten states, expected ~2026-10-31 \u2014 now imminent, not yet public for any tracked state; OK's RPM maternal-health vendor RFP (still unposted, confirmed still in internal design); full text of GAO-27-108853."
-    },
     {
       "date": "2026-10-29",
       "sources_checked": 147,
@@ -329,6 +318,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in OK (emailed); no email-worthy news for AR, IL, IN, WI, MO, TN, MS, LA, TX, or Federal this run. OK: OU Health / University of Oklahoma RHTP sub-award (~$44.3M over 5 years) for rural residency expansion, a maternal-fetal telehealth hub-and-spoke network, and telestroke expansion (14->23 sites) surfaced via PR Newswire/Morningstar/News9 syndication (ou.edu itself unreachable) -- emailed as a new award (OK:award:ou-health-44m-telehealth-residency-telestroke). OK also had a non-material $0 TAGGS administrative supplement (11/13/26, no cumulative-amount change) -- not logged, consistent with prior-run treatment of $0 actions. WI: a Provider Infrastructure Payment (PIP) Administrator RFA was investigated and excluded -- its own text ties it to CMS's separate Transforming Maternal Health (TMaH) model, not RHTP. IN: Axios (12/2/26, fetched via search snippet only, host unreachable) reported Year-1 RHTP funds 100% obligated via 250+ grants statewide and a Year-2 funding increase for Indiana -- program-level context, not logged (no new dollar figure tied to a specific item). AR, IL, MO, TN, MS, LA, TX, Federal: fully re-checked by the parallel research agents, nothing material. Open threads still unresolved and worth close tracking next run: MO GME solicitation outcomes (bidnetdirect.com/health.mo.gov blocked again), TN RAMP final signed award list, MS Innovative Pilot Program/EHR Replacement/HIE-HDU outcomes and the Dec 30 CLRS vendor RFP deadline, MS Treat-in-Place portal (opens 12/18) and its Dec 9/10/11 Year-2 outreach sessions, LA Rural Tech Catalyst Fund Cohort 1 decision, LA Dec 10 ORHTS webinar, TX Initiative 3/5 open-date status (both still TBD), OK EHR Expansion Vendor RFI outcome (closed Dec 1, no outcome posted), OK Community Paramedicine Consulting RFP outcome (closed Nov 25), and the congressional-letter/CMS-response thread on IL's Year-2 allocation cut (no public CMS reply located)."
+    },
+    {
+      "date": "2026-12-10",
+      "sources_checked": 91,
+      "sources_failed": 24,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any of them. AR: arkansas.gov/tss procurement redirects to DNS/proxy-blocked www.ark.org and bidnetdirect.com (persistent). IL: icahn.org and omb.illinois.gov CSFA pages DNS/proxy-blocked (persistent, blocked re-verification of IL ICAHN and RHT Mobile Healthcare outcome status); il.amplifund.com SSO-walled; bidbuy.illinois.gov landing page has no server-rendered search results. WI: dwd.wisconsin.gov/det/heart and 2 dhs.wisconsin.gov node detail pages HTTP 403 (Cloudflare); vendornet.wi.gov confirmed Blazor SPA shell via curl. MO: health.mo.gov/gme and bidnetdirect.com proxy-blocked again -- GME solicitation outcome still unconfirmed; samsearch.co and bidbanana.thebidlab.com mirrors DNS-unreachable; memsa.org non-responsive (TLS/HTTP2 issue, not a block). TN: wsmv.com, tha.com, mohospitals.org, app.govly.com, axios.com proxy/DNS-blocked -- a WSMV report of a West-TN-specific dollar figure (roughly 229 million across 48 projects) could not be verified as new vs. duplicate of the tracked statewide 422 million/138-project list; tn.gov pages needed curl (browser UA) since WebFetch got 403'd across the board this run. MS: medicaid.ms.gov, ms.gov DFA bid search (403), and mississippitoday.org proxy/DNS-blocked. TX: insider.govtech.com stale secondary source only; txsmartbuy.gov ESBD limited to page 1 of a large paginated list. OK: oklahoma.gov rhtp-funding-recipients.html Power BI widget and ok.gov/dcs/solicit interactive search form both unscrapable. Federal: cms.gov/newsroom/press-releases still 404s (cms.gov/Newsroom fallback worked); no CMS response found to the Nov 2026 congressional letter on IL Year-2 allocation.",
+      "items_new": 0,
+      "items_updated": 2,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in IN, TX (emailed, both UPDATEs to existing tracked items): IN -- Initiative 10 Preceptor Registry RFP (IN:solicitation:rhtp-i10-preceptor-registry-rfp) surfaced as awarded to Concourse Tech, Inc. for $809,500 over 5 years (Award Recommendation Letter dated 2026-09-17, only now found on IDOA award-recommendations page). TX -- HHSC consolidated recipient list (TX:award:award-recipients-list-2026-10-08) grew to roughly 663.25 million across 418 contracts under Initiatives 1/4/6 (was roughly 645.9 million/399); Initiatives 2/3/5 (Allstar's highest-priority TX lines) remain unopened/unawarded. AR, IL, WI, MO, TN, MS, LA, OK, Federal: fully re-checked by the parallel research agents, nothing material. One OK item excluded from email as low relevance (two January 2027 RHTP outreach/webinar calendar events, no funding content) and not recorded in seen.json. One WI PDF (Provider Infrastructure Payment Administrator RFA) investigated and excluded -- it funds CMS's separate Transforming Maternal Health model, not RHTP. Open threads still unresolved and worth close tracking next run: MO GME solicitation outcome (health.mo.gov/bidnetdirect.com blocked again), TN RAMP final signed award list (still only a considered-for-award letter) and the unverified WSMV West-TN figure, MS Innovative Pilot Program/EHR Replacement/HIE-HDU outcomes and Dec 30 CLRS vendor RFP deadline, MS Treat-in-Place portal (opens 12/18), LA Rural Tech Catalyst Fund Cohort 1 decision and today's (12/10) ORHTS webinar, TX Initiative 3/5 open-date status (both still TBD), OK EHR Expansion Vendor RFI outcome (closed Dec 1) and Community Paramedicine Consulting RFP outcome (closed Nov 25), and the congressional-letter/CMS-response thread on IL's Year-2 allocation cut."
     }
   ],
   "items": [
@@ -5339,13 +5339,13 @@
       "type": "award",
       "title": "HHSC Publishes First Consolidated \"Rural Texas Strong\" Award Recipients List (Initiatives 1, 4, 6)",
       "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/rural-hlth-prgm/rhtp-award-recipients.xlsx",
-      "amount": "Per HHSC's program-page summary (spreadsheet itself still Akamai-blocked): Initiative 1 -- 109 contracts executed, $426,707,527.29 (was 107/$414,489,527.29); Initiative 4 -- 157 awarded, $90,357,174.27 (was 153/$87,960,717.43); Initiative 6 -- 133 awarded, $128,813,828.89 (was 132/$128,319,596.29). Combined ~$645,878,530 across 399 contracts (was $630,769,841/392). Initiatives 2/3/5 still $0/TBD.",
-      "recipients": "379 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
+      "amount": "Per HHSC program-page summary: Initiative 1 -- 110 contracts, $434,204,727.29 (was 109/$426,707,527.29); Initiative 4 -- 170 awarded, $98,317,060.30 (was 157/$90,357,174.27); Initiative 6 -- 138 awarded, $130,730,847.03 (was 133/$128,813,828.89). Combined ~$663,252,634 across 418 contracts (was ~$645,878,530/399). Initiatives 2/3/5 still $0/TBD.",
+      "recipients": "418 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
       "deadline": "n/a \u2014 results list, updated weekly by HHSC",
       "status": "Continued incremental contract execution under already-announced tranches; no new standalone press release.",
-      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 reverted to TBD as of 2026-12-04.",
+      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 remain TBD.",
       "first_seen": "2026-10-12",
-      "last_updated": "2026-12-04"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "TN:nofo:perinatal-telehealth-rfgp-34347-98027",
@@ -6571,13 +6571,13 @@
       "type": "solicitation",
       "title": "RHTP Initiative 10 \u2014 Preceptor Registry (Cloud-Based Registry and Incentive Management System)",
       "url": "https://www.in.gov/grow-rural-health/initiatives/initiative-10",
-      "amount": "amount not stated",
-      "recipients": "vendor not yet named \u2014 no award notice found",
-      "deadline": "Posted 2026-05-15; proposals due 2026-06-15 (closed; outcome not yet posted)",
-      "status": "Closed \u2014 outcome not yet posted",
-      "description": "IDOH solicitation (Indiana DOA #004000000087556) for a cloud-based registry and incentive-management system to administer the Initiative 10 rural preceptor/physician-stipend program (application processing, eligibility, incentive administration, reporting). Distinct from the already-tracked Preceptor and Rural Track Grant and GME strategic-plan vendor item.",
+      "amount": "$809,500.00 (5-year contract value)",
+      "recipients": "Concourse Tech, Inc. (selected over Audacious Inquiry and Bucher and Christian Consulting/BCForward)",
+      "deadline": "Posted 2026-05-15; proposals due 2026-06-15 (closed). Award Recommendation Letter dated 2026-09-17.",
+      "status": "Awarded -- Concourse Tech, Inc. (surfaced on IDOA award-recommendations page as of 2026-12-10; award recommendation itself dated 2026-09-17)",
+      "description": "IDOH solicitation (Indiana DOA #004000000087556 / RFP 26-87556) for a cloud-based registry and incentive-management system to administer the Initiative 10 rural preceptor/physician-stipend program (application processing, eligibility, incentive administration, reporting). Distinct from the already-tracked Preceptor and Rural Track Grant and GME strategic-plan vendor item. Awarded to Concourse Tech, Inc.",
       "first_seen": "2026-11-26",
-      "last_updated": "2026-11-26"
+      "last_updated": "2026-12-10"
     },
     {
       "id": "WI:award:uwphi-county-health-rankings-roadmaps",
