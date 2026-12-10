@@ -37,10 +37,11 @@
    "order": 4,
    "email": "pnguyen@communicaresa.org",
    "organization": "CommuniCare Health Centers",
-   "status": "sent",
+   "status": "opted_out",
    "drafted": "2026-12-10",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDAAAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "opted_out": "2026-12-10"
   },
   {
    "order": 5,
@@ -52,7 +53,14 @@
    "sent": "2026-12-10"
   }
  ],
- "suppressed": [],
+ "suppressed": [
+  {
+   "email": "pnguyen@communicaresa.org",
+   "organization": "CommuniCare Health Centers",
+   "date": "2026-12-10",
+   "reason": "Removal requested; relayed by Guy Fuller"
+  }
+ ],
  "runs": [
   {
    "date": "2026-12-10",
