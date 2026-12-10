@@ -1,0 +1,61 @@
+{
+ "campaign": "Executive Vulnerability Management briefing, wave 1",
+ "subject_template": "Staying ahead of AI-driven cyber threats at {Organization}",
+ "daily_limit": 5,
+ "max_unsent_drafts": 10,
+ "followup_enabled": false,
+ "followup_note": "Email 2 (follow-up) is not yet approved by Guy. Do not create follow-ups until followup_enabled is true.",
+ "log": [
+  {
+   "order": 1,
+   "email": "steven.collier@arcare.net",
+   "organization": "ARcare",
+   "status": "drafted",
+   "drafted": "2026-12-10",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FQAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 2,
+   "email": "shelley.spires@aaphc.org",
+   "organization": "Albany Area Primary Health Care",
+   "status": "drafted",
+   "drafted": "2026-12-10",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FgAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 3,
+   "email": "mhackett@janepauleychc.org",
+   "organization": "Jane Pauley Community Health Center",
+   "status": "drafted",
+   "drafted": "2026-12-10",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FwAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 4,
+   "email": "pnguyen@communicaresa.org",
+   "organization": "CommuniCare Health Centers",
+   "status": "drafted",
+   "drafted": "2026-12-10",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDAAAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 5,
+   "email": "mbweimer@valleyhealth.org",
+   "organization": "Valley Health Systems",
+   "status": "drafted",
+   "drafted": "2026-12-10",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDAQAA&exvsurl=1&viewmodel=ReadMessageItem"
+  }
+ ],
+ "suppressed": [],
+ "runs": [
+  {
+   "date": "2026-12-10",
+   "drafted": 5,
+   "sent_detected": 0,
+   "replies": 0,
+   "removals": 0,
+   "note": "First batch created manually in the setup session after Guy approved Email 1 and subject C."
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "_comment": "First-wave recipients, approved scope 2026-12-10: confirmed FQHCs and safety-net hospital with a verified CEO email; four general mailboxes held (Valley Health Team, Aviva Health, Waianae Coast, Family Health Center Laurel MS). Order = ALLSTAR score, highest first. 'organization' and 'greeting' are what the email uses.",
+ "recipients": [
+  {
+   "order": 1,
+   "sheet_row": 4,
+   "prospect_id": "breach:arcare-2022-02",
+   "organization": "ARcare",
+   "greeting": "Dr. Collier",
+   "ceo": "Steven F. Collier, MD, Founder and CEO",
+   "email": "steven.collier@arcare.net",
+   "allstar_score": 76.5
+  },
+  {
+   "order": 2,
+   "sheet_row": 39,
+   "prospect_id": "leadership:albany-area-primary-health-care-cfo-2026-10",
+   "organization": "Albany Area Primary Health Care",
+   "greeting": "Shelley",
+   "ceo": "Shelley Spires, MSM, Chief Executive Officer",
+   "email": "shelley.spires@aaphc.org",
+   "allstar_score": 70.0
+  },
+  {
+   "order": 3,
+   "sheet_row": 29,
+   "prospect_id": "breach:jane-pauley-community-health-center-2026-02",
+   "organization": "Jane Pauley Community Health Center",
+   "greeting": "Marc",
+   "ceo": "Marc Hackett, Chief Executive Officer",
+   "email": "mhackett@janepauleychc.org",
+   "allstar_score": 69.0
+  },
+  {
+   "order": 4,
+   "sheet_row": 26,
+   "prospect_id": "breach:barrio-comprehensive-family-health-care-center-2026-03",
+   "organization": "CommuniCare Health Centers",
+   "greeting": "Paul",
+   "ceo": "Paul Nguyen, MHA, President and Chief Executive Officer",
+   "email": "pnguyen@communicaresa.org",
+   "allstar_score": 66.6
+  },
+  {
+   "order": 5,
+   "sheet_row": 51,
+   "prospect_id": "funding:valley-health-systems-wv-rhtp-2026-11",
+   "organization": "Valley Health Systems",
+   "greeting": "Dr. Weimer",
+   "ceo": "Mathew Weimer, MD, President & CEO",
+   "email": "mbweimer@valleyhealth.org",
+   "allstar_score": 64.5
+  },
+  {
+   "order": 6,
+   "sheet_row": 44,
+   "prospect_id": "initiative:delaware-valley-community-health-epic-2026-11",
+   "organization": "Delaware Valley Community Health",
+   "greeting": "Brenda",
+   "ceo": "Brenda Robles Cooke, MBA, President & CEO since January 2026",
+   "email": "roblesb@dvch.org",
+   "allstar_score": 61.6
+  },
+  {
+   "order": 7,
+   "sheet_row": 2,
+   "prospect_id": "breach:northshore-health-centers-2026-10",
+   "organization": "NorthShore Health Centers",
+   "greeting": "David",
+   "ceo": "David Hall, Chief Executive Officer",
+   "email": "dhall@northshorehealth.org",
+   "allstar_score": 61.4
+  },
+  {
+   "order": 8,
+   "sheet_row": 6,
+   "prospect_id": "breach:erie-family-health-centers-2026-03",
+   "organization": "Erie Family Health Centers",
+   "greeting": "Dr. Francis",
+   "ceo": "Lee Francis, MD, MPH, President and CEO",
+   "email": "lfrancis@eriefamilyhealth.org",
+   "allstar_score": 61.2
+  },
+  {
+   "order": 9,
+   "sheet_row": 56,
+   "prospect_id": "breach:greater-family-health-claim-2026-11",
+   "organization": "Greater Family Health",
+   "greeting": "Lupe",
+   "ceo": "V. Guadalupe",
+   "email": "Lfonseca@greaterfamilyhealth.org",
+   "allstar_score": 60.1
+  },
+  {
+   "order": 10,
+   "sheet_row": 28,
+   "prospect_id": "breach:marana-health-center-aesto-2026-09",
+   "organization": "Marana Health",
+   "greeting": "Joshua",
+   "ceo": "Joshua Carzoli, CEO",
+   "email": "jcarzoli@mhchealthcare.org",
+   "allstar_score": 58.2
+  },
+  {
+   "order": 11,
+   "sheet_row": 40,
+   "prospect_id": "leadership:third-street-family-health-services-coo-2026-11",
+   "organization": "Third Street Family Health Services",
+   "greeting": "Peggy",
+   "ceo": "Peggy Anderson, Chief Executive Officer",
+   "email": "andersonp@thirdstreetfamily.org",
+   "allstar_score": 57.8
+  },
+  {
+   "order": 12,
+   "sheet_row": 11,
+   "prospect_id": "breach:central-ozarks-medical-center-2026-01",
+   "organization": "Central Ozarks Medical Center",
+   "greeting": "DawnElyn",
+   "ceo": "DawnElyn Schneider, Chief Executive Officer",
+   "email": "dschneider@centralozarks.org",
+   "allstar_score": 57.7
+  },
+  {
+   "order": 13,
+   "sheet_row": 47,
+   "prospect_id": "breach:miami-beach-community-health-center-2026-11",
+   "organization": "Miami Beach Community Health Center",
+   "greeting": "Dr. Rabinowitz",
+   "ceo": "Mark L. Rabinowitz, MD, FACOG, Chief Executive Officer and Chief Medical Officer",
+   "email": "MRabinowitz@mbchc.com",
+   "allstar_score": 55.0
+  },
+  {
+   "order": 14,
+   "sheet_row": 45,
+   "prospect_id": "initiative:union-community-care-epic-2026-11",
+   "organization": "Union Community Care",
+   "greeting": "Alisa",
+   "ceo": "Alisa Jones, MPH, President & CEO",
+   "email": "Alisa.Jones@unioncomcare.org",
+   "allstar_score": 53.8
+  },
+  {
+   "order": 15,
+   "sheet_row": 37,
+   "prospect_id": "breach:valley-family-health-care-2026-03",
+   "organization": "Valley Family Health Care",
+   "greeting": "Ken",
+   "ceo": "Ken Hart, Chief Executive Officer",
+   "email": "khart@vfhc.org",
+   "allstar_score": 52.6
+  },
+  {
+   "order": 16,
+   "sheet_row": 19,
+   "prospect_id": "breach:camden-on-gauley-medical-center-2026-09",
+   "organization": "Camden Family Health",
+   "greeting": "Meg",
+   "ceo": "Margaret \"Meg\" Hickey, Chief Executive Officer",
+   "email": "meg@cfhwv.org",
+   "allstar_score": 50.9
+  },
+  {
+   "order": 17,
+   "sheet_row": 23,
+   "prospect_id": "breach:kaniksu-community-health-aesto-2026",
+   "organization": "Kaniksu Community Health",
+   "greeting": "Kevin",
+   "ceo": "Kevin Knepper, Chief Executive Officer",
+   "email": "kevin@kaniksuhealthservices.org",
+   "allstar_score": 50.9
+  },
+  {
+   "order": 18,
+   "sheet_row": 16,
+   "prospect_id": "breach:corporacion-de-servicios-medicos-hatillo-2026-03",
+   "organization": "CSM Hatillo",
+   "greeting": "Dr. Torres Mercado",
+   "ceo": "Dra. Lorena D. Torres Mercado, Directora Ejecutiva",
+   "email": "lorena.torres@csmpr.org",
+   "allstar_score": 49.2
+  },
+  {
+   "order": 19,
+   "sheet_row": 13,
+   "prospect_id": "breach:lone-star-community-health-center-aesto-2026-08",
+   "organization": "Lone Star Family Health Center",
+   "greeting": "Karen",
+   "ceo": "Karen Harwell, CPA, Chief Executive Officer",
+   "email": "kharwell@lonestarfamily.org",
+   "allstar_score": 47.0
+  },
+  {
+   "order": 20,
+   "sheet_row": 3,
+   "prospect_id": "breach:integrated-health-centers-of-west-virginia-2026-10",
+   "organization": "Integrated Health Centers of West Virginia",
+   "greeting": "Amy",
+   "ceo": "Amy Yokum, Chief Executive Officer",
+   "email": "ayokum@ihcwv.org",
+   "allstar_score": 45.9
+  },
+  {
+   "order": 21,
+   "sheet_row": 7,
+   "prospect_id": "breach:chicago-family-health-center-2026-06",
+   "organization": "Chicago Family Health Center",
+   "greeting": "Sherry",
+   "ceo": "Sherry Pace, MBA, Chief Executive Officer",
+   "email": "space@chicagofamilyhealth.org",
+   "allstar_score": 43.5
+  },
+  {
+   "order": 22,
+   "sheet_row": 31,
+   "prospect_id": "breach:herald-christian-health-center-osiris-2026-11",
+   "organization": "Herald Christian Health Center",
+   "greeting": "Saulan",
+   "ceo": "Saulan Carolin Eng, Chief Executive Officer",
+   "email": "ceng@hchcla.org",
+   "allstar_score": 42.7
+  },
+  {
+   "order": 23,
+   "sheet_row": 12,
+   "prospect_id": "breach:greater-meridian-health-clinic-2025-11",
+   "organization": "Greater Meridian Health Clinic",
+   "greeting": "Wilbert",
+   "ceo": "Wilbert L. Jones, Chief Executive Officer",
+   "email": "wjones@gmhcinc.org",
+   "allstar_score": 40.9
+  },
+  {
+   "order": 24,
+   "sheet_row": 38,
+   "prospect_id": "breach:dothouse-health-2022-11",
+   "organization": "DotHouse Health",
+   "greeting": "Michelle",
+   "ceo": "Michelle Nadow, President and Chief Executive Officer",
+   "email": "michelle.nadow@dorchesterhouse.org",
+   "allstar_score": 40.4
+  },
+  {
+   "order": 25,
+   "sheet_row": 15,
+   "prospect_id": "breach:kentucky-mountain-health-alliance-2026-06",
+   "organization": "Kentucky Mountain Health Alliance",
+   "greeting": "Ellen",
+   "ceo": "Ellen Vance, CEO",
+   "email": "ellen@kymha.org",
+   "allstar_score": 39.6
+  },
+  {
+   "order": 26,
+   "sheet_row": 8,
+   "prospect_id": "breach:windrose-health-network-2026-01",
+   "organization": "WindRose Health Network",
+   "greeting": "Scott",
+   "ceo": "Scott Rollett, MBA, Chief Executive Officer",
+   "email": "srollett@windrosehealth.net",
+   "allstar_score": 39.5
+  },
+  {
+   "order": 27,
+   "sheet_row": 27,
+   "prospect_id": "breach:peoples-community-clinic-2026-03",
+   "organization": "People's Community Clinic",
+   "greeting": "Matt",
+   "ceo": "Matt Balthazar, CEO",
+   "email": "matt.balthazar@austinpcc.org",
+   "allstar_score": 39.4
+  },
+  {
+   "order": 28,
+   "sheet_row": 21,
+   "prospect_id": "breach:community-health-center-of-buffalo-2026-06",
+   "organization": "Community Health Center of Buffalo",
+   "greeting": "Dr. Ansari",
+   "ceo": "Dr. LaVonne Ansari, PhD, Chief Executive Officer and Executive Director",
+   "email": "lansari@chcb.net",
+   "allstar_score": 33.6
+  },
+  {
+   "order": 29,
+   "sheet_row": 18,
+   "prospect_id": "breach:benton-county-health-2026-01",
+   "organization": "Community Health Centers of Benton and Linn Counties",
+   "greeting": "Lacey",
+   "ceo": "Lacey Mollel, Executive Director, Community Health Centers of Benton and Linn Counties",
+   "email": "Lacey.mollel@bentoncountyor.gov",
+   "allstar_score": 33.5
+  },
+  {
+   "order": 30,
+   "sheet_row": 52,
+   "prospect_id": "funding:monongahela-valley-association-rhtp-2026-10",
+   "organization": "MVA Health Centers",
+   "greeting": "Dr. Alvarez",
+   "ceo": "Dr. Raymond Alvarez, President & CEO",
+   "email": "raymond.alvarez@mvahealth.org",
+   "allstar_score": 33.4
+  },
+  {
+   "order": 31,
+   "sheet_row": 43,
+   "prospect_id": "initiative:community-health-and-dental-care-epic-2026-11",
+   "organization": "Community Health & Dental Care",
+   "greeting": "Bridgette",
+   "ceo": "Bridgette McGivern, CEO",
+   "email": "bmcgivern@ch-dc.org",
+   "allstar_score": 30.9
+  },
+  {
+   "order": 32,
+   "sheet_row": 10,
+   "prospect_id": "breach:family-health-centers-of-southern-indiana-2026-06",
+   "organization": "Family Health Centers of Southern Indiana",
+   "greeting": "Lori",
+   "ceo": "Lori Harris, Chief Executive Officer",
+   "email": "lharris@fhcenters.org",
+   "allstar_score": 20.8
+  }
+ ]
+}
