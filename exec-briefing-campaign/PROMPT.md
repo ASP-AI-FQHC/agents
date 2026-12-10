@@ -10,6 +10,7 @@ Files (this folder is the source of truth):
 - `recipients.json` — the approved recipients, in sending order, with the
   exact `organization` and `greeting` to use.
 - `email1.html` — the approved Email 1 body. Do not change its wording.
+- `email2.html` — the approved Email 2 (follow-up) body. Do not change its wording.
 - `state.json` — settings, the per-recipient log, suppressions and run records.
 - Google Sheet "FQHC Watch — Breach Tracker", id
   `18fBWRktC_DT8xO21IzF8V-UMaHWi5XXlpYqxRNbUWIo`, tab `Prospects`: columns
@@ -46,8 +47,28 @@ Files (this folder is the source of truth):
    Log `{"order", "email", "organization", "status": "drafted", "drafted": date,
    "draft_link": webLink}`. In the sheet set Stage "Email 1 drafted", Next
    step "Guy to send Email 1", Last touch left as is.
-6. **Follow-ups.** Only if `followup_enabled` is true in `state.json`. It is
-   false until Guy approves Email 2; do not draft follow-ups otherwise.
+6. **Follow-ups (Email 2).** Only if `followup_enabled` is true. Do this
+   before step 5, and count follow-ups toward the same `daily_limit`, so the
+   day's total never exceeds it. A recipient is due when their status is
+   `sent`, they have not replied and are not suppressed, no follow-up is
+   logged yet, and at least `followup_business_days` business days have
+   passed since the logged sent date. For each one due, oldest first:
+   - Find Guy's sent Email 1 to that address (search with `recipient` and the
+     campaign subject) and create a reply draft on it with
+     `outlook_create_reply_draft`, body `email2.html` with {Greeting} and
+     {Organization} filled in, bodyType `html`. This keeps it in the same
+     thread.
+   - Check the draft's To field. A reply to your own sent message can come
+     back addressed to Guy. If To is not exactly the recipient's `email` from
+     `recipients.json`, set it to that address with `outlook_update_draft`,
+     with no cc or bcc. If the draft cannot be addressed correctly, delete it,
+     log the problem and report it in the summary.
+   - Log `"followup": {"status": "drafted", "drafted": date, "draft_link"}`
+     on the entry, and set Stage "Email 2 drafted", Next step "Guy to send
+     Email 2". Detect it as sent the same way as step 3 (Stage "Email 2
+     sent", Last touch = sent date).
+   - After Email 2 is sent, never contact that recipient again in this
+     campaign.
 7. **Summary to Guy.** Send one short email with `outlook_send_mail` to
    gfuller@allstarpartners.com only, subject
    `[Campaign] <n> drafts ready — <YYYY-MM-DD>`, listing the organizations
@@ -61,6 +82,7 @@ Files (this folder is the source of truth):
 
 ## Rules
 
+- At most two emails per recipient: Email 1 and one Email 2.
 - Never send a campaign email; only create drafts. The only email you send is
   the summary to gfuller@allstarpartners.com.
 - Never email anyone not in `recipients.json`, never add recipients, never
