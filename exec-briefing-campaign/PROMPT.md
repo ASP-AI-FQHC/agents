@@ -46,8 +46,8 @@ Files (this folder is the source of truth):
    - body: `email1.html` with {Greeting} and {Organization} filled in,
      bodyType `html`.
    Log `{"order", "email", "organization", "status": "drafted", "drafted": date,
-   "draft_link": webLink}`. In the sheet set Stage "Email 1 drafted", Next
-   step "Guy to send Email 1", Last touch left as is.
+   "draft_id": message id, "draft_link": webLink}`. In the sheet set Stage
+   "Email 1 drafted", Next step "Send Email 1", Last touch left as is.
 6. **Follow-ups (Email 2).** Only if `followup_enabled` is true. Do this
    before step 5, and count follow-ups toward the same `daily_limit`, so the
    day's total never exceeds it. A recipient is due when their status is
@@ -64,8 +64,9 @@ Files (this folder is the source of truth):
      `recipients.json`, set it to that address with `outlook_update_draft`,
      with no cc or bcc. If the draft cannot be addressed correctly, delete it,
      log the problem and report it in the summary.
-   - Log `"followup": {"status": "drafted", "drafted": date, "draft_link"}`
-     on the entry, and set Stage "Email 2 drafted", Next step "Guy to send
+   - Log `"followup": {"status": "drafted", "drafted": date, "draft_id",
+     "draft_link"}`
+     on the entry, and set Stage "Email 2 drafted", Next step "Send
      Email 2". Detect it as sent the same way as step 3 (Stage "Email 2
      sent", Last touch = sent date).
    - After Email 2 is sent, never contact that recipient again in this
@@ -74,7 +75,13 @@ Files (this folder is the source of truth):
    (Email 1 and Email 2), one at a time with `outlook_send_draft`. Before
    each send, confirm the draft's To is exactly one address, the recipient's
    `email` from `recipients.json`, with no cc or bcc, and that the recipient
-   is not suppressed and has not replied. Skip and report any draft that
+   is not suppressed and has not replied. Also confirm: the subject is
+   `subject_template` with {Organization} filled in (Email 2: the reply
+   subject on that thread); the body contains the recipient's {Greeting} and
+   {Organization} with no `{` placeholder left; the draft's id is a
+   `draft_id` logged with today's date in this run; and Sent Items plus the
+   log show fewer than two campaign emails already sent to that address
+   (never send a third). Skip and report any draft that
    fails a check. Never send a draft you did not create in this run, and
    never send a draft found in the Drafts folder from an earlier day; report
    such drafts instead. After each send, set the log status to `sent` with
