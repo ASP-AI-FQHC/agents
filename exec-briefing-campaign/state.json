@@ -58,5 +58,7 @@
    "note": "First batch created manually in the setup session after Guy approved Email 1 and subject C."
   }
  ],
- "followup_business_days": 7
+ "followup_business_days": 7,
+ "auto_send": true,
+ "auto_send_note": "Approved by Guy 2026-12-10: send each weekday's batch automatically at about 8:00 AM Central."
 }
