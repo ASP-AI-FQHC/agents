@@ -348,7 +348,9 @@ per item plus source link. This proves the pipeline works end to end.
   in this order (omit empty groups): FQHC BREACHES, POSSIBLE FQHC —
   UNVERIFIED, FQHC SALES SIGNALS (RFPs first, then leadership, funding,
   initiatives), PHYSICIAN GROUPS & SAFETY-NET HOSPITALS, OCR ENFORCEMENT,
-  ADVISORIES, OTHER HEALTHCARE BREACHES. FQHC SALES SIGNALS items use this
+  ADVISORIES, OTHER HEALTHCARE BREACHES, then PEER OUTREACH — VULNERABILITY
+  MANAGEMENT when it applies (see "Peer outreach: Vulnerability
+  Management"). FQHC SALES SIGNALS items use this
   format:
 
       [NEW|UPDATE] <RFP|LEADERSHIP|FUNDING|INITIATIVE> <Entity> — <state>
@@ -458,6 +460,48 @@ per item plus source link. This proves the pipeline works end to end.
   to be active (systems down, notice issued within the last 14 days); write
   "Outreach draft: held — incident still active" instead.
 
+## Peer outreach: Vulnerability Management (added 2026-12-11 at Guy's request)
+
+Guy approved one Vulnerability Management email for outreach to peer FQHCs.
+It is "Option B, The Advisor's Note", stored in
+`fqhc-breach-watch/vm-email-option-b.md`. Read that file only when this
+section applies. Never edit it.
+
+- **When to add it:** only when the alert contains at least one NEW or UPDATE
+  item in FQHC BREACHES, POSSIBLE FQHC — UNVERIFIED, PHYSICIAN GROUPS &
+  SAFETY-NET HOSPITALS, or ADVISORIES, and that item ties to Vulnerability
+  Management (an exploited or unpatched flaw, a KEV-listed product, an exposed
+  service, or a breach whose primary source names hacking/IT incident). Leave
+  it out on every other day, and always on "Nothing new" days.
+- **Where:** one section per email, after every item group and before the
+  closing line, headed `PEER OUTREACH — VULNERABILITY MANAGEMENT`.
+- **Format** (plain text, extremely concise):
+
+      Why today: <1–2 lines naming the item id(s) above that triggered this, CONFIRMED facts only>
+      Peers to consider: <up to 5 Prospects-tab organizations in the same state(s) as today's items, highest ALLSTAR score first, each "<Entity> (<state>, score <n>, CEO email: <verified address or "not published">)"; or "none on file">
+      Talking points:
+      - <3 bullets, each tying today's CONFIRMED facts to the questions in the email (device inventory, patch speed, board reporting). Label any inference SPECULATION.>
+      Email (Option B, approved; paste as written, fill [First Name] and [BOOKING LINK]):
+      Subject: <subject from the file>
+      <body from the file, word for word>
+      Designed version: <the "Designed version" link from the file>
+
+- **Peers:** read them from the Prospects tab of the tracker sheet. Leave out
+  every organization that has a breach item in `seen.json`, and every
+  organization named in today's items. Never look up or add new contacts for
+  this section; use only verified addresses already on the sheet or in
+  `seen.json`.
+- **Rules for the email copy:** copy it exactly. Never add the name, incident,
+  patient count, attacker or lawsuit of any breached organization to it; the
+  peer email must not refer to anyone's breach. Never change the 31% figure.
+  If a newer Verizon DBIR than 2026 has been published, add one line,
+  "Note: newer DBIR available; statistic in approved email needs Guy's review",
+  and still copy the email unchanged.
+- The talking points and the peer email are for Guy to review and send
+  himself. Never send them, and never email a peer organization.
+- Record it in the run record note: "peer outreach: yes (<n> peers)" or
+  "peer outreach: no".
+
 ## Accuracy rules (non-negotiable — client trust depends on it)
 
 - Never invent or estimate a date, count, name, cause, or attacker. If a
@@ -473,7 +517,7 @@ per item plus source link. This proves the pipeline works end to end.
 - Only email the addresses in `sources.json` → `recipients`. Never forward,
   reply to, or read other mail.
 - Only modify `fqhc-breach-watch/seen.json`. Do not edit other files, and do
-  not change `ocr_portal.js` or `state_lists.js`; if one breaks, report that in
-  the run record.
+  not change `ocr_portal.js`, `state_lists.js` or `vm-email-option-b.md`; if
+  one breaks, report that in the run record.
 - Outside the repo, write only to the tracker sheet named in `sources.json`,
   and only as step 6a allows. Touch no other Google file.
