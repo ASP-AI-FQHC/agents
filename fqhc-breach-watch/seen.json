@@ -1,22 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-10",
+  "last_run": "2026-12-11",
   "ocr_portal_last_date": "2026-10-30",
   "runs": [
-    {
-      "date": "2026-11-11",
-      "sources_checked": 25,
-      "sources_failed": [
-        "HC3 page (empty content)",
-        "Maine AG (database offline)",
-        "NH DOJ (list not rendered)",
-        "Montana DOJ (table truncated, newest rows not read)"
-      ],
-      "items_new": 0,
-      "items_updated": 0,
-      "alert_sent": "no",
-      "note": "test run in dedicated session. OCR portal reader ran (second attempt; first returned no rows): newest submission still 2026-10-15, nothing new. state_lists.js ran for 2026-11-09 on: 9 TX filings, no FQHCs. Web searches found only items already recorded (ArCare, Brockton settlements). Two non-qualifying items recorded to skip later. Gmail and Exa available."
-    },
     {
       "date": "2026-11-12",
       "sources_checked": 23,
@@ -283,6 +269,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR: no new rows. Indiana reader newest 2026-11-27; three IN AG filings (Oct-Nov) found via MedSecLedger. New: FQHC Norwalk CHC (CT) Booba claim (score 34.9, Tier 3, held), AltaMed email incident; physician PsychPlus claim, Nephrology Associates P.C. 51,403, Dr. Khmil 9,375; other Abundant Home Health 15,411 TX, Steele Memorial claim, New Frontier claim, Willamette Dental claim, RFMH 7,681; funding CHCNC, Salud, CR/NACHC; KEV 12-09. Update: Waianae law-firm investigation."
+    },
+    {
+      "date": "2026-12-11",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 11,
+      "items_updated": 3,
+      "alert_sent": "yes",
+      "note": "OCR: 5 back-dated rows never seen before (UFCW x2, Cognitive Behavior Therapy Center, Berry Street Health, Kern BH count). Indiana reader still stale (newest 2026-11-27). New: AP Dermatology claim; OCR back-dated 4; claims Orlando Health, Labcorp, Attention Plus Care, Golden Steps ABA, NMCV; KEV 12-10. Updates: Kern BH 5,659; Mankato details; Praxis EMR second claim. No FQHC items."
     }
   ],
   "items": [
@@ -4179,7 +4174,7 @@
       "state": "CA",
       "title": "Kern County Behavioral Health & Recovery Services (county behavioral health)",
       "status": "CONFIRMED (CA AG list, reported 2026-11-23)",
-      "affected_count": "not disclosed",
+      "affected_count": "5,659 (OCR portal)",
       "cause": "not stated on CA AG list",
       "incident_date": "2026-01-19 (CA AG)",
       "posted": "CA AG 2026-11-23",
@@ -4187,8 +4182,9 @@
         "https://oag.ca.gov/privacy/databreach/list"
       ],
       "first_seen": "2026-11-25",
-      "last_updated": "2026-11-25",
-      "reported": true
+      "last_updated": "2026-12-11",
+      "reported": true,
+      "ocr_submission_date": "10/30/2026"
     },
     {
       "id": "breach:todd-hamaker-johnson-2026-11",
@@ -4868,15 +4864,16 @@
       "title": "Mankato Clinic — Hacking/IT incident, network server",
       "status": "CONFIRMED (OCR portal)",
       "affected_count": "21,986 (OCR portal total)",
-      "cause": "Hacking/IT incident; network server",
-      "incident_date": "not disclosed",
+      "cause": "network intrusion, file exfiltration; Chaos claims 610 GB (REPORTED)",
+      "incident_date": "2026-08-12 to 2026-08-18",
       "posted": "OCR submission 2026-10-16",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/"
       ],
       "note": "Back-dated row: appeared on the portal 2026-11-29/30 with a submission date earlier than ocr_portal_last_date, so the date rule missed it.",
       "first_seen": "2026-12-01",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-11",
       "reported": true
     },
     {
@@ -5411,15 +5408,16 @@
       "title": "Praxis EMR (EHR vendor)",
       "status": "REPORTED (leak-site listing via tracker)",
       "affected_count": "not disclosed",
-      "cause": "ransomware (claimed by Qilin)",
+      "cause": "ransomware (claimed by Qilin 12-01 and Pear 12-09)",
       "incident_date": "not disclosed",
       "posted": "claim 2026-12-01",
       "urls": [
-        "https://offset7.com/en/dark-web/praxis-emr-listed-by-qilin-ransomware-group-6b0f277c02141861e2b6190d"
+        "https://offset7.com/en/dark-web/praxis-emr-listed-by-qilin-ransomware-group-6b0f277c02141861e2b6190d",
+        "https://www.dexpose.io/pear-ransomware-targets-praxis-emr/"
       ],
       "note": "EHR vendor to small practices; customer impact unknown (SPECULATION).",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-11",
       "reported": true
     },
     {
@@ -6804,6 +6802,187 @@
       ],
       "first_seen": "2026-12-10",
       "last_updated": "2026-12-10",
+      "reported": true
+    },
+    {
+      "id": "breach:ap-dermatology-2027-dataleaks-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "title": "AP Dermatology — data-leak claim (2027 Dataleaks)",
+      "status": "REPORTED",
+      "affected_count": "claimed 70,214 patient IDs",
+      "posted": "claim 2026-12-11",
+      "urls": [
+        "https://disclosurelens.com/disclosures/bd_3b0c0dca63d797c2"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:ufcw-employers-benefits-trust-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "UFCW & Employers Benefits Trust",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "120901",
+      "cause": "Hacking/IT incident; network server; BA present",
+      "ocr_submission_date": "10/11/2026",
+      "note": "back-dated OCR row, first appeared 2026-12-11",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:ufcw-comprehensive-benefits-trust-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "UFCW Comprehensive Benefits Trust",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "7412",
+      "cause": "Hacking/IT incident; network server; BA present",
+      "ocr_submission_date": "10/11/2026",
+      "note": "back-dated OCR row, first appeared 2026-12-11",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:cognitive-behavior-therapy-center-va-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "VA",
+      "title": "Cognitive Behavior Therapy Center",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "1500",
+      "cause": "Hacking/IT incident; network server; BA present",
+      "ocr_submission_date": "10/20/2026",
+      "note": "back-dated OCR row, first appeared 2026-12-11",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:berry-street-health-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "Better Health Inc., dba Berry Street Health",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "1052",
+      "cause": "Hacking/IT incident; network server; BA present",
+      "ocr_submission_date": "10/08/2026",
+      "note": "back-dated OCR row, first appeared 2026-12-11",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:orlando-health-vortex-claim-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "FL",
+      "title": "Orlando Health — Vortex claim (marked leaked 12-10)",
+      "status": "REPORTED",
+      "posted": "claim 2026-11-19",
+      "urls": [
+        "https://blog.haveibeenransom.com/post/orlando-health-odu-dfw-fertility-pending-to-leaked-d84db120c7c9"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:labcorp-inception-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "Labcorp — Inception claim",
+      "status": "REPORTED",
+      "posted": "claim 2026-12-10",
+      "urls": [
+        "https://cyberthreatintelligence.net/ransomware-victim/labcorp-holdings-inc-inception-2026"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:attention-plus-care-gentlemen-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "HI",
+      "title": "Attention Plus Care — The Gentlemen claim",
+      "status": "REPORTED",
+      "posted": "claim 2026-12-11",
+      "urls": [
+        "https://securlabs.org/ransomware"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:golden-steps-aba-2027-dataleaks-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "Golden Steps ABA — 2027 Dataleaks claim",
+      "status": "REPORTED",
+      "posted": "claim 2026-12-10",
+      "urls": [
+        "https://securlabs.org/ransomware"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "breach:nmcv-business-incransom-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "NMCV Business (medical billing) — Inc Ransom claim",
+      "status": "REPORTED",
+      "posted": "claim 2026-12-11",
+      "urls": [
+        "https://securlabs.org/ransomware"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-10-fortinet-panos-windows-teamcity",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-10: FortiAnalyzer/FortiManager, PAN-OS, Windows, TeamCity",
+      "status": "CONFIRMED (CISA KEV)",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
       "reported": true
     }
   ],
