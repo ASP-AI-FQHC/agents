@@ -56,10 +56,11 @@
    "order": 6,
    "email": "roblesb@dvch.org",
    "organization": "Delaware Valley Community Health",
-   "status": "drafted",
+   "status": "sent",
    "drafted": "2026-12-11",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAH-hVDEgAA",
-   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDEgAA&exvsurl=1&viewmodel=ReadMessageItem"
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDEgAA&exvsurl=1&viewmodel=ReadMessageItem",
+   "sent": "2026-12-11"
   },
   {
    "order": 7,
@@ -122,6 +123,14 @@
    "replies": 0,
    "removals": 0,
    "note": "Five Email 1 drafts sent automatically at Guy's request. ARcare at 9:51 AM CT, the other four shortly after; a session restart delayed the planned 8:00 AM send."
+  },
+  {
+   "date": "2026-12-11",
+   "drafted": 5,
+   "sent_detected": 1,
+   "replies": 0,
+   "removals": 0,
+   "note": "Run from setup session. Session restarts interrupted sending; only Delaware Valley Community Health was sent (6:07 PM CT). NorthShore, Erie, Greater Family Health and Marana remain as Friday drafts, held for Guy's decision rather than sent on a Friday evening."
   }
  ],
  "followup_business_days": 7,
