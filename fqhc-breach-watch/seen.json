@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "ocr_portal_last_date": "2026-11-13",
   "runs": [
-    {
-      "date": "2026-11-13",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 10,
-      "items_updated": 2,
-      "alert_sent": "yes",
-      "note": "First run under widened scope. OCR portal reader ran (first try): newest submission still 2026-10-16, nothing new. state_lists.js ran from 2026-11-10: TX healthcare-data filings now reported as Tier 3. New FQHC lead: Herald Christian Health Center (Osiris leak-site claim, REPORTED). Carried over COPC and Premise Health. No new KEV entries. Known gaps (HC3, Maine, NH) not counted. Tracker sheet updated. Gmail and Exa available."
-    },
     {
       "date": "2026-11-14",
       "sources_checked": 24,
@@ -278,6 +269,15 @@
       "items_updated": 11,
       "alert_sent": "yes",
       "note": "OCR portal advanced to 11/13/2026: 21 new rows after 10/30 cutoff (ocr_portal_last_date set to 2026-11-13); 9 existing items got OCR totals. Container replaced: earlier OCR snapshots lost, so back-dated rows (<=10/30) not diffed today; HRSA site list re-downloaded. Indiana reader still stale (newest 2026-11-27). FQHC: AltaMed OCR 4,853 (update). Signals: Laurel Health CEO retirement; SBNC Epic. Tier 2 new: 7 incl. Katy Internal Medicine 23,668 TX. KEV 12-11 Vite not relevant. peer outreach: yes (5 peers)."
+    },
+    {
+      "date": "2026-12-13",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 8,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/13; diffed against 12-12 snapshot). No KEV additions. State lists: no healthcare filings. Indiana reader still stale (2026-11-27). New: funding ASIA (OH); Tier 3 claims CommunityHealth Chicago, Project Courage/CASA, First Stop Health, Wellnite, Southern Medical Corp, Physician Billing Solutions, Donor Alliance. peer outreach: no."
     }
   ],
   "items": [
@@ -7457,6 +7457,128 @@
       ],
       "first_seen": "2026-12-12",
       "last_updated": "2026-12-12"
+    },
+    {
+      "id": "breach:communityhealth-chicago-shard-claim-2026-12",
+      "state": "IL",
+      "title": "CommunityHealth (Chicago free clinic; not an FQHC) — Shard claim, 125 GB",
+      "posted": "claim 2026-12-12",
+      "urls": [
+        "https://qpulse.quasarcybertech.com/news/10534/shard-ransomware-group-claims-attack-on-communityhealth"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:project-courage-casa-dark-project-claim-2026-12",
+      "title": "Project Courage & Chemical Abuse Services Agency — Dark Project claim, 20 GB",
+      "posted": "claim 2026-12-11",
+      "urls": [
+        "https://pulse.kalir.io/en/ransomware/dark-project/d5b3fc09c8"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:first-stop-health-redwire-claim-2026-12",
+      "title": "First Stop Health — RedWire claim, 62,379 appointment records",
+      "posted": "leak 2026-12-12",
+      "urls": [
+        "https://pulse.kalir.io/en/ransomware/redwire/ea6dd51200"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:wellnite-redwire-claim-2026-12",
+      "title": "Wellnite — RedWire claim, 37 GB",
+      "posted": "leak 2026-12-12",
+      "urls": [
+        "https://pulse.kalir.io/en/ransomware/redwire/845ddb7742"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:southern-medical-corporation-pear-claim-2026-12",
+      "title": "Southern Medical Corporation — Pear claim",
+      "posted": "claim 2026-12-13",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:physician-billing-solutions-pear-claim-2026-12",
+      "title": "Physician Billing Solutions — Pear claim",
+      "posted": "claim 2026-12-13",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:donor-alliance-rhysida-claim-2026-12",
+      "state": "CO",
+      "title": "Donor Alliance — Rhysida claim",
+      "posted": "claim 2026-12-12",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "status": "REPORTED (leak-site listing)",
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "funding:asia-inc-hrsa-2026-12",
+      "type": "funding",
+      "tier": null,
+      "group": null,
+      "state": "OH",
+      "title": "Asian Services in Action — $802,248 HRSA grant",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.beaconjournal.com/story/news/healthcare/2026/12/11/asia-inc-receives-800000-to-increase-immigrant-access-to-health-care/93191753007/"
+      ],
+      "first_seen": "2026-12-13",
+      "last_updated": "2026-12-13",
+      "reported": true
     }
   ],
   "signals_initialized": true
