@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-13",
+  "last_run": "2026-12-14",
   "ocr_portal_last_date": "2026-11-13",
   "runs": [
-    {
-      "date": "2026-11-14",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 23,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran (first try): newest submission still 2026-10-16. state_lists.js ran from 2026-11-11: 11 TX filings, 9 healthcare-related. New: 3 physician groups (1 confirmed, 2 leak-site claims), 19 other healthcare, Check Point KEV advisory. No FQHC items. Known gaps not counted. Tracker sheet updated."
-    },
     {
       "date": "2026-11-15",
       "sources_checked": 24,
@@ -278,6 +269,15 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/13; diffed against 12-12 snapshot). No KEV additions. State lists: no healthcare filings. Indiana reader still stale (2026-11-27). New: funding ASIA (OH); Tier 3 claims CommunityHealth Chicago, Project Courage/CASA, First Stop Health, Wellnite, Southern Medical Corp, Physician Billing Solutions, Donor Alliance. peer outreach: no."
+    },
+    {
+      "date": "2026-12-14",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 2,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/13). No KEV additions. State lists: no healthcare filings. Indiana reader still stale (2026-11-27). New: Hackley Community Care IT director vacancy (signal); MECA Therapies claim (Tier 3). Update: CHCNC Massena project includes IT and security. peer outreach: no."
     }
   ],
   "items": [
@@ -6760,11 +6760,13 @@
       "title": "Community Health Center of the North Country — $1M NBRC award for Massena site",
       "status": "REPORTED",
       "urls": [
-        "https://www.dailygazette.com/gouverneur-tribune/community-health-center-of-the-north-country-awarded-1m-in-federal-fund-to-establish-new/article_8cdea9eb-b556-4fdc-9316-5700656f90d1.html"
+        "https://www.dailygazette.com/gouverneur-tribune/community-health-center-of-the-north-country-awarded-1m-in-federal-fund-to-establish-new/article_8cdea9eb-b556-4fdc-9316-5700656f90d1.html",
+        "https://northcountrynow.com/stories/federal-funding-will-allow-community-health-center-of-the-north-country-to-open-outpatient-clinic,404711"
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-10",
-      "reported": true
+      "last_updated": "2026-12-14",
+      "reported": true,
+      "note": "Total project $1.25M; renovation includes IT and security (North Country Now 2026-12-14)"
     },
     {
       "id": "funding:salud-para-la-gente-hrsa-2026-12",
@@ -7578,6 +7580,35 @@
       ],
       "first_seen": "2026-12-13",
       "last_updated": "2026-12-13",
+      "reported": true
+    },
+    {
+      "id": "breach:meca-therapies-incransom-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NM",
+      "title": "MECA Therapies — Inc Ransom claim",
+      "status": "REPORTED (leak-site listing)",
+      "posted": "claim 2026-12-13",
+      "urls": [
+        "https://pulse.kalir.io/en/brief/ransomware-incransom-publica-a-la-estadounidense-30f17896"
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "reported": true
+    },
+    {
+      "id": "leadership:hackley-community-care-director-is-2026-12",
+      "type": "leadership",
+      "state": "MI",
+      "title": "Hackley Community Care — hiring Director of Information Systems (Information Security Official)",
+      "status": "REPORTED (job posting)",
+      "urls": [
+        "https://www.tealhq.com/job/director-of-information-systems_7ea1ab0a3bc2d5eb9c0cbfbb4f03ec8eb0ed8"
+      ],
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
       "reported": true
     }
   ],
