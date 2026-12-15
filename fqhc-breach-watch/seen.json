@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "ocr_portal_last_date": "2026-11-13",
   "runs": [
-    {
-      "date": "2026-11-15",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 2,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran (first try): newest still 2026-10-16. state_lists.js ran from 2026-11-12: no new filings since 2026-11-13. No new KEV. New: Providence (claim), Lansing Urgent Care (confirmed). Non-US items skipped. Tracker sheet updated."
-    },
     {
       "date": "2026-11-16",
       "sources_checked": 24,
@@ -278,6 +269,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/13). No KEV additions. State lists: no healthcare filings. Indiana reader still stale (2026-11-27). New: Hackley Community Care IT director vacancy (signal); MECA Therapies claim (Tier 3). Update: CHCNC Massena project includes IT and security. peer outreach: no."
+    },
+    {
+      "date": "2026-12-15",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 8,
+      "items_updated": 3,
+      "alert_sent": "yes",
+      "note": "OCR: no new filings (newest 11/13). Six tracked Oct rows dropped from the portal window (Kern BH, Cognitive Behavior Therapy Center, Cohesity, UFCW x2, Berry Street), pulling six July rows into the window (window shift, not new). No KEV additions; state lists no healthcare filings; Indiana reader still stale (2026-11-27). New: OpenEMR exploitation advisory; El Centro Family Health CEO; Little Rivers funding; Tier 3: 360 Behavioral Health, Mary Rutan Health, Jiva Health, Relias/Nurse.com, Preface. Updates: Green Clinic, URMC, MercyMed. peer outreach: yes (5 peers)."
     }
   ],
   "items": [
@@ -5213,11 +5213,12 @@
       "posted": "2026-12-01 (substitute notice)",
       "urls": [
         "https://www.knoe.com/2026/12/01/green-clinic-provides-update-october-cybersecurity-incident/",
-        "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/"
+        "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
+        "https://lincolnparishjournal.com/2026/12/14/source-unpaid-vendor-bill-delaying-restoration-of-green-clinic-patient-records/"
       ],
-      "note": "Multispecialty clinic owned by Allegiance Health Management; historical records still unavailable; priority state.",
+      "note": "Multispecialty clinic owned by Allegiance Health Management; historical records still unavailable; priority state. 12-14: sources say ransom paid; restoration held by ~$170k unpaid EHR vendor bill (REPORTED).",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-15",
       "reported": true
     },
     {
@@ -5693,18 +5694,20 @@
       "group": "Other healthcare",
       "state": "NY",
       "title": "University of Rochester Medical Center",
-      "status": "REPORTED (leak-site listing via tracker; no statement from the organization)",
+      "status": "CONFIRMED (URMC statement: suspicious activity on research server); claim scope REPORTED",
       "affected_count": "not disclosed",
       "cause": "extortion/ransomware claim (Redwire)",
       "incident_date": "not disclosed",
       "posted": "claim 2026-12-03",
       "urls": [
-        "https://breachnews.com/breaches/redwire-urmc-uchicago-medicine-liberty-mutual-data-leak-claim/"
+        "https://breachnews.com/breaches/redwire-urmc-uchicago-medicine-liberty-mutual-data-leak-claim/",
+        "https://spectrumlocalnews.com/nys/rochester/health/2026/12/14/urmc-responds-to-finding--suspicious-activity--on-one-of-its-servers"
       ],
       "note": "group claims 3.42M research/survey rows (affecting \"tens of thousands\"); deadline 12-05",
       "first_seen": "2026-12-04",
-      "last_updated": "2026-12-04",
-      "reported": true
+      "last_updated": "2026-12-15",
+      "reported": true,
+      "litigation": "class action filed"
     },
     {
       "id": "breach:uchicago-medicine-redwire-claim-2026-12",
@@ -7143,11 +7146,13 @@
       "cause": "Hacking/IT incident; network server",
       "ocr_submission_date": "11/02/2026",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://www.claimdepot.com/data-breach/mercy-medical-center-columbus-2026-12"
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12",
-      "reported": true
+      "last_updated": "2026-12-15",
+      "reported": true,
+      "note": "The Gentlemen claimed 2026-10-06 (REPORTED)"
     },
     {
       "id": "breach:santa-barbara-endodontics-ocr-2026-11",
@@ -7609,6 +7614,117 @@
       ],
       "first_seen": "2026-12-14",
       "last_updated": "2026-12-14",
+      "reported": true
+    },
+    {
+      "id": "breach:360-behavioral-health-subrosa-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "360 Behavioral Health — Sub-Rosa claim, 61,268 clients",
+      "status": "REPORTED",
+      "urls": [
+        "https://pulse.kalir.io/en/ransomware/sub-rosa/6254bf27bb"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "breach:mary-rutan-health-microsoft-vuln-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OH",
+      "title": "Mary Rutan Health — Microsoft vulnerability on one server, contained, no patient data (statement 12-14)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.peakofohio.com/local-news/mary-rutan-health-says-systems-secure-after-cybersecurity-issue/"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "breach:jiva-health-2026-07",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "Jiva Health (CA AG 12-11; breach 07/24/2026)",
+      "status": "CONFIRMED (CA AG list)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "breach:relias-nurse-com-azur-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "Relias / Nurse.com — Azur claim, 40.2M user records",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.hookphish.com/blog/ransomware-group-azur-hits-relias-com-nurse-com/"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "breach:preface-health-hyflock-claim-2026-12",
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "Preface (AI patient follow-up platform) — Hyflock claim, 1.04M patient records",
+      "status": "REPORTED",
+      "urls": [
+        "https://pulse.kalir.io/en/ransomware/hyflock/0717a80d73"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "advisory:openemr-active-exploitation-2026-12",
+      "type": "advisory",
+      "title": "OpenEMR actively exploited — 8 CVEs; fixed in 8.5.0; not in CISA KEV",
+      "status": "CONFIRMED (VulnCheck research; OpenEMR statement)",
+      "urls": [
+        "https://www.vulncheck.com/blog/openemr-under-siege",
+        "https://www.hipaajournal.com/vulncheck-openemr-honeypots-targeted/"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "leadership:el-centro-family-health-ceo-2026-12",
+      "type": "leadership",
+      "state": "NM",
+      "title": "El Centro Family Health — Jerome T. Williams CEO effective 2026-12-01 (former COO/CIO)",
+      "status": "REPORTED",
+      "urls": [
+        "https://linkedin.com/in/jerome-williams-mba-036150a0"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "funding:little-rivers-health-care-vt-rhtp-2026-12",
+      "type": "funding",
+      "state": "VT",
+      "title": "Little Rivers Health Care — >$3M VT RHTP grants + $406,880 NBRC",
+      "status": "REPORTED",
+      "urls": [
+        "https://vnews.com/2026/12/14/little-rivers-healthcare-renovations/"
+      ],
+      "first_seen": "2026-12-15",
+      "last_updated": "2026-12-15",
       "reported": true
     }
   ],
