@@ -66,19 +66,21 @@
    "order": 7,
    "email": "dhall@northshorehealth.org",
    "organization": "NorthShore Health Centers",
-   "status": "drafted",
+   "status": "sent",
    "drafted": "2026-12-14",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_DwAA",
-   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BDwAA&exvsurl=1&viewmodel=ReadMessageItem"
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BDwAA&exvsurl=1&viewmodel=ReadMessageItem",
+   "sent": "2026-12-14"
   },
   {
    "order": 8,
    "email": "lfrancis@eriefamilyhealth.org",
    "organization": "Erie Family Health Centers",
-   "status": "drafted",
+   "status": "sent",
    "drafted": "2026-12-14",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_EAAA",
-   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BEAAA&exvsurl=1&viewmodel=ReadMessageItem"
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BEAAA&exvsurl=1&viewmodel=ReadMessageItem",
+   "sent": "2026-12-14"
   },
   {
    "order": 9,
@@ -106,6 +108,51 @@
    "drafted": "2026-12-14",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_EwAA",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BEwAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 12,
+   "email": "dschneider@centralozarks.org",
+   "organization": "Central Ozarks Medical Center",
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_IgAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BIgAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 13,
+   "email": "MRabinowitz@mbchc.com",
+   "organization": "Miami Beach Community Health Center",
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_IwAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BIwAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 14,
+   "email": "Alisa.Jones@unioncomcare.org",
+   "organization": "Union Community Care",
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_JAAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BJAAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 15,
+   "email": "khart@vfhc.org",
+   "organization": "Valley Family Health Care",
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_JQAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BJQAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 16,
+   "email": "meg@cfhwv.org",
+   "organization": "Camden Family Health",
+   "status": "drafted",
+   "drafted": "2026-12-15",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_JgAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BJgAA&exvsurl=1&viewmodel=ReadMessageItem"
   }
  ],
  "suppressed": [
