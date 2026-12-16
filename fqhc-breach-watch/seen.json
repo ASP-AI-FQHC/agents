@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-15",
-  "ocr_portal_last_date": "2026-11-13",
+  "last_run": "2026-12-16",
+  "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-16",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 3,
-      "items_updated": 1,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran (first try): newest still 2026-10-16. state_lists.js ran from 2026-11-13: nothing new. No new KEV. New: UCHealth, Keep Smiling Dental (details now available), Liberty Healthcare Group; Acadia updated with dates and cause. Tracker sheet updated."
-    },
     {
       "date": "2026-11-17",
       "sources_checked": 24,
@@ -278,6 +269,15 @@
       "items_updated": 3,
       "alert_sent": "yes",
       "note": "OCR: no new filings (newest 11/13). Six tracked Oct rows dropped from the portal window (Kern BH, Cognitive Behavior Therapy Center, Cohesity, UFCW x2, Berry Street), pulling six July rows into the window (window shift, not new). No KEV additions; state lists no healthcare filings; Indiana reader still stale (2026-11-27). New: OpenEMR exploitation advisory; El Centro Family Health CEO; Little Rivers funding; Tier 3: 360 Behavioral Health, Mary Rutan Health, Jiva Health, Relias/Nurse.com, Preface. Updates: Green Clinic, URMC, MercyMed. peer outreach: yes (5 peers)."
+    },
+    {
+      "date": "2026-12-16",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 14,
+      "items_updated": 4,
+      "alert_sent": "yes",
+      "note": "OCR advanced to 11/18 (ocr_portal_last_date set): 1 row after cutoff (Accura FMS) plus 4 back-dated rows. KEV 12-15 vCenter/ONLYOFFICE. Indiana reader still stale (2026-11-27). New: Tier 2 Pediatric Ophthalmology of NY 6,834, Sound Inpatient Physicians; signal WV RHTP Coplin/Monroe; Tier 3 Bothwell (systems offline), Wild Health, NCD Agency, Brain Cipher x4, Genesis claim, OCR rows. Updates: Jiva (physician group, UnSafe), Nephrology Associates PC CT ransomware, Blue Nile NightSpire, Abbott 1.3M TX. peer outreach: yes (3 peers)."
     }
   ],
   "items": [
@@ -6628,18 +6628,19 @@
       "type": "breach",
       "tier": 2,
       "group": "Physician group",
-      "state": null,
+      "state": "CT",
       "title": "Nephrology Associates P.C. (Indiana AG filing)",
-      "status": "REPORTED (MedSecLedger relaying IN AG)",
+      "status": "CONFIRMED (practice notice; OCR portal)",
       "affected_count": "50,000 (OCR portal, CT, 11/06/2026); 51,403 (IN AG, REPORTED)",
-      "cause": "not stated",
+      "cause": "ransomware (discovered 2026-09-08)",
       "incident_date": "2026-09-08",
       "posted": "IN AG 2026-11-06",
       "urls": [
-        "https://medsecledger.com/"
+        "https://medsecledger.com/",
+        "https://hartfordbusiness.com/article/trumbull-nephrology-practice-notifies-patients-of-data-breach-affecting-50000-people/"
       ],
       "first_seen": "2026-12-10",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "reported": true
     },
     {
@@ -7038,11 +7039,13 @@
       "cause": "Hacking/IT incident; network server, other",
       "ocr_submission_date": "11/06/2026",
       "urls": [
-        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://dfirwire.com/articles/nightspire-ransomware-hits-blue-nile-medical-center-8-227-affected"
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12",
-      "reported": true
+      "last_updated": "2026-12-16",
+      "reported": true,
+      "note": "NightSpire claimed 2026-06-14 (REPORTED)"
     },
     {
       "id": "breach:putnam-gi-llc-ocr-2026-11",
@@ -7416,7 +7419,7 @@
       "state": "CA (filing)",
       "title": "Abbott Cancer Diagnostics (formerly Exact Sciences)",
       "status": "CONFIRMED (CA AG list)",
-      "affected_count": "not disclosed",
+      "affected_count": "1,315,174 Texans (TX AG 2026-12-15)",
       "cause": "not stated on list",
       "incident_date": "06/19/2026",
       "posted": "CA AG 2026-12-11",
@@ -7424,7 +7427,7 @@
         "https://oag.ca.gov/privacy/databreach/list"
       ],
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "reported": true
     },
     {
@@ -7648,17 +7651,19 @@
     {
       "id": "breach:jiva-health-2026-07",
       "type": "breach",
-      "tier": 3,
-      "group": "Other healthcare",
+      "tier": 2,
+      "group": "Physician group",
       "state": "CA",
       "title": "Jiva Health (CA AG 12-11; breach 07/24/2026)",
       "status": "CONFIRMED (CA AG list)",
       "urls": [
-        "https://oag.ca.gov/privacy/databreach/list"
+        "https://oag.ca.gov/privacy/databreach/list",
+        "https://dfirwire.com/articles/ransomware-group-unsafe-hits-jiva-health-exposing-clinical-and-financial-records"
       ],
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15",
-      "reported": true
+      "last_updated": "2026-12-16",
+      "reported": true,
+      "cause": "ransomware (UnSafe claimed 2026-07-24)"
     },
     {
       "id": "breach:relias-nurse-com-azur-claim-2026-12",
@@ -7725,6 +7730,204 @@
       ],
       "first_seen": "2026-12-15",
       "last_updated": "2026-12-15",
+      "reported": true
+    },
+    {
+      "id": "breach:pediatric-ophthalmology-of-new-york-ocr-2026-11",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NY",
+      "title": "Pediatric Ophthalmology of New York",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "6,834",
+      "ocr_submission_date": "11/12/2026",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:sound-inpatient-physicians-2026-06",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "CA",
+      "title": "Sound Inpatient Physicians (CA AG 12-15; breach 06/15/2026)",
+      "status": "CONFIRMED (CA AG list)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:accura-fms-ocr-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "Accura FMS (BA)",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "850",
+      "ocr_submission_date": "11/18/2026",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:choices-for-life-foster-care-ocr-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "OK",
+      "title": "Choices for Life Foster Care",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "501",
+      "ocr_submission_date": "11/13/2026",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:bethany-nursing-home-ocr-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NY",
+      "title": "Bethany Nursing Home (Bethany Village)",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "501",
+      "ocr_submission_date": "11/11/2026",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:jrt-mechanical-health-plan-ocr-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "WA",
+      "title": "JRT Mechanical (health plan)",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "524",
+      "ocr_submission_date": "10/16/2026",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:bothwell-regional-health-center-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "MO",
+      "title": "Bothwell Regional Health Center — systems offline, cybersecurity threat",
+      "status": "CONFIRMED (news release 12-13)",
+      "urls": [
+        "https://www.komu.com/news/health/bothwell-regional-health-center-will-stay-open-despite-cybersecurity-threat/article_259c027d-3ff4-43a4-a1ac-68005c46e8a3.html"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:wild-health-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "KY",
+      "title": "Wild Health, LLC — 615 Texans",
+      "status": "CONFIRMED (TX AG)",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:ncd-agency-2026-07",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "NCD Agency LLC — 21,962 Texans",
+      "status": "CONFIRMED (TX AG, CA AG)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:braincipher-claims-spero-curana-cok-ccs-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "Brain Cipher claims: Spero Health, Curana Health, Care Options for Kids, CCS Medical",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/incident/rw_39873fac12728609"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:family-medical-center-genesis-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "\"Family Medical Center\" — Genesis claim (unidentified)",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-15-vcenter-onlyoffice",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-15: VMware vCenter CVE-2026-123903; ONLYOFFICE CVE-2026-142119",
+      "status": "CONFIRMED (CISA KEV)",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "funding:wv-rhtp-coplin-monroe-2026-12",
+      "type": "funding",
+      "state": "WV",
+      "title": "WV RHTP: Coplin Health Systems $893,379; Monroe Health Center $330,364",
+      "status": "REPORTED",
+      "urls": [
+        "https://westvirginiawatch.com/2026/12/15/morrisey-announces-rural-health-grants-for-8-west-virginia-healthcare-organizations/"
+      ],
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
       "reported": true
     }
   ],
