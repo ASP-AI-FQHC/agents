@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "runs": [
-    {
-      "date": "2026-11-03",
-      "sources_checked": 80,
-      "sources_failed": 12,
-      "sources_failed_note": "5 parallel research passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). AR: arkansas.gov/tss procurement known-blocked (redirects to www.ark.org, proxy refuses). IL: il.amplifund.com SSO wall; omb.illinois.gov CSFA pages and icahn.org DNS-blocked again, still block confirming the ICAHN Technology Innovation / Mobile Healthcare Innovation award lists and the Oct 28 ICAHN deadline outcome. WI: dhs.wisconsin.gov/news/releases.htm 404s (stale URL, replacement found at /news/index.htm); publicmeetings.wi.gov and dva.wi.gov remain session-blocked (8th+ consecutive run); /contracts/ and /node/ paths still 403. MO: missouribuys.mo.gov homepage uninformative (not a hard failure). TN: Caspio Partner Portal known JS-shell block. MS: medicaid.ms.gov down (persistent); ruralhealthinfo.org now blocked outright at the network level (not just downtime) \u2014 the ~$9.5M HTAM ceiling figure remains secondary-sourced only. LA: all ldh.la.gov RHTP pages (program-home, funding-opportunities, news, Shareholder-Presentation PDF) returned 403 to both WebFetch and plain curl this run (no header-spoofing attempted) \u2014 could not re-verify the six still-unnamed Year 1 NOFOs directly; gov.louisiana.gov/news and LaPAC remain JS-rendered dead ends. Federal: cms.gov/newsroom/press-releases 404s (use www.cms.gov/Newsroom instead); gao.gov remains session-blocked (GAO-27-108853 still unread in full).",
-      "items_new": 4,
-      "items_updated": 5,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in IL, IN, WI, MO, TN, MS, LA, TX, OK (4 new + 5 updated items, all federal). Headline finding: CMS posted an identical $100,000,000 'Non-Competing Continuation' Budget Period 2 (FY2027/Year 2) TAGGS action dated 2026-10-30 for 9 of the 10 tracked states (IL, IN, WI, MO, TN, MS, LA, TX, OK) \u2014 the single most important watch item carried forward from prior runs, now resolved program-wide. The identical $100M figure across states with very different Budget-Period-1 awards ($203.7M-$281.3M) suggests this is a population-independent 'floor' portion of Year 2 funding (program design reportedly splits part of each year's $10B equally across all 50 states), with each state's needs-weighted remainder not yet posted; no CMS newsroom release or guidance document was found explaining the action as of 2026-11-03. AR: no TAGGS award URL exists in sources.json to check, so AR's Year 2 status remains unconfirmed \u2014 flagged for next run to hunt for AR's RHTCMS award number (AR is otherwise confirmed to have no new/changed items this run). No other new or materially-changed items were found for any of the ten states beyond this federal action: AR's Round 3 funding, IL's ICAHN award lists, WI's RTTF/CHW/Dental/Care Coordination awards (now 8+ runs overdue), MO's Virtual Care Expansion RFI outcome, TN's 8 of 9 remaining competitive grant-line awards, MS's statewide HIE/HDU RFP (responses due today, outcome pending next run), LA's six remaining Year 1 NOFOs (~$85.5M, Advisory Council meets 2026-11-05 \u2014 likely venue for this list, check closely next run) and Rural Tech Catalyst Fund Cohort 1 results, TX's Initiatives 2/3/5 (still not open), and OK's RPM maternal-health vendor RFP all remain open watch items, unchanged from 2026-11-02."
-    },
     {
       "date": "2026-11-04",
       "sources_checked": 77,
@@ -330,6 +319,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in MS (emailed, 1 UPDATE): the Rural GME Expansion Grant (WEI initiative) NOFO (MS:nofo:rural-gme-expansion-grant) now states concrete Year 1 dollar figures for the first time -- a $950,000 total funding pool and a $95,000 maximum individual award -- sourced from the NOFO PDF itself; previously the amount field read 'amount not stated'. Deadline unchanged (due 2026-12-22). Low relevance (workforce/GME pipeline funding, not telehealth/health IT/cybersecurity) but material per the matching rules, so emailed with that relevance noted honestly. AR, IL, IN, WI, MO, TN, LA, TX, OK, Federal: fully re-checked via properly-scoped research passes (IN+WI re-run after the scope violation above), nothing new or materially changed. Open threads unchanged and worth close tracking next run: WI HEART $160.45M vs $15.89M reconciliation (now UNCONFIRMED after discarding the rogue pass's unverified claim -- dwd.wisconsin.gov/det/heart/ still Cloudflare-blocked), MO GME solicitation outcome, TN RAMP final signed award list, MS EHR Replacement/Innovative Pilot Program/Treat-in-Place (opens ~Dec 18)/CLRS (due Dec 30) outcomes, LA Rural Tech Catalyst Cohort 1 decision (overdue vs LDH's own mid-December estimate), TX Initiative 3/5 open-date status (4th+ consecutive run TBD), OK EHR Expansion RFI and Community Paramedicine Consulting RFP outcomes, IN Behavioral Health Workforce RFA and Preceptor/Rural Track Grant outcomes, IL congressional-letter/CMS-response thread (still unanswered)."
+    },
+    {
+      "date": "2026-12-16",
+      "sources_checked": 137,
+      "sources_failed": 23,
+      "sources_failed_note": "5 parallel research-only agents (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal), no email/commit/push authority given to any. Recurring/new blocks: taggs.hhs.gov AwardDetail pages now return an AWS WAF 'Human Verification' CAPTCHA (HTTP 405) across every state checked this run (AR, IL, MO, TN, MS, LA, IN, WI, TX, OK) via both WebFetch and curl with a browser User-Agent -- this is a new, harder failure mode than the prior 405s and blocks all federal-award-record verification until resolved. AR www.arkansas.gov/tss procurement still redirects to blocked www.ark.org. IL icahn.org, omb.illinois.gov, cdn.ymaws.com (CBHA), morningstar.com all DNS-unreachable; il.amplifund.com SSO-walled -- ICAHN Technology Innovation Grant and Mobile Healthcare Innovation award lists still unverifiable (a secondary-sourced, internally-inconsistent MS Mobile Healthcare dollar breakout was found but held, not logged, pending primary-source confirmation). WI dwd.wisconsin.gov/det/heart/ still Cloudflare-403'd -- HEART $160.45M vs $15.89M reconciliation remains OPEN and UNCONFIRMED. MO health.mo.gov/gme and bidnetdirect.com confirmed blocked at the network/proxy level (not just site-side) -- GME solicitation outcome still unconfirmed. TN Caspio partner portal still JS-rendered/unreachable; RAMP still only a 'considered for award' list (TDH's own RAMP page has a self-inconsistent date, flagged as a site typo, not new fact). MS medicaid.ms.gov, www.ms.gov DFA bid search blocked again. LA LaPAC has no free-text search; December ORHTS webinar still not posted; Rural Tech Catalyst Fund Cohort 1 decision now overdue vs. LDH's own mid-December estimate. TX Initiative 3/5 open-date status still TBD (5th+ consecutive run) despite a TX Initiative 4/6 ledger update (logged silently, not emailed -- routine weekly incremental contract growth, consistent with how similar TX ledger ticks were treated on 2026-12-11 and 2026-12-14). OK EHR Expansion RFI (closed Dec 1) and Community Paramedicine Consulting RFP (closed Nov 25) outcomes still not posted; two low-relevance OK scheduling items (a Jan 19 grant-writing workshop, a Jan 22 RHTP touchpoint webinar) were found but not logged -- pure awareness/administrative events, not funding actions. Federal: cms.gov/newsroom/press-releases direct fetch now 404s (URL likely changed); gao.gov remains fully blocked by the agent proxy (14th+ consecutive run) -- GAO-27-108853 'Rural Health Transformation Program: Early Implementation Actions and Monitoring Plans' (published 2026-10-06, a GAO Q&A report to the HHS Secretary on CMS's early implementation/monitoring and limits on states' appeal rights) was identified via WebSearch for the first time but its full text still could not be independently verified, so it was NOT logged as a tracked item this run -- worth getting gao.gov allowlisted so it can finally be read and properly recorded.",
+      "items_new": 0,
+      "items_updated": 2,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in MS (emailed, 1 UPDATE): the Treat-in-Place Grant Program (MS:nofo:treat-in-place-grant-program) is now officially named the 'EMS Treat-in-Place Pilot Program' under the CRIS initiative, with NOFO, Application, and an Overview Webinar now posted publicly on mississippirhtp.com/funding/ (previously only disclosed in a Dec 3 internal webinar deck). Dates unchanged (opens 2026-12-18, due 2027-01-22). Medium-high relevance -- EMS program with telehealth-tools/decision-support-software scope. AR, IL, IN, WI, MO, TN, LA, TX, OK, Federal: fully re-checked, nothing alert-worthy. One non-emailed ledger UPDATE logged silently: TX:award:award-recipients-list-2026-10-08 ticked up (Initiative 4: 170->171 contracts/$98.32M->$99.04M; Initiative 6: 138->141 contracts/$130.73M->$132.37M) -- routine weekly incremental growth, consistent with how this tracker has treated similar TX ledger updates on 2026-12-11 and 2026-12-14 (not alert-worthy on its own). Open threads still unresolved and worth close tracking next run: WI HEART $160.45M vs $15.89M reconciliation (still Cloudflare-blocked), MO GME solicitation outcome (now confirmed network-level blocked, not just site-side), TN RAMP final signed award list and ~9 pending TN RFA/RFP outcomes, MS EHR Replacement/Innovative Pilot Program/HIE-HDU RFP/CLRS (due Dec 30) outcomes, LA Rural Tech Catalyst Fund Cohort 1 decision (now overdue) and LA's promised December schedule of Year-2 funding opportunities (not yet posted), TX Initiative 3/5 open-date status (5th+ consecutive TBD run), OK EHR Expansion RFI and Community Paramedicine Consulting RFP outcomes, IN Preceptor/Rural Track Grant and Behavioral Health Workforce RFA outcomes (deadline passed, page still shows 'Open'), IL congressional-letter/CMS-response thread (still unanswered) and IL Hospital Transformation Implementation Grant window (HFS FAQ says deliverable due 'by end of year' -- watch closely), IL Mobile Healthcare Innovation dollar breakout (secondary-sourced and internally inconsistent -- held, not logged), and newly: taggs.hhs.gov AwardDetail pages now universally blocked by an AWS WAF CAPTCHA across all 10 states (escalation from the prior intermittent 405s) -- federal-award-record verification is effectively broken until this is resolved."
     }
   ],
   "items": [
@@ -5340,13 +5340,13 @@
       "type": "award",
       "title": "HHSC Publishes First Consolidated \"Rural Texas Strong\" Award Recipients List (Initiatives 1, 4, 6)",
       "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/rural-hlth-prgm/rhtp-award-recipients.xlsx",
-      "amount": "Per HHSC program-page summary: Initiative 1 -- 110 contracts, $434,204,727.29 (was 109/$426,707,527.29); Initiative 4 -- 170 awarded, $98,317,060.30 (was 157/$90,357,174.27); Initiative 6 -- 138 awarded, $130,730,847.03 (was 133/$128,813,828.89). Combined ~$663,252,634 across 418 contracts (was ~$645,878,530/399). Initiatives 2/3/5 still $0/TBD.",
-      "recipients": "418 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
+      "amount": "Per HHSC program-page summary: Initiative 1 -- 110 contracts, $434,204,727.29 (unchanged); Initiative 4 -- 171 awarded, $99,041,410.31 (was 170/$98,317,060.30); Initiative 6 -- 141 awarded, $132,369,714.78 (was 138/$130,730,847.03). Combined ~$665.6M across 422 contracts (was ~$663.25M/418). Initiatives 2/3/5 still $0/TBD.",
+      "recipients": "422 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
       "deadline": "n/a \u2014 results list, updated weekly by HHSC",
       "status": "Continued incremental contract execution under already-announced tranches; no new standalone press release.",
-      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Continued steady incremental growth in Initiative 1/4/6 disbursements; no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 remain TBD.",
+      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Routine incremental growth in Initiative 4/6 disbursements (Initiative 1 unchanged); no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 remain TBD after 5+ consecutive runs.",
       "first_seen": "2026-10-12",
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-16"
     },
     {
       "id": "TN:nofo:perinatal-telehealth-rfgp-34347-98027",
@@ -6815,16 +6815,16 @@
     {
       "id": "MS:nofo:treat-in-place-grant-program",
       "type": "nofo",
-      "title": "Treat-in-Place Grant Program",
-      "url": "https://mississippirhtp.com/wp-content/uploads/2026/12/MS-RHTP-Year-2-Technical-Assistance-Webinar-Final.pdf",
+      "title": "EMS Treat-in-Place Pilot Program (CRIS initiative)",
+      "url": "https://mississippirhtp.com/funding/",
       "amount": "amount not stated",
       "recipients": "not yet announced",
-      "deadline": "Application portal opens 2026-12-18; closes 2027-01-22",
-      "status": "Disclosed in MS RHTP's Year 2 Technical Assistance Webinar deck (published 2026-12-03) under 'Year 1 Open Opportunities'; not yet listed on the public mississippirhtp.com/funding/ page.",
-      "description": "New RHTP-funded grant program named 'Treat-in-Place.' Program title strongly suggests mobile/community paramedicine or alternative-to-transport EMS care; NOFO text itself not yet published, so scope and whether it includes remote-monitoring/dispatch technology is unconfirmed.",
+      "deadline": "Application portal opens 2026-12-18; closes 2027-01-22, 5:00pm CST",
+      "status": "NOFO, Application, and Overview Webinar now posted on mississippirhtp.com/funding/ under 'Open & Upcoming Opportunities' (previously only disclosed in a Dec 3 webinar deck, not the public page). Officially named and confirmed under the CRIS (Coordinated Regional Integrated Systems) initiative.",
+      "description": "RHTP-funded EMS program allowing crews to treat patients on-site instead of transporting them. Funding may cover telehealth tools, clinical decision-support protocols, EMS training, and outcome/cost-savings tracking. Related CRIS pilot concept 'AI and Decision Support for EMS' has no NOFO yet. Dates unchanged from first_seen: opens 2026-12-18, due 2027-01-22.",
       "first_seen": "2026-12-04",
-      "last_updated": "2026-12-04",
-      "why_it_matters": "Medium-high relevance -- likely EMS/mobile-care program that may involve remote patient monitoring or dispatch technology once full NOFO text is published; worth watching."
+      "last_updated": "2026-12-16",
+      "why_it_matters": "Medium-high relevance -- EMS/telehealth-adjacent technology program (telehealth tools + decision-support software) now concretely published with materials; worth watching for a tech-vendor angle."
     },
     {
       "id": "FEDERAL:news:congressional-letter-rhtp-delay-transparency",
