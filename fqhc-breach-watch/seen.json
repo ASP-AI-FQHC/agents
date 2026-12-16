@@ -274,7 +274,7 @@
       "date": "2026-12-16",
       "sources_checked": 24,
       "sources_failed": [],
-      "items_new": 14,
+      "items_new": 13,
       "items_updated": 4,
       "alert_sent": "yes",
       "note": "OCR advanced to 11/18 (ocr_portal_last_date set): 1 row after cutoff (Accura FMS) plus 4 back-dated rows. KEV 12-15 vCenter/ONLYOFFICE. Indiana reader still stale (2026-11-27). New: Tier 2 Pediatric Ophthalmology of NY 6,834, Sound Inpatient Physicians; signal WV RHTP Coplin/Monroe; Tier 3 Bothwell (systems offline), Wild Health, NCD Agency, Brain Cipher x4, Genesis claim, OCR rows. Updates: Jiva (physician group, UnSafe), Nephrology Associates PC CT ransomware, Blue Nile NightSpire, Abbott 1.3M TX. peer outreach: yes (3 peers)."
