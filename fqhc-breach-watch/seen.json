@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-16",
+  "last_run": "2026-12-17",
   "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-17",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 11,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran: newest still 2026-10-16. state_lists.js ran from 2026-11-14: Park Dental new, Dorsata known. No new KEV. Telecare and Amplifon (WA AG) were missed in earlier runs; added now. Tracker sheet updated."
-    },
     {
       "date": "2026-11-18",
       "sources_checked": 24,
@@ -278,6 +269,15 @@
       "items_updated": 4,
       "alert_sent": "yes",
       "note": "OCR advanced to 11/18 (ocr_portal_last_date set): 1 row after cutoff (Accura FMS) plus 4 back-dated rows. KEV 12-15 vCenter/ONLYOFFICE. Indiana reader still stale (2026-11-27). New: Tier 2 Pediatric Ophthalmology of NY 6,834, Sound Inpatient Physicians; signal WV RHTP Coplin/Monroe; Tier 3 Bothwell (systems offline), Wild Health, NCD Agency, Brain Cipher x4, Genesis claim, OCR rows. Updates: Jiva (physician group, UnSafe), Nephrology Associates PC CT ransomware, Blue Nile NightSpire, Abbott 1.3M TX. peer outreach: yes (3 peers)."
+    },
+    {
+      "date": "2026-12-17",
+      "sources_checked": 24,
+      "sources_failed": [],
+      "items_new": 15,
+      "items_updated": 3,
+      "alert_sent": "yes",
+      "note": "OCR: 3 back-dated rows (Privia VA new; PayrHealth, Margaret Mary totals); newest still 11/18. KEV 12-16: 22 additions (due mostly 12-19). Indiana reader still stale (2026-11-27). UDS workbook not available (HRSA download 404); BACH profile from 990 and annual report. New: FQHC Bay Area Community Health claim (Tier 1, 65.2, held); signal Ryan Health IT director; Tier 2 x7; Tier 3 x5. peer outreach: yes (1 peer)."
     }
   ],
   "items": [
@@ -2709,13 +2709,13 @@
       "state": "TX",
       "tier": 3,
       "status": "CONFIRMED (CA AG 11/16, TX AG 11/17); total REPORTED (aggregators citing TX filing)",
-      "affected_count": "16,793 Texans (CONFIRMED); 121,894 total (REPORTED)",
+      "affected_count": "121,894 (OCR portal 11/17); 16,793 Texans",
       "urls": [
         "https://oag.ca.gov/ecrime/databreach/reports/sb24-633009",
         "https://breachrecord.com/breach/payrhealth-2026-11/"
       ],
       "first_seen": "2026-11-18",
-      "last_updated": "2026-11-18",
+      "last_updated": "2026-12-17",
       "reported": true
     },
     {
@@ -2978,13 +2978,13 @@
       "state": "IN",
       "tier": 3,
       "status": "CONFIRMED (MMH notice 2026-11-19); safety-net status not verified",
-      "affected_count": "7,532 total, 7,368 Indiana residents per Indiana AG filing 2026-11-16 (REPORTED via MedSecLedger)",
+      "affected_count": "7,532 (OCR portal 11/14)",
       "urls": [
         "https://www.mmhealth.org/margaret-mary-health-provides-notification-of-a-data-security-incident/",
         "https://medsecledger.com/"
       ],
       "first_seen": "2026-11-20",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-17",
       "reported": true
     },
     {
@@ -5216,9 +5216,9 @@
         "https://lincolnparishjournal.com/2026/12/02/green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
         "https://lincolnparishjournal.com/2026/12/14/source-unpaid-vendor-bill-delaying-restoration-of-green-clinic-patient-records/"
       ],
-      "note": "Multispecialty clinic owned by Allegiance Health Management; historical records still unavailable; priority state. 12-14: sources say ransom paid; restoration held by ~$170k unpaid EHR vendor bill (REPORTED).",
+      "note": "Multispecialty clinic owned by Allegiance Health Management; historical records still unavailable; priority state. 12-14: sources say ransom paid; restoration held by ~$170k unpaid EHR vendor bill (REPORTED). 12-15: clinic found no evidence data viewed/copied (HIPAA Journal).",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-15",
+      "last_updated": "2026-12-17",
       "reported": true
     },
     {
@@ -7928,6 +7928,240 @@
       ],
       "first_seen": "2026-12-16",
       "last_updated": "2026-12-16",
+      "reported": true
+    },
+    {
+      "id": "breach:bay-area-community-health-2027-dataleaks-claim-2026-12",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "CA",
+      "title": "Bay Area Community Health — 2027 Dataleaks claim (HIV registry, patient records)",
+      "status": "REPORTED (leak-site listing 2026-12-16)",
+      "affected_count": "not disclosed",
+      "fqhc_verified": "H80CS02326",
+      "score": 65.2,
+      "score_tier": "Tier 1 — Strategic",
+      "contact": {
+        "ceo": "Zettie D. Page III, CEO",
+        "ceo_source": "990 FY2025-06 via ProPublica; 2025 annual report",
+        "ceo_email": "not published",
+        "telephone": "510-770-8040",
+        "website": "https://bach.health"
+      },
+      "outreach": "held: claim only, under 14 days",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare",
+        "https://projects.propublica.org/nonprofits/organizations/237255435",
+        "https://bach.health/annual-report-2025"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:privia-medical-group-va-ocr-2026-11",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "VA",
+      "title": "Privia Medical Group — 1,300, laptop theft (OCR 11/16)",
+      "status": "CONFIRMED (OCR portal)",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:southwest-orthopedic-reconstructive-specialists-2026-10",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "OK",
+      "title": "Southwest Orthopedic and Reconstructive Specialists — files copied 2026-10-12; Interlock claim",
+      "status": "CONFIRMED (notice); claim REPORTED",
+      "urls": [
+        "https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:ceenta-braincipher-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NC",
+      "title": "CEENTA — Brain Cipher claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.dexpose.io/braincipher-strikes-ceenta-in-ransomware-attack/"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:urology-austin-2027-dataleaks-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "TX",
+      "title": "Urology Austin — 2027 Dataleaks claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:michigan-orthopaedic-surgeons-2027-dataleaks-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "MI",
+      "title": "Michigan Orthopaedic Surgeons — 2027 Dataleaks claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:associated-medical-professionals-ny-gentlemen-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NY",
+      "title": "Associated Medical Professionals of NY — The Gentlemen claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:spine-and-orthopedic-center-gentlemen-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "CA",
+      "title": "The Spine and Orthopedic Center — The Gentlemen claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:2027-dataleaks-batch-2026-12-16",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": null,
+      "title": "2027 Dataleaks claims 12-16: Upward Health, Complete Care Centers, CHE Behavioral Health, St Mary's Maine/Covenant, Legacy Health LLC, Majestic Care, North Shore Healthcare",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:waverly-health-center-runsomewares-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": null,
+      "title": "Waverly Health Center (CAH) — Run Some Wares claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:mayo-clinic-blood-donor-tempest-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "MN",
+      "title": "Mayo Clinic blood-donor system — Tempest claim, 97,019 donors",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:cantex-braincipher-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "Cantex Continuing Care Network — Brain Cipher claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://ransomnews.com/eci-liveops-ceenta-brain-cipher-claims-2026/"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:windrose-clinic-memoryhole-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "WA",
+      "title": "Windrose Clinic (naturopathic, WA) — Memory Hole claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://securlabs.org/ransomware/sector/healthcare"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-16-batch-22",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-16: 22 additions incl. Cisco ASA/FTD, FortiWeb, Veeam SPC, F5 BIG-IP, Windows, Zyxel, Apache",
+      "status": "CONFIRMED (CISA KEV)",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "leadership:ryan-health-it-director-2026-12",
+      "type": "leadership",
+      "state": "NY",
+      "title": "Ryan Health — hiring Director of IT Network, Infrastructure and Client Services (incl. cybersecurity)",
+      "status": "REPORTED (job posting)",
+      "urls": [
+        "https://freehire.me/jobs/director-of-it-network-infrastructure-and-client-services-william-f-ryan-community-health-cen-2ss2ppq6"
+      ],
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
       "reported": true
     }
   ],
