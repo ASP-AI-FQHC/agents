@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-18",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 8,
-      "items_updated": 7,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran: newest still 2026-10-16. state_lists.js ran from 2026-11-15: new Colla Health, PayrHealth, Southwire, Capitol Pain, ICW; state counts for 6 tracked items. KEV 11-17: Puppet Enterprise only, not FQHC-relevant. MedCom (11-13) missed earlier; added. HC3/Maine/NH known gaps not fetched. Tracker sheet updated. Kern Medical Prospects row added (missed 11-17)."
-    },
     {
       "date": "2026-11-19",
       "sources_checked": 24,
@@ -278,6 +269,17 @@
       "items_updated": 3,
       "alert_sent": "yes",
       "note": "OCR: 3 back-dated rows (Privia VA new; PayrHealth, Margaret Mary totals); newest still 11/18. KEV 12-16: 22 additions (due mostly 12-19). Indiana reader still stale (2026-11-27). UDS workbook not available (HRSA download 404); BACH profile from 990 and annual report. New: FQHC Bay Area Community Health claim (Tier 1, 65.2, held); signal Ryan Health IT director; Tier 2 x7; Tier 3 x5. peer outreach: yes (1 peer)."
+    },
+    {
+      "date": "2026-12-18",
+      "sources_checked": 24,
+      "sources_failed": [
+        "Indiana AG (state_lists.js: no 2026 PDF link on the AG page)"
+      ],
+      "items_new": 10,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/18). KEV 12-17 Barracuda ESG/Drupal/PingAM. Indiana reader failed outright. New: signals New Horizon (TX), VCHA/Sentara (VA); Tier 2 CNY Fertility, Gastroenterology & Hepatology of CNY, Gateway/PentaHealth; Tier 3 Dosher, Community Medical Center Falls City, RadNet, Managed Care Inc. Update: Valley Health Systems RHTP. peer outreach: yes (5 peers)."
     }
   ],
   "items": [
@@ -3791,7 +3793,8 @@
       "amount": "$2,474,487 (Provider Productivity Support Fund: AI-assisted documentation, performance tools, real-time HIE alerts) and $500,000 (remote patient monitoring)",
       "period": "not stated",
       "urls": [
-        "https://health.wv.gov/sites/default/files/2026-11/RHTP%20Released%20Awards.pdf"
+        "https://health.wv.gov/sites/default/files/2026-11/RHTP%20Released%20Awards.pdf",
+        "https://valleyhealth.org/resources/press-release/valley-health-announces-nearly-3-million-investment-to-expand-rural-patient-care-and-health-technology/"
       ],
       "contact": {
         "ceo": "Mathew Weimer, MD, President & CEO",
@@ -3828,8 +3831,9 @@
         "why": "Very large: 118,806 patients, 46 sites, $73M revenue. Plus: 6 school sites; new AI and data projects. Minus: already has a named security officer."
       },
       "first_seen": "2026-11-23",
-      "last_updated": "2026-11-23",
-      "reported": true
+      "last_updated": "2026-12-18",
+      "reported": true,
+      "note": "12-17: ~$3M RHTP (RPM $500,000; Smart Care Catalyst $2,474,487 incl. AI documentation, HIE alerts)"
     },
     {
       "id": "funding:monongahela-valley-association-rhtp-2026-10",
@@ -8162,6 +8166,149 @@
       ],
       "first_seen": "2026-12-17",
       "last_updated": "2026-12-17",
+      "reported": true
+    },
+    {
+      "id": "breach:cny-fertility-2026-11",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NY",
+      "title": "CNY Fertility — unauthorized access 2026-11-18; 2027 Dataleaks claim",
+      "status": "CONFIRMED (notice); claim REPORTED",
+      "urls": [
+        "https://www.claimdepot.com/data-breach/cny-fertility-2026-12"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:gastroenterology-hepatology-cny-2026-03",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "NY",
+      "title": "Gastroenterology & Hepatology of CNY — 123,112 (OCR); LeakZone claims 167,303",
+      "status": "CONFIRMED (notice; OCR portal); claim REPORTED",
+      "affected_count": "123,112 (OCR portal 09/17/2026)",
+      "urls": [
+        "https://dfirwire.com/articles/cny-medical-practice-confirms-breach-leakzone-claims-167-303-records"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:gateway-medical-associates-pentahealth-booba-claim-2026-12",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "PA",
+      "title": "Gateway Medical Associates / PentaHealth — Booba claim, 31 GB",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.stackedattacks.com/2026/12/booba-ransomware-claims-pennsylvania.html"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:dosher-memorial-hospital-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NC",
+      "title": "Dosher Memorial Hospital — cybersecurity incident 2026-12-14, downtime",
+      "status": "CONFIRMED (CEO statement)",
+      "urls": [
+        "https://www.dosher.org/getpage.php?name=Systems_Impacted_at_Dosher_Memorial_Hospital"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:community-medical-center-falls-city-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "NE",
+      "title": "Community Medical Center (Falls City) — Oct 2026 cyberattack; Qilin claim",
+      "status": "CONFIRMED (notice); claim REPORTED",
+      "urls": [
+        "https://now-hacked.com/en/incidents/71688"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:radnet-deephealth-erad-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "title": "RadNet — three cybersecurity incidents (DeepHealth, eRAD)",
+      "status": "REPORTED (HIPAA Journal headline)",
+      "urls": [
+        "https://www.hipaajournal.com/"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:managed-care-inc-senior-care-options-2026-05",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "Managed Care Inc. and Senior Care Options Inc. (CA AG 12-17)",
+      "status": "CONFIRMED (CA AG list)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-17-barracuda-esg-drupal-pingam",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-17: Barracuda ESG, Drupal Core, PingAM",
+      "status": "CONFIRMED (CISA KEV)",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "initiative:new-horizon-health-center-port-isabel-2026-12",
+      "type": "initiative",
+      "state": "TX",
+      "title": "New Horizon Health Center — Port Isabel clinic opened; HRSA NAP $650K/yr",
+      "status": "REPORTED",
+      "urls": [
+        "https://myrgv.com/local-news/2026/12/17/new-horizon-opens-port-isabel-clinic-to-bridge-gap-in-healthcare-access/"
+      ],
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "initiative:vcha-sentara-medicaid-partnership-2026-12",
+      "type": "initiative",
+      "state": "VA",
+      "title": "VCHA/VCHF + Sentara statewide health center partnership with central data warehouse",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://vcha.org/news/vchf-and-sentara-announce-strategic-partnership-to-expand-access-to-care/"
+      ],
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
       "reported": true
     }
   ],
