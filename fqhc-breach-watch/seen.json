@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-18",
+  "last_run": "2026-12-19",
   "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-19",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 3,
-      "items_updated": 2,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran: newest still 2026-10-16. state_lists.js ran from 2026-11-16: nothing new healthcare. New: Valley Family Health Care (FQHC, ID/OR), PrimeCare of Novi claim, KEV REDCap/Synology. Updates: UCHealth class action, Kern cause (vishing). Outreach draft held (notice 11-18). HC3/Maine/NH known gaps not fetched. Tracker sheet updated."
-    },
     {
       "date": "2026-11-20",
       "sources_checked": 24,
@@ -280,6 +271,17 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/18). KEV 12-17 Barracuda ESG/Drupal/PingAM. Indiana reader failed outright. New: signals New Horizon (TX), VCHA/Sentara (VA); Tier 2 CNY Fertility, Gastroenterology & Hepatology of CNY, Gateway/PentaHealth; Tier 3 Dosher, Community Medical Center Falls City, RadNet, Managed Care Inc. Update: Valley Health Systems RHTP. peer outreach: yes (5 peers)."
+    },
+    {
+      "date": "2026-12-19",
+      "sources_checked": 24,
+      "sources_failed": [
+        "Indiana AG (state_lists.js: no 2026 PDF link on the AG page)"
+      ],
+      "items_new": 14,
+      "items_updated": 4,
+      "alert_sent": "yes",
+      "note": "OCR: 6 back-dated rows (newest still 11/18): Centro San Vicente (FQHC), Urologic Specialists OK, Renew Health, Albertsons new; Kern Medical, Prism totals. KEV 12-18 Mitel MiCollab/Acronis. Indiana reader failed again. New: FQHC Centro San Vicente (TX AG 34,062; Tier 3, 32.4; draft written, no email); signals DAP Health CTO, Mass League interim CEO; Tier 3: Now-Forward, Leafwell, Papa, Quest, Scripps, Trimera, Renew Health, Albertsons, AidKit. Updates: Kern, Prism, Santiam, Sound Inpatient. peer outreach: yes (2 peers)."
     }
   ],
   "items": [
@@ -2519,16 +2521,17 @@
       "state": "CA",
       "tier": 2,
       "status": "CONFIRMED (hospital notice letter, 2026-11)",
-      "affected_count": "286,645 total per Indiana AG filing 2026-11-16 (REPORTED via MedSecLedger); 428 Texans (TX AG 11/17)",
+      "affected_count": "286,645 (OCR portal 11/16); 428 Texans",
       "urls": [
         "https://www.turnto23.com/news/local-news/kern-medical-notifying-those-impacted-by-data-breach",
         "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
         "https://bakersfieldnow.com/news/local/kern-medical-reports-unauthorized-access-to-patient-information-offering-assistance-kern-county-california-hospital-breach-notification-healthcare",
         "https://openclassactions.com/news/data-breaches/kern-medical-data-breach.php",
-        "https://medsecledger.com/"
+        "https://medsecledger.com/",
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/kern-medical-data-breach-affects-286000-after-caller-posed-as-it/"
       ],
       "first_seen": "2026-11-17",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-19",
       "reported": true,
       "cause": "caller posing as Kern IT persuaded employee to change Microsoft 365 login security settings; files copied 2026-09-16 to 09-17 (REPORTED, OpenClassActions summary of CA AG letters)"
     },
@@ -2663,14 +2666,15 @@
       "state": "CA",
       "tier": 3,
       "status": "CONFIRMED (CA AG, reported 11/13/2026)",
-      "affected_count": "1,326,066 (Oregon DOJ filing 2026-11-17); 120,679 Texans; 16,307 Washingtonians",
+      "affected_count": "1,326,066 (OCR portal 11/14; OR DOJ); 120,679 Texans",
       "urls": [
         "https://oag.ca.gov/privacy/databreach/list",
         "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
-        "https://justice.oregon.gov/consumer/databreach/"
+        "https://justice.oregon.gov/consumer/databreach/",
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
       ],
       "first_seen": "2026-11-17",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-19",
       "reported": true
     },
     {
@@ -2996,12 +3000,12 @@
       "state": "OR",
       "tier": 3,
       "status": "CONFIRMED incident (Salem Health release 2026-10-30, per press); six proposed class actions REPORTED; Anubis claim REPORTED; safety-net status not verified",
-      "affected_count": "not disclosed (Anubis claims ~30,000 patient files, unverified)",
+      "affected_count": "104,707 Oregonians (OR DOJ 12-18)",
       "urls": [
         "https://www.canyonweekly.com/2026/11/19/patients-sue-after-data-breach-at-santiam-hospital/"
       ],
       "first_seen": "2026-11-20",
-      "last_updated": "2026-11-20",
+      "last_updated": "2026-12-19",
       "reported": true,
       "litigation": "six suits in Marion County Circuit Court, latest 2026-11-10 (REPORTED)"
     },
@@ -7761,12 +7765,14 @@
       "title": "Sound Inpatient Physicians (CA AG 12-15; breach 06/15/2026)",
       "status": "CONFIRMED (CA AG list)",
       "urls": [
-        "https://oag.ca.gov/privacy/databreach/list"
+        "https://oag.ca.gov/privacy/databreach/list",
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
       ],
       "type": "breach",
       "first_seen": "2026-12-16",
-      "last_updated": "2026-12-16",
-      "reported": true
+      "last_updated": "2026-12-19",
+      "reported": true,
+      "affected_count": "6,759 Texans (TX AG 12-18)"
     },
     {
       "id": "breach:accura-fms-ocr-2026-11",
@@ -8309,6 +8315,224 @@
       ],
       "first_seen": "2026-12-18",
       "last_updated": "2026-12-18",
+      "reported": true
+    },
+    {
+      "id": "breach:centro-san-vicente-2026-11",
+      "tier": 1,
+      "group": "FQHC",
+      "state": "TX",
+      "title": "Centro San Vicente — hacking/IT incident, 34,062 Texans",
+      "status": "CONFIRMED (TX AG 12-18; OCR portal 11/16)",
+      "affected_count": "34,062 Texans; 500 OCR placeholder",
+      "fqhc_verified": "H80CS00637",
+      "score": 32.4,
+      "score_tier": "Tier 3 — Developing",
+      "contact": {
+        "ceo": "Christina I. Paz, CEO",
+        "ceo_source": "990 FY2025-06; sanvicente.org",
+        "ceo_email": "not published",
+        "telephone": "915-859-7545",
+        "website": "https://www.sanvicente.org"
+      },
+      "outreach": "draft written (Prospects row 76); no published email",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+        "https://projects.propublica.org/nonprofits/organizations/742505561"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:urologic-specialists-of-oklahoma-ocr-2026-11",
+      "tier": 2,
+      "group": "Physician group",
+      "state": "OK",
+      "title": "Urologic Specialists of Oklahoma — 10,803",
+      "status": "CONFIRMED (OCR portal)",
+      "affected_count": "10,803",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:north-dallas-shared-ministries-now-forward-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "North Dallas Shared Ministries (Now-Forward) — 23,605 Texans",
+      "status": "CONFIRMED (TX AG)",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:leafwell-metabase-2026-08",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "FL",
+      "title": "Leafwell — Metabase; 441,079 OR, 9,200 TX",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/leafwell-inc-notifies-individuals-of-data-security-incident-302972065.html"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:papa-inc-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": null,
+      "title": "Papa, Inc. — 42,734 Oregonians",
+      "status": "CONFIRMED (OR DOJ, CA AG)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:quest-diagnostics-2026-10",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": null,
+      "title": "Quest Diagnostics (CA AG 12-18)",
+      "status": "CONFIRMED (CA AG)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:scripps-health-2026-08",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "CA",
+      "title": "Scripps Health (CA AG 12-17)",
+      "status": "CONFIRMED (CA AG)",
+      "urls": [
+        "https://oag.ca.gov/privacy/databreach/list"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:trimera-health-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "TX",
+      "title": "Trimera Health — 1,341 Texans",
+      "status": "CONFIRMED (TX AG)",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:renew-health-family-chiropractic-ocr-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "MI",
+      "title": "Renew Health Family Chiropractic — 3,047",
+      "status": "CONFIRMED (OCR portal)",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:albertsons-pharmacy-ocr-2026-11",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": "ID",
+      "title": "Albertsons pharmacy — 1,852",
+      "status": "CONFIRMED (OCR portal)",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:aidkit-rhysida-claim-2026-12",
+      "tier": 3,
+      "group": "Other healthcare",
+      "state": null,
+      "title": "AidKit — Rhysida claim, 38,704 applicants",
+      "status": "REPORTED",
+      "urls": [
+        "https://pulse.kalir.io/en/brief/rhysida-publica-datos-de-aidkit-salud-c0b90a5c"
+      ],
+      "type": "breach",
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-18-mitel-micollab-acronis",
+      "type": "kev",
+      "title": "CISA KEV 2026-12-18: Mitel MiCollab (8 CVEs), Acronis Backup (2)",
+      "status": "CONFIRMED (CISA KEV)",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "leadership:dap-health-chief-of-technology-2026-12",
+      "type": "leadership",
+      "state": "CA",
+      "title": "DAP Health — hiring Chief of Technology (HIPAA Security Officer)",
+      "status": "REPORTED (job posting)",
+      "urls": [
+        "https://emploive.com/jobs/11411937/chief-of-technology-dap-health"
+      ],
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "leadership:mass-league-interim-ceo-2026-12",
+      "type": "leadership",
+      "state": "MA",
+      "title": "Mass League — Liz Browne interim President & CEO from 2027-02-01",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.massleague.org/spotlight/liz-browne-named-interim-president-ceo/"
+      ],
+      "first_seen": "2026-12-19",
+      "last_updated": "2026-12-19",
       "reported": true
     }
   ],
