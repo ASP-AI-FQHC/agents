@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-20",
   "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-20",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 7,
-      "items_updated": 5,
-      "alert_sent": "yes",
-      "note": "OCR portal reader ran: newest still 2026-10-16. state_lists.js ran from 2026-11-17: DentaQuest, Boston Scientific, Takeda new; Valley Family OR 48,269; Prism OR 1,326,066. No new KEV. New FQHC: DotHouse Health settlement (outreach draft written). HC3/Maine/NH known gaps not fetched. Tracker sheet updated."
-    },
     {
       "date": "2026-11-21",
       "sources_checked": 24,
@@ -282,6 +273,17 @@
       "items_updated": 4,
       "alert_sent": "yes",
       "note": "OCR: 6 back-dated rows (newest still 11/18): Centro San Vicente (FQHC), Urologic Specialists OK, Renew Health, Albertsons new; Kern Medical, Prism totals. KEV 12-18 Mitel MiCollab/Acronis. Indiana reader failed again. New: FQHC Centro San Vicente (TX AG 34,062; Tier 3, 32.4; draft written, no email); signals DAP Health CTO, Mass League interim CEO; Tier 3: Now-Forward, Leafwell, Papa, Quest, Scripps, Trimera, Renew Health, Albertsons, AidKit. Updates: Kern, Prism, Santiam, Sound Inpatient. peer outreach: yes (0 peers; none on file for today's states)."
+    },
+    {
+      "date": "2026-12-20",
+      "sources_checked": 24,
+      "sources_failed": [
+        "Indiana AG (state_lists.js: no 2026 PDF link on the AG page)"
+      ],
+      "items_new": 4,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/18). No KEV additions. State lists: nothing new in healthcare. Indiana reader failed (3rd day). New Tier 3: Vimo exchange vendor (IL 63,126, NV ~41,000), 2027 Dataleaks batch 2, n0n batch, medtech claims. No FQHC items. peer outreach: no."
     }
   ],
   "items": [
@@ -8533,6 +8535,63 @@
       ],
       "first_seen": "2026-12-19",
       "last_updated": "2026-12-19",
+      "reported": true
+    },
+    {
+      "id": "breach:vimo-health-exchange-2026-12",
+      "state": "IL/NV",
+      "title": "Vimo (state health exchange vendor) — IL 63,126; NV about 41,000",
+      "status": "CONFIRMED (Vimo; state releases)",
+      "urls": [
+        "https://6abc.com/story/customer-data-2-state-health-exchanges-was-exposed-cyberattack-hit-tech-vendor/20178806/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "reported": true
+    },
+    {
+      "id": "breach:2027-dataleaks-batch-2-2026-12-16",
+      "title": "2027 Dataleaks claims: Careforth, Espire Dental, LifeSpace Communities",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "reported": true
+    },
+    {
+      "id": "breach:n0n-batch-2026-12-17",
+      "title": "n0n claims: CVS Health, Kinsa, Lehigh Valley CIL",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "reported": true
+    },
+    {
+      "id": "breach:medtech-data-claims-2026-12-17",
+      "title": "Claims: ABIOMED, IQVIA, Bioniq Health",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.promptit.com/intel/abiomed-the-gentlemen-ransomware/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
       "reported": true
     }
   ],
