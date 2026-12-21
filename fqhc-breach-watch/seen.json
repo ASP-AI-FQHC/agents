@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-21",
   "ocr_portal_last_date": "2026-11-18",
   "runs": [
-    {
-      "date": "2026-11-21",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 13,
-      "items_updated": 3,
-      "alert_sent": "yes",
-      "note": "First run with sales signals (30-day lookback). OCR portal newest still 2026-10-16. state_lists.js from 2026-11-18: nothing new in healthcare. KEV 11-20: vCenter, Cisco Expressway. Signals: 4 leadership, 4 initiatives, 0 open RFPs (Family Health Center MS RFP closed 11-20; Alabama PCA RFP closed 11-13). Full profiles: AAPHC, Third Street, DVCH, Union, FHC Laurel; pending: Mercy Care, CHDC, Wright Center. Memorial Community Health (NE) not an FQHC; skipped. HC3/Maine/NH known gaps not fetched."
-    },
     {
       "date": "2026-11-22",
       "sources_checked": 24,
@@ -284,6 +275,17 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/18). No KEV additions. State lists: nothing new in healthcare. Indiana reader failed (3rd day). New Tier 3: Vimo exchange vendor (IL 63,126, NV ~41,000), 2027 Dataleaks batch 2, n0n batch, medtech claims. No FQHC items. peer outreach: no."
+    },
+    {
+      "date": "2026-12-21",
+      "sources_checked": 24,
+      "sources_failed": [
+        "Indiana AG (state_lists.js: no 2026 PDF link on the AG page)"
+      ],
+      "items_new": 4,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/18). No KEV additions. State lists: nothing new in healthcare (TX/OR newest 12-18). Indiana reader failed (4th day). New: OhioHealth ~3M (REPORTED), CareCloud $4M settlement, OCR Central Kentucky Radiology $185k settlement, H.R. 2290 CHC funding passed Senate. No FQHC breach items. peer outreach: no (only KY Prospects peers have breach items)."
     }
   ],
   "items": [
@@ -8592,6 +8594,62 @@
       "group": "Other healthcare",
       "first_seen": "2026-12-20",
       "last_updated": "2026-12-20",
+      "reported": true
+    },
+    {
+      "id": "breach:ohiohealth-2026-12",
+      "title": "OhioHealth — ~3M, unauthorized access 2026-07-20 to 07-24",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.nbc4i.com/news/local-news/ohiohealth-data-breach-names-social-security-numbers-of-3-million-possibly-accessed/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "reported": true
+    },
+    {
+      "id": "breach:carecloud-2026-03-settlement",
+      "title": "CareCloud — $4M class action settlement (March 2026 AWS breach, ~3.8M)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.hipaajournal.com/carecloud-data-breach-settlement/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "reported": true
+    },
+    {
+      "id": "ocr:central-kentucky-radiology-settlement-2026-12",
+      "title": "OCR settlement: Central Kentucky Radiology $185,000 (ransomware; risk analysis)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.hhs.gov/press-room/hhs-ocr-settles-ransomware-investigation-of-central-kentucky-radiology-pllc.html"
+      ],
+      "type": "advisory",
+      "tier": 2,
+      "group": "Advisories",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "reported": true
+    },
+    {
+      "id": "policy:hr-2290-health-care-extenders-2026-12",
+      "title": "H.R. 2290 passed Senate 12-20; CHC funding through 2027-12-31 (awaiting signature)",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.nachc.org/nachc-applauds-the-passage-of-the-health-package-extending-community-health-center-funding-and-investing-in-behavioral-and-nutrition-services/"
+      ],
+      "type": "advisory",
+      "tier": 2,
+      "group": "Advisories",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
       "reported": true
     }
   ],
