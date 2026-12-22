@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-21",
-  "ocr_portal_last_date": "2026-11-18",
+  "last_run": "2026-12-22",
+  "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-11-22",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 1,
-      "items_updated": 3,
-      "alert_sent": "yes",
-      "note": "OCR portal newest still 2026-10-16. state_lists.js from 2026-11-19: nothing new in healthcare. No KEV additions since 11-21. New: DFW Fertility Associates ransomware claim (Tier 3, REPORTED). No new sales signals (NY RHTP $79M cybersecurity program names no FQHC; skipped). Completed pending profiles: Mercy Care, CHDC, Wright Center (score blank, no UDS 2025). HC3/Maine/NH known gaps not fetched."
-    },
     {
       "date": "2026-11-23",
       "sources_checked": 24,
@@ -286,6 +277,17 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/18). No KEV additions. State lists: nothing new in healthcare (TX/OR newest 12-18). Indiana reader failed (4th day). New: OhioHealth ~3M (REPORTED), CareCloud $4M settlement, OCR Central Kentucky Radiology $185k settlement, H.R. 2290 CHC funding passed Senate. No FQHC breach items. peer outreach: no (only KY Prospects peers have breach items)."
+    },
+    {
+      "date": "2026-12-22",
+      "sources_checked": 24,
+      "sources_failed": [
+        "Indiana AG (state_lists.js: no 2026 PDF link on the AG page)"
+      ],
+      "items_new": 5,
+      "items_updated": 3,
+      "alert_sent": "yes",
+      "note": "OCR: 1 new row (Behavioral Wellness Center at Girard, 11/25; portal newest moved to 11/25). No KEV additions. TX AG: Christ Clinic (not FQHC). Indiana reader failed (5th day). New FQHC signal: LCH Health $86k county IT security contract (Tier 4, score 32.7, draft in Prospects row 77). Updates: BACH second claim (Morpheus); CH&DC and Union $103k county Epic contracts. peer outreach: no."
     }
   ],
   "items": [
@@ -3246,7 +3248,7 @@
         "https://pachc.org/celebrating-the-alliance-and-epics-go-live/"
       ],
       "first_seen": "2026-11-21",
-      "last_updated": "2026-11-22",
+      "last_updated": "2026-12-22",
       "reported": true,
       "what": "Went live on Epic 2026-11-02 (Orchard model, shared with DVCH and Union Community Care)",
       "contact": {
@@ -3282,7 +3284,8 @@
           "No named IT, security or compliance officer on public sources (CONFIRMED) → HIPAA services",
           "Expenses exceeded revenue by about $0.7M in FY 2025 (CONFIRMED, 990) → value-focused, fixed-scope engagement more likely to land (SPECULATION) → Strategic Business Review"
         ]
-      }
+      },
+      "update_note": "Chester County $103,000 PHIG contract for EHR migration to Epic (agenda 2026-12-16; REPORTED, The Wright Report)"
     },
     {
       "id": "initiative:delaware-valley-community-health-epic-2026-11",
@@ -3342,7 +3345,7 @@
         "https://pachc.org/celebrating-the-alliance-and-epics-go-live/"
       ],
       "first_seen": "2026-11-21",
-      "last_updated": "2026-11-21",
+      "last_updated": "2026-12-22",
       "reported": true,
       "what": "Epic go-live through the Alliance (Orchard model); UDS 2025 listed athenaOne",
       "contact": {
@@ -3378,7 +3381,8 @@
           "26 sites incl. 8 school-based, 48,277 patients (CONFIRMED) → many endpoints and remote sites (SPECULATION) → Vulnerability Management",
           "No named security, privacy or compliance officer on its site (CONFIRMED) → HIPAA services"
         ]
-      }
+      },
+      "update_note": "Chester County $103,000 PHIG contract for EHR migration to Epic (agenda 2026-12-16; REPORTED, The Wright Report)"
     },
     {
       "id": "initiative:family-health-center-laurel-technology-modernization-2026-11",
@@ -7966,12 +7970,14 @@
       "urls": [
         "https://securlabs.org/ransomware/sector/healthcare",
         "https://projects.propublica.org/nonprofits/organizations/237255435",
-        "https://bach.health/annual-report-2025"
+        "https://bach.health/annual-report-2025",
+        "https://www.promptit.com/intel/bay-area-community-health-morpheus-ransomware/"
       ],
       "type": "breach",
       "first_seen": "2026-12-17",
-      "last_updated": "2026-12-17",
-      "reported": true
+      "last_updated": "2026-12-22",
+      "reported": true,
+      "update_note": "Second claim: Morpheus listed BACH 2026-12-22 (REPORTED, Prompt IT)"
     },
     {
       "id": "breach:privia-medical-group-va-ocr-2026-11",
@@ -8651,6 +8657,78 @@
       "first_seen": "2026-12-21",
       "last_updated": "2026-12-21",
       "reported": true
+    },
+    {
+      "id": "breach:behavioral-wellness-center-girard-2026-11",
+      "title": "The Behavioral Wellness Center at Girard (PA) — 501, OCR 11/25",
+      "status": "CONFIRMED (OCR portal)",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "reported": true
+    },
+    {
+      "id": "breach:christ-clinic-katy-2026-11",
+      "title": "Christ Clinic (Katy, TX) — 5,150 Texans",
+      "status": "CONFIRMED (TX AG)",
+      "urls": [
+        "https://theweatherreport.ai/incidents/2026-12-21-christ-clinic/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "reported": true
+    },
+    {
+      "id": "breach:casa-pacifica-dark-project-claim-2026-12",
+      "title": "Casa Pacifica (CA) — Dark Project claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.securityyy.com/en/incidents/1ld7cmq1qh"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "reported": true
+    },
+    {
+      "id": "breach:university-hospitals-cleveland-2026-10",
+      "title": "University Hospitals (Cleveland) — research server files taken",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/university-hospitals-says-cyber-incident-exposed-research-data/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "reported": true
+    },
+    {
+      "id": "funding:lch-health-it-security-chester-county-2026-12",
+      "title": "LCH Health and Community Services — $86k county IT security contract",
+      "status": "REPORTED",
+      "urls": [
+        "https://cwright.co/articles/chester-county-clinics-epic-health-records-it-security-federal-grant-contracts/"
+      ],
+      "type": "funding",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "reported": true,
+      "score": 32.7,
+      "score_tier": "Tier 4 — Monitor"
     }
   ],
   "signals_initialized": true
