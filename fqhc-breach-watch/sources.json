@@ -95,9 +95,9 @@
       "note": "Read with `node fqhc-breach-watch/state_lists.js <since>` (one run covers TX, OR, IN, WI). Script-filled table; current to within a day. Gives Texans affected and date published."
     },
     {
-      "url": "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/security-breaches/",
+      "url": "https://www.in.gov/attorneygeneral/resources",
       "kind": "state-ag-breach-list",
-      "note": "Read with `node fqhc-breach-watch/state_lists.js <since>` (one run covers TX, OR, IN, WI). Year-to-date PDF; gives Indiana residents and total affected, and breach date."
+      "note": "Read with `node fqhc-breach-watch/state_lists.js <since>` (one run covers TX, OR, IN, WI). Year-to-date PDF (\"DB Report YTD\" link on the Resources page since the late-2026 redesign; updated about monthly); gives Indiana residents and total affected, and breach date."
     },
     {
       "url": "https://www.hipaajournal.com/",

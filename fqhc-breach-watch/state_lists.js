@@ -17,7 +17,9 @@ const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 const SRC = {
   tx: 'https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage',
   or: 'https://justice.oregon.gov/consumer/DataBreach/',
-  in: 'https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/security-breaches/',
+  // Moved in the late-2026 site redesign: the old security-breaches page now returns "Page Not Found";
+  // the yearly "DB Report" PDFs are linked from the Resources page.
+  in: 'https://www.in.gov/attorneygeneral/resources',
   wi: 'https://datcp.wi.gov/Pages/Programs_Services/DataBreaches.aspx',
 };
 
