@@ -13,7 +13,13 @@
    "status": "sent",
    "drafted": "2026-12-10",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FQAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "followup": {
+    "status": "drafted",
+    "drafted": "2026-12-24",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQAAA",
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQAAA&exvsurl=1&viewmodel=ReadMessageItem"
+   }
   },
   {
    "order": 2,
@@ -22,7 +28,13 @@
    "status": "sent",
    "drafted": "2026-12-10",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FgAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "followup": {
+    "status": "drafted",
+    "drafted": "2026-12-24",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQQAA",
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQQAA&exvsurl=1&viewmodel=ReadMessageItem"
+   }
   },
   {
    "order": 3,
@@ -31,7 +43,13 @@
    "status": "sent",
    "drafted": "2026-12-10",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FwAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "followup": {
+    "status": "drafted",
+    "drafted": "2026-12-24",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQgAA",
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQgAA&exvsurl=1&viewmodel=ReadMessageItem"
+   }
   },
   {
    "order": 4,
@@ -50,7 +68,13 @@
    "status": "sent",
    "drafted": "2026-12-10",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDAQAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-10"
+   "sent": "2026-12-10",
+   "followup": {
+    "status": "drafted",
+    "drafted": "2026-12-24",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQwAA",
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQwAA&exvsurl=1&viewmodel=ReadMessageItem"
+   }
   },
   {
    "order": 6,
@@ -60,7 +84,13 @@
    "drafted": "2026-12-11",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAH-hVDEgAA",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDEgAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-11"
+   "sent": "2026-12-11",
+   "followup": {
+    "status": "drafted",
+    "drafted": "2026-12-24",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrRAAA",
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrRAAA&exvsurl=1&viewmodel=ReadMessageItem"
+   }
   },
   {
    "order": 7,
