@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Reads state attorney general breach lists that a plain page fetch cannot,
 // and prints rows reported on or after a date as JSON.
-// Usage: node fqhc-breach-watch/state_lists.js <since YYYY-MM-DD> [tx,or,in,wi]
+// Usage: node fqhc-breach-watch/state_lists.js <since YYYY-MM-DD> [tx,or,wi,in]
 //   tx  Texas AG      (script-filled table; headless Chromium)
 //   or  Oregon DOJ    (HTML table)
-//   in  Indiana AG    (year-to-date PDF linked from the AG page; needs pdftotext)
+//   in  Indiana AG    (year-to-date PDF linked from the AG page; needs pdftotext)  (default off: AG removed the list 2026-12; pass "in" to try it)
 //   wi  Wisconsin DATCP (text blocks, current calendar year)
 // Each row: { source, entity, reported, breach_dates, state_residents, total, extra }
 // A source that fails is listed under "failed" and the others still print.
@@ -93,8 +93,8 @@ function wisconsin() {
 
 (async () => {
   const since = process.argv[2];
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(since || '')) { console.error('usage: state_lists.js <since YYYY-MM-DD> [tx,or,in,wi]'); process.exit(2); }
-  const want = (process.argv[3] || 'tx,or,in,wi').split(',');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(since || '')) { console.error('usage: state_lists.js <since YYYY-MM-DD> [tx,or,wi,in]'); process.exit(2); }
+  const want = (process.argv[3] || 'tx,or,wi').split(',');
   const readers = { tx: texas, or: oregon, in: indiana, wi: wisconsin };
   const out = { since, fetched_at: new Date().toISOString(), newest: {}, failed: {}, rows: [] };
   for (const k of want) {

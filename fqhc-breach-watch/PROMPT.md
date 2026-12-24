@@ -183,7 +183,7 @@ finish it on a later run.
    the newest submission date seen. Portal listings lag submission by weeks;
    that is normal. Only if the script fails, use the `web_search_fallback`
    queries and mark OCR-derived facts "portal not directly verified".
-   **State lists (TX, OR, IN, WI):** run
+   **State lists (TX, OR, WI):** run
    `node fqhc-breach-watch/state_lists.js <lookback start, YYYY-MM-DD>`
    once. It prints every filing reported since that date. Check each
    healthcare-looking entity for FQHC status against the HRSA site list,
