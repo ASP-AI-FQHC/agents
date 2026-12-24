@@ -235,6 +235,14 @@
    "replies": 0,
    "removals": 0,
    "note": "Runs held Dec 16-22 because send approvals in this session went unanswered. Guy sent the five Dec 15 drafts himself on 2026-12-21 (~10:32 AM CT). Greater Family Health, Marana and Third Street (Dec 14 drafts) remain unsent in Outlook Drafts. NorthShore and Erie sent 2026-12-14 (Erie auto-reply only). No new drafts or follow-ups created; follow-ups for orders 1-3, 5, 6 are due."
+  },
+  {
+   "date": "2026-12-24",
+   "drafted": 5,
+   "sent_detected": 0,
+   "replies": 0,
+   "removals": 0,
+   "note": "5 Email 2 reply drafts created (orders 1,2,3,5,6) and readdressed to recipients; send refused because reply drafts carry Guy's signature logo as an inline attachment. Left for Guy to send from Outlook. No Email 1s (daily limit used). Summary sent to Guy."
   }
  ],
  "followup_business_days": 7,
