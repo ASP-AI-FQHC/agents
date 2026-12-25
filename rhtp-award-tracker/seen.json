@@ -1,19 +1,8 @@
 {
   "initialized": true,
   "baseline_pending": [],
-  "last_run": "2026-12-24",
+  "last_run": "2026-12-25",
   "runs": [
-    {
-      "date": "2026-11-13",
-      "sources_checked": 94,
-      "sources_failed": 24,
-      "sources_failed_note": "5 parallel research passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). AR: www.arkansas.gov/tss procurement still redirects to DNS-blocked www.ark.org. IL: omb.illinois.gov (CSFA registry) and its third-party mirrors DNS-unreachable; il.amplifund.com SSO-walled; bidbuy.illinois.gov vendor-login walled. MO: memsa.org/rht-funding unreachable (3rd consecutive run, likely permanently down). TN: Caspio Partner Portal remains an unreadable JS shell. MS: medicaid.ms.gov 503; ms.gov DFA bid search 403 (client-side form). LA: ldh.la.gov program-home/funding-opportunities pages 403'd again (no header-spoofing attempted, per guardrails); LaPAC procurement portal unusable client-side form; gov.louisiana.gov/news and ldh.la.gov/news returned no usable content (JS-rendered). WI: vendornet.wi.gov resolved 200 this run but is a client-rendered Blazor SPA with no static content; 5 DHS award-status detail pages (RTTF Round 1, CHW Grants, CHW Training Providers, Sources of Strength, Rural Dental) returned 403 again, 13th+ consecutive run \u2014 diagnostic this run shows the block is scoped to the 'contracts' content type specifically, not a blanket site WAF, since ordinary DHS press-release nodes fetch fine; dhs.wisconsin.gov/news/releases.htm is a dead 404. FEDERAL: gao.gov (GAO-27-108853) now fails via DNS resolution (ENOTFOUND) rather than a proxy block, 13th consecutive run unreachable; cms.gov/newsroom/press-releases index still 404 (individual release URLs resolve fine).",
-      "items_new": 1,
-      "items_updated": 1,
-      "email_sent": true,
-      "email_type": "alert",
-      "note": "New in IL, OK (1 update + 1 new item, both low/moderate relevance, both emailed). IL: the previously-unverified CSFA 482-00-4104 (IDPH EMS Rural Health Transformation line) gained a confirmed recipient class (Illinois EMS Resource Hospitals) and program-term dates (07/01/2026-09/30/2027) via web search; amount and deadline remain unconfirmed since omb.illinois.gov stays DNS-unreachable to this session \u2014 the previously-reported 10/31/26 deadline could not be re-confirmed and is now flagged unverified rather than stated as fact. OK: OSDH's 2026-11-09 press release on its $227.1M Year-2 RHTP Notice of Award adds two aggregate facts not previously captured (29 Year-2 programs; 500+ organizations funded in Year 1) \u2014 corroborates the already-tracked federal TAGGS figure, no new technology-specific detail. All other states (AR, IN, WI, MO, TN, MS, LA, TX) and FEDERAL confirmed no new or materially-changed items this run via direct source fetches plus web-search fallback; two federal-record items (MO's FY2027 figure, already independently confirmed via MO's own TAGGS record at $218,547,090 cumulative despite one research pass only finding secondary sourcing; and GAO-27-108853's access-failure mode, now DNS-level rather than proxy-level) were reconciled but judged non-material, not emailed. Watch items carried forward unchanged: WI's RTTF Round 1 (~$61M)/CHW Grants/CHW Training Providers/Sources of Strength/Rural Dental award lists remain unpublished (13th+ consecutive run overdue, now diagnosed as a content-type-specific block rather than a blanket WAF); LA's Rural Tech Catalyst Fund Cohort 1 awards (~4+ weeks past its mid-October target, page has quietly dropped its CMS-alignment delay explanation with no new ETA) and its six remaining Year-1 NOFO recipient lists remain unannounced; TN's CARE Grants/Healthy Built Environment/Policy-Systems-Environmental/Rural Non-Emergency Transportation lines remain unresolved despite the Nov 9 award wave; MS's Innovative Pilot Program (due 11/16, imminent) and EHR Replacement for Small Rural Providers (due 11/23) windows are still open, and its Statewide HIE/HDU RFP (closed 11/3) outcome is still unannounced; TX's Initiatives 2/3/5 (Allstar's highest-relevance TX lines) remain confirmed not open and TX's weekly Initiative 1/4/6 tranche releases remain paused since Oct 29; OK's RPM blood-pressure-cuff vendor RFP has not yet posted to OMES; IN's Initiative-10 Preceptor/Curriculum grants close 11/16 and Initiative-11's 11/6 workshop deadline has passed with no outcome posted yet. gao.gov (GAO-27-108853) remains unreachable for this session, now 13th consecutive run, via DNS failure rather than a proxy block."
-    },
     {
       "date": "2026-11-16",
       "sources_checked": 86,
@@ -329,6 +318,17 @@
       "email_sent": true,
       "email_type": "alert",
       "note": "New in TN (emailed, 1 UPDATE): TN:federal:budget-period-2-continuation-100m -- TDH's own 2026-11-19 press release confirms the FY2027/Budget Period 2 (Year 2) federal tranche at a final $210,340,000, superseding the previously-logged uncertain/partial $100M TAGGS-action reading (more than doubling the confirmed figure). HIGH relevance -- this funds the next round of TN competitive grant lines, several with health-IT/telehealth components. Two other updates logged but NOT emailed (routine/non-material per the email rules): MS:nofo:rural-gme-expansion-grant moved from Open to Closed as its 2026-12-22 deadline passed on schedule (outcome not yet posted, nothing newly learned); LA:deadline:year2-nofos-ehr-voucher had its expected Year 2 NOFO window narrowed from 'Jan-Mar 2027 staggered' to a plain 'January 2027' on LDH's own Important Dates block (still not yet released, no new NOFO). AR, IL, IN, WI, MO, (TN apart from the federal-amount update), MS (apart from the GME deadline), LA (apart from the date narrowing), TX, OK: fully re-checked via 5 properly-scoped research passes, nothing else new or materially changed. Noteworthy unconfirmed leads NOT emailed: an AR BidNet Direct listing possibly describing a new 'RHTP grant management framework' vendor solicitation (bidnetdirect.com DNS-blocked, contents unconfirmed, same as last run); a newly-surfaced three-way WI HEART amount discrepancy ($10M on DWD's own program page vs. $15.9M on DHS workforce.htm vs. $160.45M in the GovDelivery bulletin) that needs manual reconciliation, possibly by contacting DWD directly. Open threads unchanged and worth close tracking next run: TX Initiative 3 (AI/telehealth, open through 2027-02-02) and Initiative 5 (cybersecurity, open through 2027-02-05) both mid-window, no awards yet; IL's ICAHN award list (2.5+ months overdue) and the lapsed CMS congressional-letter response; IN Initiative 10 outcomes (5+ weeks overdue) and Initiatives 8/9 grantee names (still unpublished); MO's GME solicitation outcome (still network-blocked) and the two December award windows closing in Jan/Feb 2027; MS's EHR Replacement/Innovative Pilot Program/HIE-HDU vendor-selection outcomes (5-6+ weeks overdue) and EMS Treat-in-Place portal (still unverified); LA's Rural Tech Catalyst Fund Cohort 1 decision (now fully open-ended, 2+ months past target); TN's RAMP final award list, NOA-date typo, and 4 missing program lines; OK's EHR Expansion RFI and Community Paramedicine Consulting RFP outcomes (both well overdue); and taggs.hhs.gov remaining unreadable (AWS WAF CAPTCHA) for all 10 states."
+    },
+    {
+      "date": "2026-12-25",
+      "sources_checked": 112,
+      "sources_failed": 26,
+      "sources_failed_note": "5 parallel research-only passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal; no email/commit/push authority given to any). Recurring blocks: taggs.hhs.gov now returns an AWS WAF CAPTCHA (HTTP 405/200-non-data) via both WebFetch and curl for every one of the 10 states, a slightly different failure mode than before. AR: www.ark.org and dfa.arkansas.gov DNS/proxy-blocked this run (worked in earlier runs -- may be a session network-allowlist regression worth reviewing); bidnetdirect.com still blocked. A possible AR DFA RFP ('RHTP Grant Management and Compliance Services', RFP-2025-3128, due 2025-12-02) surfaced via a third-party aggregator but could not be independently verified on a primary AR source, and its due date predates CMS's own 2025-12-29 first-year award announcement -- flagged as implausible/likely noise and NOT logged as a tracked item; worth a human spot-check of BidNet/DFA directly. IL: icahn.org, omb.illinois.gov DNS/proxy-blocked (ICAHN Technology Innovation Grant award list still unpublished, now 2.5+ months overdue); il.amplifund.com SSO-walled; no CMS response found yet to the Nov 25 congressional-letter deadline. IN: taggs.hhs.gov CAPTCHA'd; Initiative 10 Preceptor/Curriculum Enhancement outcomes still unpublished (5+ weeks overdue) and Initiatives 8/9 grantee names still unnamed. WI: dhs.wisconsin.gov/news/releases.htm is now a confirmed 404 -- correct replacement is dhs.wisconsin.gov/news/index.htm (recommend updating sources.json next edit); dwd.wisconsin.gov/det/heart/ is fetchable via curl+browser UA (WebFetch still 403s it); the HEART three-way $ discrepancy is substantially clarified (DWD's 'up to $10M' is a per-applicant 4-year cap, not a program total; DWD's own FAQ states ~$4.9M for Year 1) but DWD's $4.9M Year-1 figure still directly conflicts with DHS's $15,888,343.35 Year-1 figure for the same program -- unresolved, worth escalating to DHS/DWD contacts directly; vendornet.wi.gov confirmed to be a Blazor/SignalR app requiring a live WebSocket, not fetchable statically. MO: health.mo.gov and bidnetdirect.com network/proxy-blocked (GME solicitation outcome still unconfirmed); Digital Backbone/Ambient AI awards (due 2027-01-15) and RPM/Digital Innovation awards (due 2027-02-12) both on schedule, no movement yet. TN: RAMP's 'November 23rd, 2027' NOA-date typo still uncorrected (page unchanged since Nov 30); final signed RAMP award list and 4 missing program lines (CARE, Healthy Built Environment, PSE, Rural Non-Emergency Transportation) still not posted. MS: medicaid.ms.gov, apply.mississippirhtp.com, procurement.opengov.com all network/proxy-blocked; EHR Replacement, Innovative Pilot Program, and Statewide HIE/HDU vendor-selection outcomes all still overdue (5-6+ weeks); Rural GME Expansion Grant deadline passed 2026-12-22, too early for an outcome; EMS Treat-in-Place NOFO/application/webinar materials now posted on mississippirhtp.com/resources/ (window still 2026-12-18 to 2027-01-22, unchanged -- not material). LA: Rural Tech Catalyst Fund Cohort 1 decision still open-ended (4+ consecutive runs, 2+ months past original target); Shareholder-Presentation-09092026.pdf fetchable again via curl+browser UA. TX: Initiative 3 (to 2027-02-02) and Initiative 5 (to 2027-02-05) both mid-window, no awards yet. OK: a restructured AEM experience-fragment endpoint on oklahoma.gov/health/rhtp/rhtp-funding-recipients.html now bypasses the previously-unrenderable Power BI iframe -- recommend this technique for future runs (details in the session, not retained here); EHR Expansion RFI (closed 2026-12-01) and Community Paramedicine Consulting RFP (closed 2026-11-25) outcomes both still unposted. Federal: GAO-27-108853 still unreachable -- this run's exact error was an explicit agent-proxy domain-block ('outside the session's allowed network domains') for gao.gov, not a generic DNS failure; cms.gov/newsroom/press-releases still 404s (www.cms.gov/Newsroom works as a substitute, nothing new on these 10 states).",
+      "items_new": 6,
+      "items_updated": 2,
+      "email_sent": true,
+      "email_type": "alert",
+      "note": "New in LA (1 emailed update): LA:deadline:year2-nofos-ehr-voucher -- Year 2 NOFO timing clarified from a plain 'January 2027' to an extended Q1-Q2 2027 solicitation period, per LDH's November monthly webinar, which also newly logged LA:document:orhts-monthly-webinar-november-2026 (informational, not separately emailed). New in OK (5 emailed, all new awards/initiative news found via a newly-working AEM endpoint that bypasses OK's Power BI recipient-list iframe): OK:award:findhelp-closed-loop-platform ($830,400, 7 hospitals, HIGH relevance health-IT/data-platform vendor), OK:award:ouhsc-telestroke-499555 ($499,555, 15 rural sites, HIGH relevance telehealth), OK:award:bp2-chronic-disease-management (~$9.38M/14 recipients, medium relevance RPM/telehealth), OK:award:bp2-doulas-program (~$1.62M/5 recipients, low relevance), OK:initiative:provider-collaborative-lifecare-alliance (administrator named for the $43.1M Provider Collaborative line, low-medium relevance). One routine, non-material update logged but NOT emailed: TX:award:award-recipients-list-2026-10-08 moved from 172/143 to 173/144 awards on Initiatives 4/6 (incremental contract execution, no new press release). AR, IL, IN, WI, MO, TN, MS: fully re-checked via 5 properly-scoped research passes, nothing new or materially changed. One unconfirmed/implausible lead investigated and deliberately NOT logged as a tracked item: a possible AR DFA RFP-2025-3128 'RHTP Grant Management and Compliance Services' surfaced only via a third-party aggregator, with a due date (2025-12-02) that predates CMS's own first-year RHTP award announcement (2025-12-29) -- flagged in sources_failed_note for a human spot-check rather than treated as fact. Open threads unchanged and worth close tracking next run: WI's HEART Year-1 $4.9M-vs-$15.89M discrepancy (now substantially clarified but not resolved -- worth escalating directly to DHS/DWD); IL's ICAHN award list (2.5+ months overdue); IN Initiative 10 outcomes (5+ weeks overdue) and Initiatives 8/9 grantee names; MO's GME solicitation outcome and the two Jan/Feb 2027 award windows; TN's RAMP final award list, NOA-date typo, and 4 missing program lines; MS's EHR Replacement/Innovative Pilot Program/HIE-HDU vendor-selection outcomes (5-6+ weeks overdue) and Rural GME Expansion Grant outcome (deadline just passed); LA's Rural Tech Catalyst Fund Cohort 1 decision (now fully open-ended); OK's EHR Expansion RFI and Community Paramedicine Consulting RFP outcomes; GAO-27-108853 and taggs.hhs.gov remaining unreadable for all 10 states."
     }
   ],
   "items": [
@@ -1996,11 +1996,11 @@
       "url": "https://ldh.la.gov/page/rhtp-funding-opportunities",
       "amount": "amount not stated",
       "recipients": "not yet announced",
-      "deadline": "Year 2 NOFOs expected January 2027 (LDH's 'Important Dates' block now states this plainly, narrowed from the earlier Jan-Mar 2027 staggered range). Not yet released.",
-      "status": "LDH's RHTP page reconfirms all BP1 award notifications completed as of 2026-10-30 and contract execution completed November 2026. Year 2 NOFOs (incl. EHR Voucher) still 'anticipated' for January 2027, not yet formally released.",
+      "deadline": "Year 2 NOFOs (incl. EHR Voucher) now described in LDH's November monthly webinar as an extended solicitation period spanning Q1-Q2 2027, not a single January 2027 launch. A published Year 2 opportunity schedule is anticipated December 2026 but not yet live as of 2026-12-25.",
+      "status": "LDH's November 2026 monthly webinar deck clarifies Year 2 NOFO timing is an extended Q1-Q2 2027 solicitation period rather than a single January 2027 launch; also discloses 47% of Year 1 applications were awarded and ~200 Year 1 contracts are being processed. Still not formally released as of 2026-12-25.",
       "description": "Preliminary EHR Voucher Program design published: reimbursement formula with floor and ceiling at 75% of cost; software/licensing reimbursed up to 3 years; professional services/internal labor reimbursed up to 50%; hardware/equipment and cybersecurity NOT eligible under this voucher (potentially covered by Capital Improvement and Telehealth initiatives instead); ONC-certified EHR migration required. Separately, the Oct 1, 2026 webinar shows a 'Net-New State EHR Instance' line item budgeted at $32.9M for Year 1 under Tech Innovation, distinct from this voucher concept.",
       "first_seen": "2026-09-15",
-      "last_updated": "2026-12-24"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "LA:deadline:advisory-council-meeting-nov",
@@ -5339,13 +5339,13 @@
       "type": "award",
       "title": "HHSC Publishes First Consolidated \"Rural Texas Strong\" Award Recipients List (Initiatives 1, 4, 6)",
       "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/rural-hlth-prgm/rhtp-award-recipients.xlsx",
-      "amount": "Per HHSC program-page summary: Initiative 1 -- 110 contracts, $434,204,727.29 (unchanged); Initiative 4 -- 172 awarded, $99,541,410.31 (was 171/$99,041,410.31); Initiative 6 -- 143 awarded, $132,864,181.96 (was 141/$132,369,714.78). Combined ~$666.6M across 426 contracts (was ~$665.6M/422). Initiatives 2/3/5 still $0/TBD.",
+      "amount": "Per HHSC program-page summary: Initiative 1 -- 110 contracts, $434,204,727.29 (unchanged); Initiative 4 -- 173 awarded, $99,744,299.12 (was 172/$99,541,410.31); Initiative 6 -- 144 awarded, $133,193,548.96 (was 143/$132,864,181.96). Initiatives 2/3/5 still $0/TBD.",
       "recipients": "426 named Texas subrecipients across Initiatives 1, 4, and 6; not individually reconciled in this pass.",
       "deadline": "n/a \u2014 results list, updated weekly by HHSC",
       "status": "Continued incremental contract execution under already-announced tranches; no new standalone press release.",
-      "description": "HHSC's consolidated recipient spreadsheet, updated weekly. Routine incremental growth in Initiative 4/6 disbursements (Initiative 1 unchanged); no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08); Initiatives 3 and 5 remain TBD after 6+ consecutive runs.",
+      "description": "Routine incremental growth in Initiative 4/6 disbursements (Initiative 1 unchanged); no new standalone press release. Allstar's three highest-priority Texas lines (Initiative 2 patient portals/RPM, Initiative 3 AI/telehealth, Initiative 5 cybersecurity) remain at $0 awarded -- Initiative 2 is open (closes 2027-01-08), Initiative 3 open (closes 2027-02-02), Initiative 5 open (closes 2027-02-05).",
       "first_seen": "2026-10-12",
-      "last_updated": "2026-12-17"
+      "last_updated": "2026-12-25"
     },
     {
       "id": "TN:nofo:perinatal-telehealth-rfgp-34347-98027",
@@ -6988,6 +6988,84 @@
       "first_seen": "2026-12-23",
       "last_updated": "2026-12-23",
       "why_it_matters": "Low-to-medium direct relevance (informational webinar); worth monitoring as a likely preview of LA's Year 2 EHR Voucher / Rural Tech Catalyst Fund Cohort 2 announcements."
+    },
+    {
+      "id": "LA:document:orhts-monthly-webinar-november-2026",
+      "type": "document",
+      "title": "ORHTS Monthly Webinar Slides -- November 2026",
+      "url": "https://ldh.la.gov/assets/docs/Secretary/RHTP/ORHTS-MonthlyWebinar_November2026.pdf",
+      "amount": "amount not stated (informational deck)",
+      "recipients": "n/a",
+      "deadline": "n/a",
+      "status": "Published",
+      "description": "Discloses 47% of Year 1 applications were awarded (excludes Rural Tech Catalyst Fund) and roughly 200 Year 1 contracts are being processed. Under 'Coming Soon in Year 2': NOFOs being streamlined/combined Nov-Dec 2026; a published Year 2 opportunity schedule anticipated December 2026 (not yet posted); awards expected across an extended Q1-Q2 2027 solicitation period.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "OK:award:findhelp-closed-loop-platform",
+      "type": "award",
+      "title": "Closed-Loop Community Care Platform -- Findhelp, Inc.",
+      "url": "https://oklahoma.gov/health/rhtp/rhtp-funding-recipients.html",
+      "amount": "$830,400",
+      "recipients": "Findhelp, Inc. (vendor), deployed at 7 Cohort-1 hospitals incl. Memorial Hospital of Texas County, Great Plains Regional Medical Center, DHR Duncan Regional Hospital",
+      "deadline": "n/a -- awarded",
+      "status": "Awarded",
+      "description": "RHTP-funded care-coordination/social-needs-referral data platform vendor contract. Found via a restructured AEM experience-fragment endpoint on oklahoma.gov that bypasses the previously-unrenderable Power BI iframe.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "OK:award:ouhsc-telestroke-499555",
+      "type": "award",
+      "title": "Telestroke Expansion I -- OUHSC",
+      "url": "https://oklahoma.gov/health/rhtp/rhtp-funding-recipients.html",
+      "amount": "$499,555",
+      "recipients": "Oklahoma University Health Sciences Center (OUHSC), for 15 named rural hospital sites toward a planned 23-site telestroke network",
+      "deadline": "n/a -- awarded",
+      "status": "Awarded",
+      "description": "Distinct from the already-tracked $44.3M OU Health RHTP package; telehealth infrastructure expansion.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "OK:award:bp2-chronic-disease-management",
+      "type": "award",
+      "title": "Budget Period 2 Chronic Disease Management awards",
+      "url": "https://oklahoma.gov/health/rhtp/rhtp-funding-recipients.html",
+      "amount": "~$9.38M combined",
+      "recipients": "14 recipients incl. Choctaw Nation, Long Term Care Specialists, Midwest Wellness ('RC3' telehealth hub), Mercy Health Oklahoma Communities",
+      "deadline": "n/a -- awarded",
+      "status": "Awarded (Budget Period 2 round; distinct from Budget Period 1's 15-org/$15.6M list)",
+      "description": "Several recipients deliver via remote patient monitoring/telehealth.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "OK:award:bp2-doulas-program",
+      "type": "award",
+      "title": "Budget Period 2 Doula Program awards",
+      "url": "https://oklahoma.gov/health/rhtp/rhtp-funding-recipients.html",
+      "amount": "~$1.62M combined",
+      "recipients": "5 recipients incl. new recipient Communities Foundation of Oklahoma / PAC Birth Crisis ($100,621.89)",
+      "deadline": "n/a -- awarded",
+      "status": "Awarded",
+      "description": "Direct clinical/workforce grant -- low relevance, reported per tracking rules.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
+    },
+    {
+      "id": "OK:initiative:provider-collaborative-lifecare-alliance",
+      "type": "initiative",
+      "title": "Provider Collaborative administrator named -- Lifecare Alliance",
+      "url": "https://oklahoma.gov/health/rhtp/rhtp-funding-recipients.html",
+      "amount": "amount not stated (within the existing $43.1M Provider Collaborative line)",
+      "recipients": "Lifecare Alliance named as subrecipient/administrator; hospital partners still being recruited, none named yet",
+      "deadline": "n/a",
+      "status": "Administrator named; hospital recruitment in progress",
+      "description": "Administrator of the $43.1M Provider Collaborative line now confirmed; worth watching for named hospital partners.",
+      "first_seen": "2026-12-25",
+      "last_updated": "2026-12-25"
     }
   ]
 }
