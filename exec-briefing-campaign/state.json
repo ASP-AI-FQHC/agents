@@ -243,6 +243,14 @@
    "replies": 0,
    "removals": 0,
    "note": "5 Email 2 reply drafts created (orders 1,2,3,5,6) and readdressed to recipients; send refused because reply drafts carry Guy's signature logo as an inline attachment. Left for Guy to send from Outlook. No Email 1s (daily limit used). Summary sent to Guy."
+  },
+  {
+   "date": "2026-12-25",
+   "drafted": 0,
+   "sent_detected": 0,
+   "replies": 0,
+   "removals": 0,
+   "note": "Held: Christmas Day. No outreach to recipients. No replies or manual sends since Dec 24. 8 drafts still in Outlook (3 Email 1 from Dec 14, 5 Email 2 from Dec 24 blocked by signature-logo attachment)."
   }
  ],
  "followup_business_days": 7,
