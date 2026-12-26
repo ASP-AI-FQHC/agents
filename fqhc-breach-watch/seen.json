@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-25",
+  "last_run": "2026-12-26",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-11-26",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 3,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "OCR portal newest still 2026-10-16. state_lists.js from 2026-11-23: TX AG Integrated Pain Associates (Tier 2, 30,422 Texans), Ryan Sanders Baseball (Tier 3). KEV 11-25: Mitel MiCollab x5, Juniper SSR (reported). No new FQHC breaches or sales signals (Cook County Health Epic selection rejected: not an FQHC). Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health. HC3/Maine/NH known gaps not fetched."
-    },
     {
       "date": "2026-11-27",
       "sources_checked": 24,
@@ -290,6 +281,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-23. State lists (TX, OR, WI): nothing new since 12-21. New FQHC: Access Health Louisiana Booba claim (Tier 1, score 61.7, Prospects row 78, outreach held). New: Eye Associates claim, Community Resource Project claim, Redwire/N0n batch. Update: University Hospitals Rhysida claim + consolidated suits. Indiana list still dropped on main (fdf282e); fix awaiting Guy on claude/fix-indiana-reader. peer outreach: no."
+    },
+    {
+      "date": "2026-12-26",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 2,
+      "items_updated": 2,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-23. State lists (TX, OR, WI): nothing new since 12-21. New: PCHS (WA FQHC) CIO/HIPAA Security Officer posting (profile pending); Gentlemen/Rhysida claims batch. Updates: Access Health Louisiana exposure signals (leaked passwords, exposed NagiosXI login); Orlando Health cyberattack confirmed + suits. Indiana fix still awaiting Guy. peer outreach: yes (0 peers; no LA peers on Prospects)."
     }
   ],
   "items": [
@@ -6930,13 +6930,14 @@
       "posted": "claim 2026-11-19",
       "urls": [
         "https://blog.haveibeenransom.com/post/orlando-health-odu-dfw-fertility-pending-to-leaked-d84db120c7c9",
-        "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks"
+        "https://www.healthcareitnews.com/news/cybersecurity-roundup-advancedmd-wellsky-and-orlando-health-deal-attacks",
+        "https://321daily.com/news/orlando-health-confirms-cyberattack-outage-lawsuits-vortex-data-claim-melbourne-hospital"
       ],
       "type": "breach",
       "first_seen": "2026-12-11",
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-26",
       "reported": true,
-      "update_note": "Cyber event disrupting IT systems and phones announced 2026-12-21; some surgeries postponed (REPORTED)"
+      "update_note": "Cyberattack confirmed 2026-12-24 (\"Artex\" AI-enabled hacking tool); 2+ proposed class actions (REPORTED)"
     },
     {
       "id": "breach:labcorp-inception-claim-2026-12",
@@ -8925,13 +8926,14 @@
       "title": "Access Health Louisiana — Booba Project claim (95 GB claimed)",
       "status": "REPORTED",
       "urls": [
-        "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA=="
+        "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA==",
+        "https://qpulse.quasarcybertech.com/news/11677/booba-project-ransomware-group-claims-data-theft-from-access-health-louisiana"
       ],
       "type": "breach",
       "tier": 1,
       "group": "FQHC",
       "first_seen": "2026-12-25",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "reported": true,
       "state": "LA",
       "fqhc_verified": "H80CS00867",
@@ -8944,7 +8946,8 @@
         "telephone": "(504) 575-3700",
         "website": "https://accesshealthla.org"
       },
-      "outreach": "held: claim only, under 14 days"
+      "outreach": "held: claim only, under 14 days",
+      "update_note": "Exposure signals (REPORTED, QPulse/Hudson Rock): infostealer infections, 293 leaked passwords (102 critical), internet-facing web client portal and NagiosXI login"
     },
     {
       "id": "breach:eye-associates-booba-claim-2026-12",
@@ -8986,6 +8989,34 @@
       "group": "Other healthcare",
       "first_seen": "2026-12-25",
       "last_updated": "2026-12-25",
+      "reported": true
+    },
+    {
+      "id": "breach:gentlemen-rhysida-claims-2026-12-25",
+      "title": "Claims 12-25: Millennium Smiles, Parkside Management Services (The Gentlemen); Ventec Life Systems (Rhysida)",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "reported": true
+    },
+    {
+      "id": "leadership:peninsula-community-health-services-cio-2026-12",
+      "title": "Peninsula Community Health Services (WA FQHC) — hiring CIO / HIPAA Security Officer",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.jobleads.com/us/job/chief-information-officer--bremerton--ea1ae4dbcd4e5d8019cfb8703eda86d32"
+      ],
+      "type": "leadership",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2026-12-26",
+      "last_updated": "2026-12-26",
       "reported": true
     }
   ],
