@@ -193,6 +193,24 @@
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BJgAA&exvsurl=1&viewmodel=ReadMessageItem",
    "sent": "2026-12-21",
    "sent_by": "Guy (manually from Outlook Drafts)"
+  },
+  {
+   "order": 17,
+   "email": "kevin@kaniksuhealthservices.org",
+   "organization": "Kaniksu Community Health",
+   "status": "drafted",
+   "drafted": "2026-12-28",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIR6QilgAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilgAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "order": 18,
+   "email": "lorena.torres@csmpr.org",
+   "organization": "CSM Hatillo",
+   "status": "drafted",
+   "drafted": "2026-12-28",
+   "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIR6QilwAA",
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilwAA&exvsurl=1&viewmodel=ReadMessageItem"
   }
  ],
  "suppressed": [
