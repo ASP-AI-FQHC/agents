@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-27",
+  "last_run": "2026-12-28",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-11-28",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 7,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "OCR portal advanced: newest 2026-10-30 (6 new rows). Tier 1 Valley Health Team (CA) 178,202 with full profile; Tier 2 BASS Medical Group; Tier 3 HCA (BA), Brightmoor Hospice, Smart Vision, Gibson Area Hospital (own notice 10-30). No new state filings since 11-25. KEV 11-27 (GeoServer, Drupal) not FQHC-relevant. No new sales signals. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps not fetched."
-    },
     {
       "date": "2026-11-29",
       "sources_checked": 24,
@@ -290,6 +281,15 @@
       "items_updated": 2,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-23. State lists (TX, OR, WI): nothing new since 12-21. New: Texas HHSC Rural Cyber Protection RFA (due 2027-02-05); Christ Community (TN) new CCO; Redwire 12-26 claims batch. Updates: Dosher osiris2026 claim; Little Otter data posted. Indiana fix still awaiting Guy. peer outreach: no."
+    },
+    {
+      "date": "2026-12-28",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 5,
+      "items_updated": 0,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-23. State lists (TX, OR, WI): nothing new since 12-21. New: NOAH (AZ FQHC) Director of IT posting; RAYUS Radiology claim; Wasp, N0n and other claim batches. No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: no."
     }
   ],
   "items": [
@@ -9061,6 +9061,76 @@
       "group": "Other healthcare",
       "first_seen": "2026-12-27",
       "last_updated": "2026-12-27",
+      "reported": true
+    },
+    {
+      "id": "breach:rayus-radiology-xcorp-claim-2026-12",
+      "title": "RAYUS Radiology — X Corp claim (24 GB)",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.securityyy.com/en/incidents/1f05tfz1q5"
+      ],
+      "type": "breach",
+      "tier": 2,
+      "group": "Physician group",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "reported": true
+    },
+    {
+      "id": "breach:wasp-claims-2026-12-27",
+      "title": "Wasp claims 12-27: Care New England, Craig Hospital, Planned Parenthood IN/KY",
+      "status": "REPORTED",
+      "urls": [
+        "https://qpulse.quasarcybertech.com/news/11948/wasp-ransomware-group-claims-attack-on-care-new-england-health-system"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "reported": true
+    },
+    {
+      "id": "breach:n0n-claims-2026-12-28",
+      "title": "N0n claims 12-28: Geisinger, St. Elizabeth, Med Center Health, CentraState, Abbott Northwestern, Antidote AZ, AvMed, Alliant",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "reported": true
+    },
+    {
+      "id": "breach:other-claims-2026-12-27",
+      "title": "Claims 12-27: All K Dental Group, Urologic Specialists, Vizient",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
+      "reported": true
+    },
+    {
+      "id": "leadership:noah-director-of-it-2026-12",
+      "title": "NOAH (AZ FQHC) — hiring Director of IT / backup Security Officer",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.getcareerbeyond.com/listings/9021149"
+      ],
+      "type": "leadership",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2026-12-28",
+      "last_updated": "2026-12-28",
       "reported": true
     }
   ],
