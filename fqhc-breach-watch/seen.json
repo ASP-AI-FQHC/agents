@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-28",
+  "last_run": "2026-12-29",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-11-29",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 5,
-      "items_updated": 0,
-      "alert_sent": "yes",
-      "note": "Weekend: OCR portal newest still 2026-10-30; no state filings since 11-25; no KEV additions. New: Tier 2 Comprehensive Orthopedics (21,897, REPORTED), Nephrology Associates AR and Marietta Dermatology claims; Tier 3 Leggett & Platt plan/Medimpact (61,702), Metro Tulsa Foot claim. No new FQHC items or sales signals. Profiles still pending: CCWV, CHCRR, Richford/NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg. HC3/Maine/NH known gaps not fetched."
-    },
     {
       "date": "2026-11-30",
       "sources_checked": 24,
@@ -290,6 +281,15 @@
       "items_updated": 0,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-23. State lists (TX, OR, WI): nothing new since 12-21. New: NOAH (AZ FQHC) Director of IT posting; RAYUS Radiology claim; Wasp, N0n and other claim batches. No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: no."
+    },
+    {
+      "date": "2026-12-29",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 4,
+      "items_updated": 2,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/25). KEV: 3 added 12-28 (SonicWall SMA1000, Movable Type, Rocket Terminal Emulator; due 12-31). TX AG 12-28: Oscar Management 8,103,237 total; Brookdale, Birdi, Guardant. New: PointClickCare incident. Updates: Raleigh Orthopaedic confirmed incident; Big South Fork second suit. No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: yes (2 peers)."
     }
   ],
   "items": [
@@ -2111,14 +2111,16 @@
       "title": "Raleigh Orthopaedic - Curious Worm claim",
       "state": "NC",
       "tier": 2,
-      "status": "REPORTED (leak-site claim)",
+      "status": "CONFIRMED incident (ROC notice 2026-12-28); claim REPORTED",
       "affected_count": "not disclosed",
       "urls": [
-        "https://medrisk.io/2026/11/12/a-never-seen-extortion-crew-listed-nine-victims-and-six-run-clinical-care/"
+        "https://medrisk.io/2026/11/12/a-never-seen-extortion-crew-listed-nine-victims-and-six-run-clinical-care/",
+        "https://www.raleighortho.com/blog/roc-news/notice-of-data-security-incident/"
       ],
       "first_seen": "2026-11-14",
-      "last_updated": "2026-11-14",
-      "reported": true
+      "last_updated": "2026-12-29",
+      "reported": true,
+      "update_note": "Unauthorized access 2026-10-27/28 confirmed in notice"
     },
     {
       "id": "breach:rheumatology-associates-dallas-2026-11",
@@ -5394,8 +5396,9 @@
       ],
       "note": "Safety-net status not verified. Priority state.",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
-      "reported": true
+      "last_updated": "2026-12-29",
+      "reported": true,
+      "litigation": "Mosser (2026-12-04) and Strunk (2026-12-23) proposed class actions (REPORTED)"
     },
     {
       "id": "breach:wvu-medicine-byod-claim-2026-12",
@@ -9131,6 +9134,62 @@
       "group": "FQHC",
       "first_seen": "2026-12-28",
       "last_updated": "2026-12-28",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-28-sonicwall-sma1000-movable-type-rocket",
+      "title": "CISA KEV 12-28: SonicWall SMA1000, Movable Type, Rocket Terminal Emulator (due 12-31)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "type": "kev",
+      "tier": 2,
+      "group": "Advisories",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "reported": true
+    },
+    {
+      "id": "breach:oscar-health-2026-11",
+      "title": "Oscar Health — 8,103,237 (TX AG); three incidents",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://breachnews.com/breaches/oscar-health-data-breach-8-1-million-members/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "reported": true
+    },
+    {
+      "id": "breach:tx-ag-healthcare-filings-2026-12-28",
+      "title": "TX AG 12-28: Brookdale Senior Living, Birdi, Guardant Health",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
+      "reported": true
+    },
+    {
+      "id": "breach:pointclickcare-security-incident-2026-12",
+      "title": "PointClickCare — security incident, platform offline 12-25",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.pryv.ai/guides/pointclickcare-outage-december-2026-suspicious-activity"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-29",
+      "last_updated": "2026-12-29",
       "reported": true
     }
   ],
