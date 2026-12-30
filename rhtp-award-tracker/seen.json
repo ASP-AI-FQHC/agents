@@ -1,19 +1,8 @@
 {
  "initialized": true,
  "baseline_pending": [],
- "last_run": "2026-12-29",
+ "last_run": "2026-12-30",
  "runs": [
-  {
-   "date": "2026-11-18",
-   "sources_checked": 152,
-   "sources_failed": 24,
-   "sources_failed_note": "5 parallel research passes (AR+IL, IN+WI, MO+TN, MS+LA, TX+OK+Federal). AR: www.arkansas.gov/tss procurement redirects to DNS/proxy-blocked www.ark.org (persistent); dfa.arkansas.gov/news/ newly unreachable. IL: il.amplifund.com list view SSO-walled; bidbuy.illinois.gov requires interactive login; omb.illinois.gov (CSFA registry) and icahn.org remain egress-blocked. WI: 5 dhs.wisconsin.gov award-status detail pages (RTTF Round 1, CHW Grants, CHW Training Providers, Sources of Strength, Rural Dental) 403'd again, 16th+ consecutive run; dwd.wisconsin.gov/det/heart/ now 404s (page may have moved); vendornet.wi.gov remains a JS-rendered SPA with no static content. TN: Caspio Partner Portal remains an unreadable JS shell. MS: medicaid.ms.gov DNS-blocked; ms.gov DFA bid search 403. LA: ldh.la.gov fully reachable this run via browser-UA curl (workaround confirmed reliable); LaPAC (wwwcfprd.doa.louisiana.gov) renders only a nav menu, no searchable listings. TX: HHSC's rhtp-award-recipients.xlsx blocked by Akamai on curl / unparseable binary via WebFetch; RFA detail pages HHS0017518 and HHS0017519 still 404. OK: funding-recipients.html award-list widget is a Power-BI-style dropdown, no static data; ok.gov/dcs/solicit is a JS-driven search form. MO: missouribuys.mo.gov loads but has no static bid-board data; memsa.org recovered via curl (not a failure this run). FEDERAL: cms.gov/newsroom/press-releases still 404 (working alternate cms.gov/newsroom used); gao.gov (GAO-27-108853) unreachable via DNS failure, 16th consecutive run.",
-   "items_new": 1,
-   "items_updated": 7,
-   "email_sent": true,
-   "email_type": "alert",
-   "note": "New in MS, TX, OK (1 new + 5 material updates, all emailed; plus 2 non-material LA source corroborations logged only). MS (1 new, HIGH relevance): CMS's nationwide Year 2 ($10B) RHTP distribution (announced 2026-11-09) includes Mississippi's first-sighted FY2027 federal tranche, $204,677,190 (TAGGS RHTCMS332063), cross-validated against a CMS/Medicaid.gov GovDelivery bulletin and Mississippi Today coverage. TX (4 updates, all HIGH/medium relevance, all emailed): Initiatives 2 (Patient Portals/RPM, RFA HHS0017518) and 3 (AI/Telehealth, RFA HHS0017519) now show firm, non-estimated Applications Open dates on HHSC's own program page (11/18 and 11/20 respectively, caveat language removed), and Initiative 5 (Cybersecurity RFO) shows a firm Offers Open date of 11/23 -- these are Allstar's three highest-priority Texas lines and the first forward motion on them in ~6 weeks; none of the three RFAs/RFO resolve yet on the formal resources.hhs.texas.gov/rfa portal or via a confirming GovDelivery bulletin, so treat as a strong but not fully corroborated signal and prioritize re-checking next run. Separately, HHSC's consolidated award list for Initiatives 1/4/6 grew again (program-page summary: 320 contracts / ~$547.8M combined) but could not be reconciled against the underlying spreadsheet this run (Akamai blocked curl; WebFetch could not parse the binary xlsx) -- flagged as directional, not final. OK (1 update, medium relevance, emailed): the Community Paramedicine Consulting RFP deadline, due today (11/18), was extended one week to 11/25 (confirmed verbatim on the state's own page; third-party aggregators show conflicting dates). LA (2 updates, logged, NOT emailed -- non-material corroboration only): LDH published its own primary press releases confirming facts already on record -- the Year 2 $211.9M federal tranche (ranked 8th among states) and the Year 1 100%-obligated status -- no new dollar figures, recipients, or dates in either case. AR, IL, IN, WI, MO, TN confirmed no new or materially-changed items this run via direct source fetches plus web-search fallback. One unresolved low-confidence lead (not elevated): a Missouri DHSS rural GME residency-slot solicitation (reported closing 11/17) surfaced only via blocked third-party procurement aggregators (Bid Banana, BidNetDirect, SAM Search) and could not be tied to RHTP funding or confirmed against a primary MO source -- may be the same item as the already-tracked MO:solicitation:graduate-medical-education-rural-program; re-check via MissouriBUYS directly next run. A low-relevance Oklahoma news story (OKC Fox 25, general audit/oversight scrutiny of OSDH's RHTP stewardship, no specific amounts or recipients named) was observed and logged as a watch item only, per guardrails on 'general commentary.' Watch items carried forward: WI's RTTF Round 1 (~$61M) / CHW Grants / CHW Training Providers / Sources of Strength / Rural Dental award-status pages remain 403-blocked, now 16th+ consecutive run (dwd.wisconsin.gov/det/heart/, the listed HEART source, is now also 404 -- the page may have moved, re-derive the URL next run); LA's six remaining Year 1 NOFO recipient lists and Rural Tech Catalyst Fund Cohort 1 results remain unannounced; TN's CARE Grants/Healthy Built Environment/Policy-Systems-Environmental/Rural Non-Emergency Transportation lines remain unresolved since the Nov 9 award wave; MS's Innovative Pilot Program deadline passed 11/17 with no results yet, its EHR Replacement window closes 11/23, and its Statewide HIE/HDU vendor decision (closed 11/3) is still unannounced (secondary reporting suggests a January 2027 service start, unconfirmed on a primary source); IN's Initiative 10 (Preceptor/Curriculum, deadline 11/16) and Initiative 11 (Threat Assessment workshop, deadline 11/6) outcomes are both now overdue; OK's RPM blood-pressure-cuff vendor RFP has still not posted to OMES; GAO-27-108853 (gao.gov) remains unreachable via DNS failure, now 16th consecutive run."
-  },
   {
    "date": "2026-11-19",
    "sources_checked": 75,
@@ -329,6 +318,17 @@
    "email_sent": true,
    "email_type": "alert",
    "note": "New in MO (2 emailed, both from Missouri DSS's 'Inside the RHTP Newsletter' Issue 3, published 2026-12-18): MO:award:hub-menu-15m-215-projects ($15M flexible Hub Menu funding disbursed to 215+ local projects across all 27 ToRCH Care Hubs, including a named telehealth-based remote maternal-care example -- medium relevance); MO:nofo:mobile-health-units-round2-and-time-critical-diagnoses (two newly-disclosed Year-2 funding lines -- a second Mobile Health Units round and an unexplained 'Time Critical Diagnoses' line -- both tentatively opening January 2027, amounts/recipients not yet stated -- low-medium relevance, worth watching). AR, IL, IN, WI, TN, MS, LA, TX, OK, and Federal: fully re-checked via 5 research passes (IN+WI done directly, the other 4 via subagents), nothing new or materially changed. Open threads unchanged and worth close tracking next run: AR's unconfirmed BidNet RHTP vendor-solicitation lead; IL's 2.5+ month overdue ICAHN award list and the lapsed CMS congressional-letter response; IN's still-unpublished Initiative 8/9/10 outcomes; WI's HEART $ page unreachable this run (last substantively reconciled 2026-12-25); MO's unconfirmed GME solicitation outcome(s) and the two newly-flagged Year-2 opportunities; TN's RAMP final award list, NOA-date typo, and 4 missing program lines; MS's three overdue vendor-selection outcomes and the upcoming CLRS 12/30 deadline; LA's fully open-ended Rural Tech Catalyst Fund Cohort 1 decision and its Year 2 NOFO timing inconsistency; OK's two overdue solicitation outcomes and unscrapable Power BI recipient list; and taggs.hhs.gov/gao.gov remaining unreadable for all 10 states."
+  },
+  {
+   "date": "2026-12-30",
+   "sources_checked": 83,
+   "sources_failed": 15,
+   "sources_failed_note": "5 parallel passes (AR+IL and MO+TN launched twice as subagents but both launches were blocked by the auto-mode classifier each time, so the orchestrator researched those 4 states directly via WebSearch + targeted curl/browser-UA fetches of 1-3 primary pages per state rather than the full source list -- lighter coverage than usual for AR/IL/MO/TN this run, worth a full pass next run; IN+WI, MS+LA, and TX+OK+Federal ran as normal background subagents with full source coverage). Recurring blocks confirmed unchanged: taggs.hhs.gov AwardDetail pages (AWS WAF CAPTCHA/405) for every state with a taggs source; gao.gov still domain-blocked; icahn.org still unreachable (ICAHN Technology Innovation Grant award list, now 2.5+ months overdue, still unconfirmable). IN: taggs 405 again; in.gov/gov/newsroom pages are JS-rendered placeholders, press-release content not confirmable that way. WI: dhs.wisconsin.gov/news/releases.htm confirmed 404 (needs a new index URL); dpi.wi.gov/cte/rhtp-grant unreachable (DNS failure / 502, host may be down); vendornet.wi.gov not scrapable (JS-rendered). MS: medicaid.ms.gov network/proxy-blocked; ms.gov DFA bid-search grid is AJAX-driven, not keyword-searchable statically. LA: LaPAC (wwwcfprd.doa.louisiana.gov) same AJAX limitation; gov.louisiana.gov/news is JS-driven with no static content. TX: pfd.hhs.texas.gov and www.hhs.texas.gov both hit a bot-detection 'Challenge Validation' wall via WebFetch and curl alike -- a new/worsening block worth flagging for a headless-browser fetch method if it persists. TN: tn.gov/health/ramp.html's 'November 23rd, 2027' NOA-date typo remains uncorrected; a third-party aggregator (ruralcarejourney.com) claims a Dec 22, 2026 RAMP evaluation-notice date but it conflicts with other aggregator dates for the same RFA and could not be corroborated on any tn.gov primary page -- NOT logged as a tracked item, flagged as unconfirmed noise.",
+   "items_new": 1,
+   "items_updated": 1,
+   "email_sent": true,
+   "email_type": "alert",
+   "note": "New in WI (1 emailed): WI:document:rhtp-budget-year-1-annual-report, Wisconsin's RHTP Budget Year 1 Annual Report (CMS obligated/disbursed-funds filing, PDF modified 2026-11-18) -- first primary source to name vendors (KW2 Marketing $4,148,000, Tyler Technologies $5,824,304) for the previously-vendor-blank Integrated State Platform / 'No Wrong Door' mental-health project. One companion UPDATE (also emailed): WI:award:integrated-state-platform-no-wrong-door -- recipients field updated from 'Wisconsin DHS, no vendor named' to the two named vendors above, status moved from 'Discovery phase' to 'vendors contracted, work underway'; total amount ($9,398,000) unchanged. Also flagged (not emailed, no new fact to report): a contradiction on dwd.wisconsin.gov/det/heart/, whose live page still reads pre-award ('awards will be announced soon') even though the tracker already has a RESOLVED 31-grantee/$160.45M HEART award list from a 2026-11-24 GovDelivery bulletin -- DWD's own page appears stale; worth a human check next run since the prior RESOLVED verdict rests only on the secondary bulletin source. AR, IL, IN, MO, TN, MS, LA, TX, OK, and Federal: re-checked (AR/IL/MO/TN via a lighter orchestrator-direct pass; IN, MS, LA, TX, OK, and Federal via full subagent passes), nothing new or materially changed. Open threads unchanged and worth close tracking next run: IL's ICAHN award list (now 2.5+ months overdue, icahn.org still unreachable); MO's unconfirmed GME solicitation outcome(s); TN's RAMP final signed award list, NOA-date typo, and the unconfirmed Dec 22 evaluation-notice claim; MS's three overdue vendor-selection outcomes (EHR Replacement, Innovative Pilot Program, Statewide HIE/HDU); LA's fully open-ended Rural Tech Catalyst Fund Cohort 1 decision; TX's pfd.hhs.texas.gov/hhs.texas.gov bot-blocking (new/worsening); OK's Power BI recipient-list page and unscraped OMES solicitation pages 2-7; and taggs.hhs.gov/gao.gov remaining unreadable for all ten states."
   }
  ],
  "items": [
@@ -6381,14 +6381,14 @@
    "type": "award",
    "title": "Integrated State Platform / \"No Wrong Door\" for Mental Health",
    "url": "https://www.dhs.wisconsin.gov/rhtp/technology.htm",
-   "amount": "$9,398,000",
-   "recipients": "Wisconsin DHS (state-level platform build)",
+   "amount": "$9,398,000 total ($4,148,000 KW2 Marketing + $5,824,304 Tyler Technologies, per Wisconsin's RHTP Budget Year 1 Annual Report)",
+   "recipients": "KW2 Marketing (website platform + campaign promotion, $163,337.50 disbursed) and Tyler Technologies (design/build/host the statewide mental-health website, $0 disbursed) -- vendors contracted under Wisconsin DHS (was: Wisconsin DHS state-level platform build, no vendor named)",
    "deadline": "n/a",
-   "status": "Discovery phase",
-   "description": "State-level data/integration platform build under RHTP Initiative 2.",
-   "why_it_matters": "State-level data/integration platform build. Medium-high relevance to Allstar's data-platform practice.",
+   "status": "Vendors contracted, work underway (was: Discovery phase)",
+   "description": "State-level data/integration platform build under RHTP Initiative 2. Vendor names first disclosed in Wisconsin's RHTP Budget Year 1 Annual Report filed with CMS (PDF modified 2026-11-18).",
+   "why_it_matters": "State-level data/integration platform build with two named IT vendors -- high relevance to Allstar's data-platform/health-IT practice.",
    "first_seen": "2026-11-23",
-   "last_updated": "2026-11-23"
+   "last_updated": "2026-12-30"
   },
   {
    "id": "WI:award:farmer-wellness-program",
@@ -7092,6 +7092,20 @@
    "description": "Missouri DSS \"Inside the RHTP Newsletter\" Issue 3 (2026-12-18) lists 4 upcoming provider funding opportunities through January 2027: Digital Innovation pilots and RPM (already tracked, opened 2026-12-16) plus two newly disclosed lines -- a second Mobile Health Units round and a new \"Time Critical Diagnoses\" line (no further detail given).",
    "first_seen": "2026-12-29",
    "last_updated": "2026-12-29"
+  },
+  {
+   "id": "WI:document:rhtp-budget-year-1-annual-report",
+   "type": "document",
+   "title": "Wisconsin RHTP Budget Year 1 Annual Report (CMS Obligated and Spent Funds filing)",
+   "url": "https://www.dhs.wisconsin.gov/rhtp/rhtp-budgetyear1-annualreport.pdf",
+   "amount": "82-line-item obligated/disbursed breakdown; notable differences vs. DHS's summary webpages: Technology-initiative obligated total $44,000,000 (vs. $39,740,002 Round 1 award total already tracked), Wisconsin Office of Rural Health $600,091 as independent evaluator (vs. $361,603.36 already tracked), DATCP Farmer Wellness $185,384 (vs. $195,384 already tracked) -- these look like obligated-budget-vs-awarded-grant accounting differences, not corrections; worth reconciling next run",
+   "recipients": "Full first-tier entity/vendor-level obligated & disbursed breakdown (82 line items); first to name KW2 Marketing ($4,148,000) and Tyler Technologies ($5,824,304) as vendors for the Integrated State Platform / \"No Wrong Door\" mental-health project",
+   "deadline": "n/a",
+   "status": "Filed with CMS (PDF modified 2026-11-18); underlies DHS's 2026-11-19 Year 1 update press release; not previously indexed by this tracker under its own URL",
+   "description": "The detailed obligated/disbursed-funds workbook behind DHS's Year-1 \"$70M to 122 grantees / $80M to 16 implementation partners\" announcement; the first primary source to name vendors for the Integrated State Platform mental-health site.",
+   "why_it_matters": "HIGH relevance -- names two IT vendors (KW2 Marketing, Tyler Technologies) on a state data-platform build, directly in Allstar's health-IT/data-platform practice.",
+   "first_seen": "2026-12-30",
+   "last_updated": "2026-12-30"
   }
  ]
 }
