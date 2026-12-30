@@ -45,10 +45,12 @@
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVC%2FwAA&exvsurl=1&viewmodel=ReadMessageItem",
    "sent": "2026-12-10",
    "followup": {
-    "status": "drafted",
+    "status": "sent",
     "drafted": "2026-12-24",
     "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQgAA",
-    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQgAA&exvsurl=1&viewmodel=ReadMessageItem"
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQgAA&exvsurl=1&viewmodel=ReadMessageItem",
+    "sent": "2026-12-28",
+    "sent_by": "Guy (manually from Outlook Drafts)"
    }
   },
   {
@@ -70,10 +72,12 @@
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDAQAA&exvsurl=1&viewmodel=ReadMessageItem",
    "sent": "2026-12-10",
    "followup": {
-    "status": "drafted",
+    "status": "sent",
     "drafted": "2026-12-24",
     "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrQwAA",
-    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQwAA&exvsurl=1&viewmodel=ReadMessageItem"
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrQwAA&exvsurl=1&viewmodel=ReadMessageItem",
+    "sent": "2026-12-28",
+    "sent_by": "Guy (manually from Outlook Drafts)"
    }
   },
   {
@@ -86,10 +90,12 @@
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAH%2FhVDEgAA&exvsurl=1&viewmodel=ReadMessageItem",
    "sent": "2026-12-11",
    "followup": {
-    "status": "drafted",
+    "status": "sent",
     "drafted": "2026-12-24",
     "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIOvBrRAAA",
-    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrRAAA&exvsurl=1&viewmodel=ReadMessageItem"
+    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIOvBrRAAA&exvsurl=1&viewmodel=ReadMessageItem",
+    "sent": "2026-12-28",
+    "sent_by": "Guy (manually from Outlook Drafts)"
    }
   },
   {
@@ -100,7 +106,13 @@
    "drafted": "2026-12-14",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_DwAA",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BDwAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-14"
+   "sent": "2026-12-14",
+   "followup": {
+    "status": "drafted_unaddressed",
+    "drafted": "2026-12-29",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIT6bt8QAA",
+    "note": "Reply draft still addressed to Guy; readdress was interrupted. Do not send as is."
+   }
   },
   {
    "order": 8,
@@ -110,7 +122,13 @@
    "drafted": "2026-12-14",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIFaN_EAAA",
    "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIFaN%2BEAAA&exvsurl=1&viewmodel=ReadMessageItem",
-   "sent": "2026-12-14"
+   "sent": "2026-12-14",
+   "followup": {
+    "status": "drafted_unaddressed",
+    "drafted": "2026-12-29",
+    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIT6bt8gAA",
+    "note": "Reply draft still addressed to Guy; readdress was interrupted. Do not send as is."
+   }
   },
   {
    "order": 9,
@@ -198,19 +216,23 @@
    "order": 17,
    "email": "kevin@kaniksuhealthservices.org",
    "organization": "Kaniksu Community Health",
-   "status": "drafted",
+   "status": "sent",
    "drafted": "2026-12-28",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIR6QilgAA",
-   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilgAA&exvsurl=1&viewmodel=ReadMessageItem"
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilgAA&exvsurl=1&viewmodel=ReadMessageItem",
+   "sent": "2026-12-28",
+   "sent_by": "Guy (manually from Outlook Drafts)"
   },
   {
    "order": 18,
    "email": "lorena.torres@csmpr.org",
    "organization": "CSM Hatillo",
-   "status": "drafted",
+   "status": "sent",
    "drafted": "2026-12-28",
    "draft_id": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0AHv_EsAiZw0e6zttsZQKhYgAIR6QilwAA",
-   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilwAA&exvsurl=1&viewmodel=ReadMessageItem"
+   "draft_link": "https://outlook.office365.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0AHv%2BEsAiZw0e6zttsZQKhYgAIR6QilwAA&exvsurl=1&viewmodel=ReadMessageItem",
+   "sent": "2026-12-28",
+   "sent_by": "Guy (manually from Outlook Drafts)"
   }
  ],
  "suppressed": [
@@ -269,6 +291,14 @@
    "replies": 0,
    "removals": 0,
    "note": "Held: Christmas Day. No outreach to recipients. No replies or manual sends since Dec 24. 8 drafts still in Outlook (3 Email 1 from Dec 14, 5 Email 2 from Dec 24 blocked by signature-logo attachment)."
+  },
+  {
+   "date": "2026-12-29",
+   "drafted": 2,
+   "sent_detected": 5,
+   "replies": 0,
+   "removals": 0,
+   "note": "Detected Guy's 2026-12-28 manual sends: Email 1 Kaniksu, CSM Hatillo; Email 2 Jane Pauley, Valley Health, Delaware Valley (DVCH auto-reply only). Created Email 2 reply drafts for NorthShore and Erie; session interrupted before readdressing them (still To: Guy). No Email 1 drafts created."
   }
  ],
  "followup_business_days": 7,
