@@ -1,21 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-30",
+  "last_run": "2026-12-31",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-12-01",
-      "sources_checked": 24,
-      "sources_failed": [
-        "HHS press room (403)",
-        "fenwayhealth.org, ProPublica, ransomware.live, breachsense, vcsr.io, straussborrelli (not reachable from session; used search snippets)",
-        "Exa search/fetch (connector down; used WebSearch)"
-      ],
-      "items_new": 15,
-      "items_updated": 1,
-      "alert_sent": "yes",
-      "note": "OCR portal newest still 2026-10-30, but 16 back-dated rows (15 items; Blueberry's 3 rows combined; El Camino already seen) appeared 11-29/11-30 with submission dates before ocr_portal_last_date; the date-only rule missed them, so they were found by diffing snapshots. New: FQHC Fenway Community Health Center (MA, 501, OCR) and FQHC Hamilton Health Center (PA, BrainCipher claim, REPORTED); Tier 2 Blueberry Medical (340,448 across 3 rows), Mankato Clinic, UIC College of Medicine, New Century Ophthalmology, IM&Peds of Cullman, TLC Perinatal; Tier 3 seven rows. Update: Proliance CA AG filing 11-30. KEV 11-30 (TYPO3, Rejetto HFS) rejected. Fenway/Hamilton profiles pending (revenue, CEO). Suggest PROMPT.md change: treat any OCR row not in seen.json as a candidate, not only rows newer than ocr_portal_last_date."
-    },
     {
       "date": "2026-12-02",
       "sources_checked": 24,
@@ -290,6 +277,15 @@
       "items_updated": 2,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/25). KEV: 4 added 12-29 (GLPI x2, CAREL boss, Nu.Validator; due 2027-01-01). State lists: OR 12-29 LightBeam Health Solutions, Beta Bionics; TX nothing healthcare. Updates: OhioHealth (BA involved), AdvancedMD (portal still down). No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: yes (2 peers)."
+    },
+    {
+      "date": "2026-12-31",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 4,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/25). KEV: 8 added 12-30 (vCenter, PaperCut x4, Trellix HX x3; due 1-2 / 1-13). TX AG 12-30: Baylor Scott & White 8,775,696 total. New: GOBHI/Binti; claims batch. Update: CommonSpirit Obsoft claim. No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: yes (4 peers)."
     }
   ],
   "items": [
@@ -8813,8 +8809,9 @@
       "tier": 3,
       "group": "Other healthcare",
       "first_seen": "2026-12-23",
-      "last_updated": "2026-12-23",
-      "reported": true
+      "last_updated": "2026-12-31",
+      "reported": true,
+      "update_note": "Obsoft claim 12-30: 1,242,847 portal patients (matches 12-22 unnamed listing) (REPORTED)"
     },
     {
       "id": "breach:little-otter-health-redwire-claim-2026-12",
@@ -9221,6 +9218,62 @@
       "group": "Other healthcare",
       "first_seen": "2026-12-30",
       "last_updated": "2026-12-30",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-30-vcenter-papercut-trellix",
+      "title": "CISA KEV 12-30: VMware vCenter, PaperCut NG/MF (4), Trellix HX (3)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "type": "kev",
+      "tier": 2,
+      "group": "Advisories",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "reported": true
+    },
+    {
+      "id": "breach:baylor-scott-white-health-2026-11",
+      "title": "Baylor Scott & White Health — 8,775,696 (TX AG)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/baylor-scott-white-data-breach-hits-nearly-8-million-people/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "reported": true
+    },
+    {
+      "id": "breach:gobhi-binti-metabase-2026-08",
+      "title": "Greater Oregon Behavioral Health — Binti vendor breach (Metabase flaw)",
+      "status": "REPORTED",
+      "urls": [
+        "https://lagrandeobserver.com/2026/12/30/greater-oregon-behavioral-health-reports-data-breach-of-client-information/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
+      "reported": true
+    },
+    {
+      "id": "breach:n0n-wasp-obsoft-claims-2026-12-30",
+      "title": "Claims 12-29/30: BCBS IL/AZ/TX/OK/MT (N0n), TriHealth (Wasp), unnamed behavioral health insurer (Obsoft)",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2026-12-31",
+      "last_updated": "2026-12-31",
       "reported": true
     }
   ],
