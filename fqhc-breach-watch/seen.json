@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2026-12-31",
+  "last_run": "2027-01-01",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-12-02",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 4,
-      "items_updated": 4,
-      "alert_sent": "yes",
-      "note": "OCR portal unchanged (no new or back-dated rows vs 12-01 snapshot). State lists: TX/OR new filings 12-01. New: Tier 2 Allay Primary Care (TX, 501 Texans), NYC Health + Hospitals via Imprivata (safety-net); advisory CISA ICSMA-26-335-01 Mirth Connect; funding signal NHCAC $450K (RWJBarnabas). Updates: Proliance 1,689,801 (OR DOJ), Dorsata 132,821 Texans, New Century Ophthalmology and IM&Peds Cullman ransomware claims. Rejected: chci.com notice (unidentifiable). No KEV additions. Profiles pending: Fenway, Hamilton, NHCAC, CCWV, CHCRR, NOTCH, HealthSource of Ohio, Central Health, FHC Orangeburg."
-    },
     {
       "date": "2026-12-03",
       "sources_checked": 24,
@@ -286,6 +277,15 @@
       "items_updated": 1,
       "alert_sent": "yes",
       "note": "OCR: no new rows (newest 11/25). KEV: 8 added 12-30 (vCenter, PaperCut x4, Trellix HX x3; due 1-2 / 1-13). TX AG 12-30: Baylor Scott & White 8,775,696 total. New: GOBHI/Binti; claims batch. Update: CommonSpirit Obsoft claim. No FQHC breach items. Indiana fix still awaiting Guy. peer outreach: yes (4 peers)."
+    },
+    {
+      "date": "2027-01-01",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 3,
+      "items_updated": 2,
+      "alert_sent": "yes",
+      "note": "OCR: 3 back-dated rows (Valley Family Health Care 117,810 FQHC update; UCHealth 128,968 update; Guardian Pharmacy of Knoxville 501 new); newest still 11/25. KEV: HaloPSA added 12-31 (due 1-3). State lists: nothing healthcare since 12-30. New: Care New England confirmed intrusion. Indiana fix still awaiting Guy. peer outreach: yes (0 peers)."
     }
   ],
   "items": [
@@ -2501,9 +2501,10 @@
         "https://hify.ai/radar/en/uchealth-breach-hits-129-000-hbhc-leaks-stolen-files"
       ],
       "first_seen": "2026-11-16",
-      "last_updated": "2026-11-20",
+      "last_updated": "2027-01-01",
       "reported": true,
-      "litigation": "proposed class action filed 2026-11-18, D. Colo. (REPORTED, Law360 via OpenClassActions)"
+      "litigation": "proposed class action filed 2026-11-18, D. Colo. (REPORTED, Law360 via OpenClassActions)",
+      "update_note": "OCR portal row (back-dated) lists 128,968"
     },
     {
       "id": "breach:liberty-healthcare-group-2026-08",
@@ -2834,14 +2835,15 @@
       "state": "ID",
       "tier": 1,
       "status": "CONFIRMED (entity notice 2026-11-18; FQHC per HRSA grant H80CS00556)",
-      "affected_count": "48,269 (Oregon DOJ filing 2026-11-19)",
+      "affected_count": "117,810 (OCR portal 11/18); 48,269 (OR DOJ)",
       "urls": [
         "https://www.prnewswire.com/news-releases/valley-family-health-care-inc-provides-notice-following-data-security-incident-302944544.html",
         "https://www.vfhc.org/notices/notice-of-data-breach",
-        "https://justice.oregon.gov/consumer/databreach/"
+        "https://justice.oregon.gov/consumer/databreach/",
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
       ],
       "first_seen": "2026-11-19",
-      "last_updated": "2026-11-20",
+      "last_updated": "2027-01-01",
       "reported": true,
       "contact": {
         "ceo": "Ken Hart, Chief Executive Officer",
@@ -2874,7 +2876,8 @@
         "tier": "Tier 2 — High",
         "score_breakdown": "Scale 0.50x15; Sites 0.60x12; Revenue 0.70x12; Federal funding 0x10 (not available); Tech 0.50x12 (IT complexity Moderate: multi-state footprint, named CIO); Leadership 0x8; Rural/underserved 0.95x8 (rural per UDS, migrant funding); Cyber 0.55x13 (13 sites; no named security, compliance or privacy officer; published breach); Data quality 0.875x10"
       },
-      "note": "Earlier vendor incident: TriZetto Provider Solutions (via OCHIN) notice on vfhc.org, CONFIRMED, notice dated after 2025-12-09. CA AG lists breach date 03/07/2026; entity notice says disruption on or about 03/13/2026."
+      "note": "Earlier vendor incident: TriZetto Provider Solutions (via OCHIN) notice on vfhc.org, CONFIRMED, notice dated after 2025-12-09. CA AG lists breach date 03/07/2026; entity notice says disruption on or about 03/13/2026.",
+      "update_note": "OCR portal row (back-dated) lists 117,810, Hacking/IT Incident"
     },
     {
       "id": "breach:primecare-of-novi-claim-2026-11",
@@ -9274,6 +9277,48 @@
       "group": "Other healthcare",
       "first_seen": "2026-12-31",
       "last_updated": "2026-12-31",
+      "reported": true
+    },
+    {
+      "id": "kev:cisa-2026-12-31-halopsa",
+      "title": "CISA KEV 12-31: HaloPSA CVE-2026-160777 (due 2027-01-03)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      ],
+      "type": "kev",
+      "tier": 2,
+      "group": "Advisories",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "reported": true
+    },
+    {
+      "id": "breach:guardian-pharmacy-knoxville-ocr-2026-11",
+      "title": "Guardian Pharmacy of Knoxville (TN) — 501, OCR 11/16 (back-dated)",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
+      "reported": true
+    },
+    {
+      "id": "breach:care-new-england-intrusion-2026-12",
+      "title": "Care New England — unauthorized access to network devices confirmed",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/care-new-england-investigates-network-intrusion/"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2027-01-01",
+      "last_updated": "2027-01-01",
       "reported": true
     }
   ],
