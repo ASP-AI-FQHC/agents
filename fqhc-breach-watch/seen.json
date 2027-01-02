@@ -1,17 +1,8 @@
 {
   "initialized": true,
-  "last_run": "2027-01-01",
+  "last_run": "2027-01-02",
   "ocr_portal_last_date": "2026-11-25",
   "runs": [
-    {
-      "date": "2026-12-03",
-      "sources_checked": 24,
-      "sources_failed": [],
-      "items_new": 16,
-      "items_updated": 1,
-      "alert_sent": "yes",
-      "note": "OCR portal unchanged (no new or back-dated rows). TX AG 12-01/12-02 healthcare filers added. New: leadership NHCAC interim CEO (REPORTED); Tier 2 Green Clinic (LA, ransomware notice), claims vs Affinity Heart Care, Regional Cardiology Associates, Vitality Dermatology (MS); Tier 3 LifeStance (Redwire, ~2.1M claimed), City Ambulance (TX 14,324), Insite Productions, Consilio, Scott County Hospital/Big South Fork (TN, claim), WVU Medicine, Praxis EMR, SDI, Wound Pros, WCG, Biological Dynamics (claims). Update: Proliance TX 6,255 + HIPAA Journal details + Payouts King claim. No KEV additions."
-    },
     {
       "date": "2026-12-04",
       "sources_checked": 24,
@@ -286,6 +277,15 @@
       "items_updated": 2,
       "alert_sent": "yes",
       "note": "OCR: 3 back-dated rows (Valley Family Health Care 117,810 FQHC update; UCHealth 128,968 update; Guardian Pharmacy of Knoxville 501 new); newest still 11/25. KEV: HaloPSA added 12-31 (due 1-3). State lists: nothing healthcare since 12-30. New: Care New England confirmed intrusion. Indiana fix still awaiting Guy. peer outreach: yes (0 peers)."
+    },
+    {
+      "date": "2027-01-02",
+      "sources_checked": 23,
+      "sources_failed": [],
+      "items_new": 5,
+      "items_updated": 1,
+      "alert_sent": "yes",
+      "note": "OCR: no new rows (newest 11/25). No KEV additions since 12-31. State lists: nothing new since 12-30. New FQHC: DFD Russell Medical Center (ME) INC Ransom claim (Tier 4, score 34.7, Prospects row 79, held). Signals: Neighborcare (WA) and Open Door (MN) new CEOs; Heart of Ohio CEO vacancy. Update: Eating Recovery Center confirmed + suit. Indiana fix still awaiting Guy. peer outreach: no."
     }
   ],
   "items": [
@@ -9066,8 +9066,9 @@
       "tier": 3,
       "group": "Other healthcare",
       "first_seen": "2026-12-27",
-      "last_updated": "2026-12-27",
-      "reported": true
+      "last_updated": "2027-01-02",
+      "reported": true,
+      "update_note": "Eating Recovery Center confirmed unauthorized access; class action filed 12-30 (REPORTED, 9NEWS)"
     },
     {
       "id": "breach:rayus-radiology-xcorp-claim-2026-12",
@@ -9319,6 +9320,81 @@
       "group": "Other healthcare",
       "first_seen": "2027-01-01",
       "last_updated": "2027-01-01",
+      "reported": true
+    },
+    {
+      "id": "breach:dfd-russell-incransom-claim-2027-01",
+      "title": "DFD Russell Medical Center (ME FQHC) — INC Ransom claim",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.promptit.com/intel/dfd-russell-medical-inc-ransom-ransomware/"
+      ],
+      "type": "breach",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "reported": true,
+      "state": "ME",
+      "fqhc_verified": "H80CS00642",
+      "score": 34.7,
+      "score_tier": "Tier 4 — Monitor",
+      "outreach": "held: claim only, under 14 days"
+    },
+    {
+      "id": "breach:claims-2027-01-01",
+      "title": "Claims 1-1: Stryker, API Healthcare/symplr, Island Smiles Dental",
+      "status": "REPORTED",
+      "urls": [
+        "https://www.ransomware.live/activity/Healthcare/US"
+      ],
+      "type": "breach",
+      "tier": 3,
+      "group": "Other healthcare",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "reported": true
+    },
+    {
+      "id": "leadership:neighborcare-health-ceo-2027-01",
+      "title": "Neighborcare Health (WA FQHC) — new CEO Dr. Buhari Mohammed from 1-11",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://neighborcare.org/about-us/ceo-announcement/"
+      ],
+      "type": "leadership",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "reported": true
+    },
+    {
+      "id": "leadership:open-door-health-center-mn-ceo-2027-01",
+      "title": "Open Door Health Center (MN FQHC) — new CEO Michael Tkach from 1-11",
+      "status": "CONFIRMED",
+      "urls": [
+        "https://odhc.org/open-door-names-new-ceo/"
+      ],
+      "type": "leadership",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
+      "reported": true
+    },
+    {
+      "id": "leadership:heart-of-ohio-family-health-ceo-vacancy-2027-01",
+      "title": "Heart of Ohio Family Health (OH FQHC) — CEO departing",
+      "status": "REPORTED",
+      "urls": [
+        "https://neighborcare.org/about-us/ceo-announcement/"
+      ],
+      "type": "leadership",
+      "tier": 1,
+      "group": "FQHC",
+      "first_seen": "2027-01-02",
+      "last_updated": "2027-01-02",
       "reported": true
     }
   ],
